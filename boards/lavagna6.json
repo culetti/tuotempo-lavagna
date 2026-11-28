@@ -90,8 +90,8 @@
         "l6-utile"
       ],
       "narration": {
-        "en": "Every process was reviewed: how we sold, what we sold, how new clients were welcomed. And by the summer of 2023, Tuotempo was profitable. The plan had worked. Then, after a long, tough negotiation, a big new Connect client signed in Italy… and soon the hardest measures of the plan could be lifted.",
-        "it": "Ogni processo viene rivisto: come si vendeva, cosa si vendeva, come si accoglievano i nuovi clienti. E nell’estate del 2023 Tuotempo è in utile. Il piano ha funzionato. Poi, dopo una trattativa lunga e dura, firma in Italia un grande nuovo cliente Connect… e presto le misure più dure del piano si possono togliere."
+        "en": "Every process was reviewed: how we sold, what we sold, how new clients were welcomed. And in June 2023, Tuotempo was profitable. The plan had worked. Then, after a long, tough negotiation, a large Italian healthcare group signed… and soon the hardest measures of the plan could be lifted.",
+        "it": "Ogni processo viene rivisto: come si vendeva, cosa si vendeva, come si accoglievano i nuovi clienti. E a giugno 2023 Tuotempo è in utile. Il piano ha funzionato. Poi, dopo una trattativa lunga e dura, firma un grande gruppo italiano della salute… e presto le misure più dure del piano si possono togliere."
       },
       "cues": [
         {
@@ -99,37 +99,37 @@
           "it": "Ogni processo viene rivisto: come si vendeva, cosa si vendeva, come si accoglievano i nuovi clienti.",
           "art": "l6-utile",
           "start": 0.0875,
-          "end": 5.75,
-          "duration": 5.6625
+          "end": 5.975,
+          "duration": 5.8875
         },
         {
-          "en": "And by the summer of 2023, Tuotempo was profitable. The plan had worked.",
-          "it": "E nell’estate del 2023 Tuotempo è in utile. Il piano ha funzionato.",
+          "en": "And in June 2023, Tuotempo was profitable. The plan had worked.",
+          "it": "E a giugno 2023 Tuotempo è in utile. Il piano ha funzionato.",
           "art": "l6-utile",
-          "start": 6.175,
-          "end": 11.5375,
-          "duration": 5.3625
+          "start": 6.3875,
+          "end": 11.3375,
+          "duration": 4.95
         },
         {
-          "en": "Then, after a long, tough negotiation, a big new Connect client signed in Italy…",
-          "it": "Poi, dopo una trattativa lunga e dura, firma in Italia un grande nuovo cliente Connect…",
+          "en": "Then, after a long, tough negotiation, a large Italian healthcare group signed…",
+          "it": "Poi, dopo una trattativa lunga e dura, firma un grande gruppo italiano della salute…",
           "art": "l6-utile",
-          "start": 11.95,
-          "end": 16.875,
-          "duration": 4.925
+          "start": 11.7375,
+          "end": 16.425,
+          "duration": 4.6875
         },
         {
           "en": "and soon the hardest measures of the plan could be lifted.",
           "it": "e presto le misure più dure del piano si possono togliere.",
           "art": "l6-utile",
-          "start": 17.25,
-          "end": 20.28,
-          "duration": 3.03
+          "start": 16.975,
+          "end": 20.064,
+          "duration": 3.089
         }
       ],
       "audio": "audio/l6-utile-en.mp3",
       "photo": null,
-      "notes": "M.: revisione dei processi, personalizzazioni e API a pagamento, aumenti di prezzo (percentuali fuori dalla voce); profittabilità a giugno 2023; nuovo grande cliente Connect in Italia (nome oscurato); allentamento delle misure più dure all’inizio del 2024. Temi delicati del periodo fuori dalla voce. Formulazioni prudenti: «by the summer of 2023», «a big new Connect client signed in Italy» (cliente non nominato, nessun anno), «soon the hardest measures of the plan could be lifted» (misure non nominate). ATTESA CLAUDE: dubbio 7.",
+      "notes": "M.: revisione dei processi, personalizzazioni e API a pagamento, aumenti di prezzo (percentuali fuori dalla voce); profittabilità a giugno 2023 (voce: «in June 2023»); nuovo cliente Connect in Italia non nominato (Lele/Claude 28/11: «a large Italian healthcare group» / «un grande gruppo italiano della salute»); allentamento delle misure più dure all’inizio del 2024, misure non nominate. Temi delicati del periodo fuori dalla voce.",
       "incomplete": false
     },
     {
@@ -140,57 +140,57 @@
         "l6-voce"
       ],
       "narration": {
-        "en": "Long meetings, three people around a table. Donatello: “Voice has had its day: the future is chat.” Gef: “We don't have the resources for something that big.” And the new guide: “We need new products to sell.” Make or buy? In the end, they built it at home. Years after that first robot call in the night, the voice was back.",
-        "it": "Riunioni lunghe, tre persone attorno a un tavolo. Donatello: «La voce ha i giorni contati: il futuro è la chat». Gef: «Non abbiamo le risorse per una cosa così grande». E la nuova guida: «Servono prodotti nuovi da vendere». Comprare o costruire? Alla fine si fa in casa. Anni dopo quella prima chiamata robotica nella notte, la voce è tornata."
+        "en": "In 2023, long meetings, three people around a table. Donatello: “Voice has had its day: the future is chat.” Gef: “We don't have the resources for something that big.” And the new guide: “We need new products to sell.” Make or buy? In the end, they built it at home. In 2025, years after that first robot call in the night, the voice was back.",
+        "it": "Nel 2023, riunioni lunghe, tre persone attorno a un tavolo. Donatello: «La voce ha i giorni contati: il futuro è la chat». Gef: «Non abbiamo le risorse per una cosa così grande». E la nuova guida: «Servono prodotti nuovi da vendere». Comprare o costruire? Alla fine si fa in casa. Nel 2025, anni dopo quella prima chiamata robotica nella notte, la voce è tornata."
       },
       "cues": [
         {
-          "en": "Long meetings, three people around a table.",
-          "it": "Riunioni lunghe, tre persone attorno a un tavolo.",
+          "en": "In 2023, long meetings, three people around a table.",
+          "it": "Nel 2023, riunioni lunghe, tre persone attorno a un tavolo.",
           "art": "l6-voce",
           "start": 0.0875,
-          "end": 2.65,
-          "duration": 2.5625
+          "end": 3.9875,
+          "duration": 3.9
         },
         {
           "en": "Donatello: “Voice has had its day: the future is chat.”",
           "it": "Donatello: «La voce ha i giorni contati: il futuro è la chat».",
           "art": "l6-voce",
-          "start": 3.05,
-          "end": 7.15,
-          "duration": 4.1
+          "start": 4.3875,
+          "end": 8.425,
+          "duration": 4.0375
         },
         {
           "en": "Gef: “We don't have the resources for something that big.”",
           "it": "Gef: «Non abbiamo le risorse per una cosa così grande».",
           "art": "l6-voce",
-          "start": 7.8375,
-          "end": 11.25,
-          "duration": 3.4125
+          "start": 9.1375,
+          "end": 12.4625,
+          "duration": 3.325
         },
         {
           "en": "And the new guide: “We need new products to sell.”",
           "it": "E la nuova guida: «Servono prodotti nuovi da vendere».",
           "art": "l6-voce",
-          "start": 12.0125,
-          "end": 15.025,
-          "duration": 3.0125
+          "start": 13.3125,
+          "end": 16.2625,
+          "duration": 2.95
         },
         {
           "en": "Make or buy? In the end, they built it at home.",
           "it": "Comprare o costruire? Alla fine si fa in casa.",
           "art": "l6-voce",
-          "start": 15.7125,
-          "end": 18.4875,
-          "duration": 2.775
+          "start": 16.95,
+          "end": 20.025,
+          "duration": 3.075
         },
         {
-          "en": "Years after that first robot call in the night, the voice was back.",
-          "it": "Anni dopo quella prima chiamata robotica nella notte, la voce è tornata.",
+          "en": "In 2025, years after that first robot call in the night, the voice was back.",
+          "it": "Nel 2025, anni dopo quella prima chiamata robotica nella notte, la voce è tornata.",
           "art": "l6-voce",
-          "start": 18.8875,
-          "end": 23.136,
-          "duration": 4.2485
+          "start": 20.425,
+          "end": 26.352,
+          "duration": 5.927
         }
       ],
       "audio": "audio/l6-voce-en.mp3",
@@ -200,7 +200,7 @@
         "kind": "doc",
         "disclosure": "Module cards from the Tuotempo 20 graphics (marketing, 2026); the data inside the cards is invented"
       },
-      "notes": "M.: nel 2023 riunioni lunghe fra Gianfranco, Donatello e M.; Donatello «il Voice ha i giorni contati, il futuro è la chat», Gianfranco «non ci sono risorse», M. «servono prodotti nuovi»; make or buy → in house. Formulazione prudente: nessun anno in voce (riunioni 2023 per M., schede Voice e Chat Assistant 2025) e «Years after that first robot call» invece di «fourteen years». ATTESA CLAUDE: dubbio 6. Stop: schede 14 e 15 della grafica Tuotempo 20.",
+      "notes": "M.: nel 2023 riunioni lunghe fra Gianfranco, Donatello e M.; Donatello «il Voice ha i giorni contati, il futuro è la chat», Gianfranco «non ci sono risorse», M. «servono prodotti nuovi»; make or buy → in house. Claude: decisione 2023, uscita 2025 (schede di Nicolò); nessun legame noto con Leadflow 2023. Voce: «In 2023, long meetings…» e «In 2025, years after that first robot call…» (niente «fourteen years»). Stop: schede 14 e 15 della grafica Tuotempo 20.",
       "incomplete": false
     },
     {
@@ -211,41 +211,41 @@
         "l6-scommesse"
       ],
       "narration": {
-        "en": "Then came two bets. The first was the Marketplace. The second was Noa Notes: for the first time, a product for the doctor, not for the patient. It did not catch on… but the whole company threw itself into it, with an enthusiasm that was a lesson of its own.",
-        "it": "Poi arrivano due scommesse. La prima è il Marketplace. La seconda è Noa Notes: per la prima volta un prodotto per il medico, non per il paziente. Non ha attecchito… ma tutta l’azienda ci si è buttata, con un entusiasmo che è stato una lezione a sé."
+        "en": "Then came two bets. The first was the Marketplace, a bet for 2025. The second was Noa Notes: in 2024 we built our first product for doctors, not for the patient. In 2025 we gave it everything: it did not catch on… but the whole company threw itself into it, with an enthusiasm that was a lesson of its own.",
+        "it": "Poi arrivano due scommesse. La prima è il Marketplace, una scommessa del 2025. La seconda è Noa Notes: nel 2024 abbiamo costruito il primo prodotto per i medici, non per il paziente. Nel 2025 ci abbiamo messo tutto: non ha attecchito… ma tutta l’azienda ci si è buttata, con un entusiasmo che è stato una lezione a sé."
       },
       "cues": [
         {
           "en": "Then came two bets.",
           "it": "Poi arrivano due scommesse.",
           "art": "l6-scommesse",
-          "start": 0.1,
-          "end": 1.2875,
-          "duration": 1.1875
+          "start": 0.0875,
+          "end": 1.25,
+          "duration": 1.1625
         },
         {
-          "en": "The first was the Marketplace.",
-          "it": "La prima è il Marketplace.",
+          "en": "The first was the Marketplace, a bet for 2025.",
+          "it": "La prima è il Marketplace, una scommessa del 2025.",
           "art": "l6-scommesse",
-          "start": 1.7,
-          "end": 3.4125,
-          "duration": 1.7125
+          "start": 1.6625,
+          "end": 5.2,
+          "duration": 3.5375
         },
         {
-          "en": "The second was Noa Notes: for the first time, a product for the doctor, not for the patient.",
-          "it": "La seconda è Noa Notes: per la prima volta un prodotto per il medico, non per il paziente.",
+          "en": "The second was Noa Notes: in 2024 we built our first product for doctors, not for the patient.",
+          "it": "La seconda è Noa Notes: nel 2024 abbiamo costruito il primo prodotto per i medici, non per il paziente.",
           "art": "l6-scommesse",
-          "start": 3.825,
-          "end": 9.35,
-          "duration": 5.525
+          "start": 5.6125,
+          "end": 11.9375,
+          "duration": 6.325
         },
         {
-          "en": "It did not catch on… but the whole company threw itself into it, with an enthusiasm that was a lesson of its own.",
-          "it": "Non ha attecchito… ma tutta l’azienda ci si è buttata, con un entusiasmo che è stato una lezione a sé.",
+          "en": "In 2025 we gave it everything: it did not catch on… but the whole company threw itself into it, with an enthusiasm that was a lesson of its own.",
+          "it": "Nel 2025 ci abbiamo messo tutto: non ha attecchito… ma tutta l’azienda ci si è buttata, con un entusiasmo che è stato una lezione a sé.",
           "art": "l6-scommesse",
-          "start": 9.7625,
-          "end": 16.752,
-          "duration": 6.9895
+          "start": 12.3375,
+          "end": 21.888,
+          "duration": 9.5505
         }
       ],
       "audio": "audio/l6-scommesse-en.mp3",
@@ -255,7 +255,7 @@
         "kind": "doc",
         "disclosure": "Module cards from the Tuotempo 20 graphics (marketing, 2026); the data inside the cards is invented"
       },
-      "notes": "M.: nel 2025 due scommesse, Marketplace (base del successo 2026) e Noa Notes (prodotto per il medico, non ha attecchito nel mercato Enterprise di Spagna e Italia, ma grande impegno di tutti). Formulazione prudente: «Then came two bets» (nessun anno: scheda Noa Notes 2024, vendita 2025; Marketplace 2018/2019 per N.). ATTESA CLAUDE: dubbio 8. Stop: schede Marketplace e Noa Notes.",
+      "notes": "M. e decisioni Lele 27/11 + Claude: Marketplace nasce nel 2018/19 (anno di Nicolò, scheda del carosello) e torna come scommessa del 2025 e successo del 2026; Noa Notes prodotto nel 2024, spinta commerciale nel 2025 (voce: «in 2024 we built our first product for doctors… in 2025 we gave it everything»). Non ha attecchito nel mercato Enterprise di Spagna e Italia, ma grande impegno di tutti. Stop: schede Marketplace e Noa Notes.",
       "incomplete": false
     },
     {
@@ -470,7 +470,7 @@
         "kind": "doc",
         "disclosure": "The full grid of the Tuotempo 20 graphics (marketing, 2026); the data inside the cards is invented"
       },
-      "notes": "Chiusura proposta da M.: successo di Voice e Chat AI e crescita dei profili Marketplace in Spagna e Italia nel 2026; Claim Hub (Lele 24/11) nella griglia. «twenty years ago» invece di un anno (regola: nascita «tra il 2005 e il 2006»). Stop: carosello dei moduli (schede di Nicolò in ordine cronologico, anno a pennarello; richiesta di Lele 27/11), poi la griglia_bento della grafica Tuotempo 20. Anni: readme e timeline di Nicolò; Marketplace «2018–19» e Noa Notes 2024 dal master (non sono sulla timeline). ATTESA CLAUDE: anni di Voice/Chat (2023 per M., 2025 sulle schede), Noa Notes (2024 o 2025), Marketplace (2018/19 o 2025).",
+      "notes": "Chiusura proposta da M.: successo di Voice e Chat AI e crescita dei profili Marketplace in Spagna e Italia nel 2026; Claim Hub (Lele 24/11) nella griglia. «twenty years ago» invece di un anno (regola: nascita «tra il 2005 e il 2006»; dubbio Agenda 2006 ancora aperto). Stop: carosello dei moduli, poi la griglia_bento. Anni del carosello (Claude/Lele): Voice e Chat 2025 (uscita; decisione 2023), Noa Notes 2024 (prodotto; spinta 2025 in voce), Marketplace 2018–19 (nascita; scommessa 2025 in voce). Restano aperti: Online payment 2013 vs fine 2012 per Don; Agenda 2006 vs «tra il 2005 e il 2006».",
       "incomplete": false
     }
   ],

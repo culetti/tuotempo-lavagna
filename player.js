@@ -12,11 +12,15 @@ const BOARDS=ONLY?[ONLY]:ALL_BOARDS;const PLAY_SECTIONS=BOARDS.reduce((n,b)=>n+b
 const boardOf=id=>BOARDS.find(b=>b.sections.includes(id))||BOARDS[0];
 let nameGag=null;let cam={cx:900,cy:480,w:2000},objects={},handImage=null,startAt=0;
 let speed=Math.max(.02,Math.min(20,Number(new URLSearchParams(location.search).get('speed'))||1));
+// Continuous playback (?auto=1 or C): photo stops, the name card, empty pauses, the end of a board and the final grid after the carousel all advance on their own after AUTO_HOLD ms. Space pauses and resumes. Manual mode (the default) still waits for Space on each stop.
+const AUTO_HOLD=6000;
+let continuous=new URLSearchParams(location.search).get('auto')==='1';
 const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
 class Cancelled extends Error{}
 function loadImage(src){return new Promise((res,rej)=>{const im=new Image();im.onload=()=>res(im);im.onerror=()=>rej(new Error('Cannot load image: '+src.slice(0,80)));im.src=src;});}
 function setPhase(p){phase=p;document.body.dataset.phase=p;updateStatus();}
-function updateStatus(){const names={loading:'Loading…',ready:'Ready · EN',camera:'',drawing:'',hold:'',photo:'Stop · Space to continue',carousel:'Modules · → to skip',pause:'Stop · Space to continue',boardEnd:'End of board · Space to continue',name:'The name · Space to continue',final:'',ended:'All boards done · R to restart'};const sc=['camera','drawing','hold','photo','pause','name','carousel'].includes(phase)&&stage!=='finale'?sceneNow():'';$('status').textContent=paused?'Paused · '+sc+' · Space to resume':[sc,names[phase]??''].filter(Boolean).join(' · ')+(noVoice&&['drawing','hold'].includes(phase)?' · no voice':'');}
+function updateStatus(){const autoStop='Continuous · Space to pause';
+ const names={loading:'Loading…',ready:'Ready · EN',camera:'',drawing:'',hold:'',photo:continuous?autoStop:'Stop · Space to continue',carousel:'Modules · → to skip',pause:continuous?autoStop:'Stop · Space to continue',boardEnd:continuous?autoStop:'End of board · Space to continue',name:continuous?autoStop:'The name · Space to continue',final:'',ended:'All boards done · R to restart'};const sc=['camera','drawing','hold','photo','pause','name','carousel'].includes(phase)&&stage!=='finale'?sceneNow():'';$('status').textContent=paused?'Paused · '+sc+' · Space to resume':[sc,names[phase]??''].filter(Boolean).join(' · ')+(noVoice&&['drawing','hold'].includes(phase)?' · no voice':'');}
 function subtitle(cue=currentCue){showSubtitleAt(cue, cue===currentCue?subProgress:0);}
 let subProgress=0;
 function splitSubtitle(text, maxLen=72){
@@ -190,7 +194,17 @@ async function playCarousel(c,token){check(token);const ov=$('carousel');const e
   if(paused){last=now;requestAnimationFrame(tick);return;}if(last!==null)car.ms+=Math.min(100,Math.max(0,now-last))*speed;last=now;
   carFrame(c,els,Math.min(car.ms,total));if(car.ms>=total)res();else requestAnimationFrame(tick);};requestAnimationFrame(tick);});}
 async function startAudio(section,token,at=0){if(!section.audio)return null;const a=new Audio(section.audio);a.playbackRate=speed;audio=a;try{if(at>0){if(a.readyState<1)await new Promise(r=>a.addEventListener('loadedmetadata',r,{once:true}));check(token);a.currentTime=at;}await a.play();check(token);if(paused)a.pause();return a;}catch(e){if(e instanceof Cancelled)throw e;clearAudio();noVoice=true;updateStatus();return null;}}
-function waitForNext(token){check(token);return new Promise((resolve,reject)=>{waiter={token,resolve,reject};});}
+function waitForNext(token){check(token);return new Promise((resolve,reject)=>{const w={token,resolve,reject};waiter=w;armAutoWait(w);});}
+function armAutoWait(w){if(!w)w=waiter;if(!continuous||!w)return;
+ const go=()=>{if(!continuous||waiter!==w)return;holdFrames(AUTO_HOLD,w.token).then(()=>{if(continuous&&waiter===w)next();}).catch(()=>{});};
+ const ready=()=>{if(!continuous||waiter!==w)return;if(paused||clipBusy()){requestAnimationFrame(ready);return;}go();};
+ ready();}
+function setContinuous(on,silent){continuous=!!on;document.body.dataset.continuous=continuous?'1':'';
+ const lab=continuous?'Continuous on':'Continuous off';const btn=$('autoBtn');if(btn){btn.textContent=lab;btn.title='C · continuous playback, stops advance after 6 s';}
+ const st=$('startStops');if(st)st.textContent=continuous?'Continuous playback · photo stops advance after 6 s (?auto=1, C to turn off)':'Subtitles EN / IT (I) · C continuous playback (?auto=1)';
+ if(!silent)uiToast(continuous?'Continuous playback · stops advance after 6 s':'Manual stops · Space to continue');
+ if(waiter)armAutoWait(waiter);}
+
 async function showPhoto(section,token){check(token);stage='stop';clearAudio();subtitle(null);hand=null;render();const ph=section.photo;
  if(!ph){setPhase('pause');await waitForNext(token);check(token);return;}
  if(ph.carousel)await playCarousel(ph.carousel,token);
@@ -363,7 +377,7 @@ function sceneNow(){const f=FLAT[curIdx];return f?'Scene '+sceneNo(f)+' · '+mms
 // «Share this moment»: link to the current point, #s=2.3&t=04:12 (t wins; s alone = start of that scene).
 const SITE='https://culetti.github.io/tuotempo-lavagna/';
 function shareLink(){const t=phase==='ready'?(pendingStart?pendingStart.t:0):position();const f=FLAT[flatAt(Math.min(t,TOTAL-0.01))];
- const base=/^https?:$/.test(location.protocol)?location.origin+location.pathname:SITE;const q=ONLY?'?lavagna='+(ALL_BOARDS.indexOf(ONLY)+1):'';return base+q+'#s='+sceneNo(f)+'&t='+mmss(t);}
+ const base=/^https?:$/.test(location.protocol)?location.origin+location.pathname:SITE;const qs=new URLSearchParams();if(ONLY)qs.set('lavagna',String(ALL_BOARDS.indexOf(ONLY)+1));if(continuous)qs.set('auto','1');const q=qs.toString();return base+(q?'?'+q:'')+'#s='+sceneNo(f)+'&t='+mmss(t);}
 function share(){const url=shareLink();const box=$('shareBox');
  const fallback=()=>{box.querySelector('input').value=url;box.classList.add('on');const i=box.querySelector('input');i.focus();i.select();};
  if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(url).then(()=>{box.classList.remove('on');uiToast('Link copied · '+url.replace(/^https?:\/\//,''));},fallback);else fallback();}
@@ -385,22 +399,22 @@ window.addEventListener('hashchange',()=>{const t=parseMoment();if(t==null||phas
 // ←/→/R/seek resume playback from the new point; + − and I work while paused and keep the pause.
 let paused=false,clipPending=false,noVoice=false;
 const clipBusy=()=>clipPending||(photoVideo&&!photoVideo.ended);
-function canPause(){if(['loading','ready','error','ended','boardEnd','name','pause'].includes(phase))return false;if(waiter)return !!clipBusy();return true;}
+function canPause(){if(['loading','ready','error','ended'].includes(phase))return false;if(continuous)return true;if(['boardEnd','name','pause'].includes(phase))return false;if(waiter)return !!clipBusy();return true;}
 function setPaused(on){paused=on;document.body.dataset.paused=on?'1':'';$('frame').classList.toggle('paused',on);const b=$('playBtn');if(b){b.textContent=on?'▶ Resume':'❚❚ Pause';b.title=(on?'Resume':'Pause')+' · Space or click on the board';}
  if(on){if(audio)audio.pause();if(photoVideo)photoVideo.pause();updateStatus();uiPoke(true);}else{updateStatus();uiPoke(true);}}
 function pause(){if(paused||!canPause())return false;setPaused(true);return true;}
 function resume(){if(!paused)return false;setPaused(false);if(audio&&!audio.ended)audio.play().catch(()=>{});if(photoVideo&&!photoVideo.ended)photoVideo.play().catch(()=>{});return true;}
 function togglePause(){if(paused)return resume();return pause();}
 // Space / click on the board: start, resume, pause, or continue from a stop.
-function press(){if(phase==='loading')return;if(paused){resume();return;}if(phase==='ready'){startFromReady();return;}if(waiter&&!clipBusy()){next();return;}if(!pause()&&waiter)next();}
+function press(){if(phase==='loading')return;if(paused){resume();return;}if(phase==='ready'){startFromReady();return;}if(continuous){pause();return;}if(waiter&&!clipBusy()){next();return;}if(!pause()&&waiter)next();}
 function toggleLanguage(){lang=lang==='en'?'it':'en';subtitle();$('langBtn').textContent='Subtitles '+lang.toUpperCase();}
 function showError(e){console.error(e);cancel();$('error').style.display='block';$('error').textContent='Cannot open the whiteboard: '+e.message;setPhase('error');}
-async function init(){if(ONLY){const t='TuoTempo · '+boardLabel(ONLY);document.title=t;const y=document.querySelector('#start p');if(y)y.textContent=boardLabel(ONLY);}try{const entries=await Promise.all(Object.entries(DATA.art).map(async([key,a])=>{const image=await loadImage(a.src),mask=document.createElement('canvas'),comp=document.createElement('canvas');mask.width=comp.width=a.w;mask.height=comp.height=a.h;const o={...a,image,mask,comp,scale:a.width/a.w,dirty:true,shown:false,progress:0};prepareSegments(o);return [key,o];}));objects=Object.fromEntries(entries);handImage=await loadImage(DATA.hand.src);await document.fonts.ready;$('loading').style.display='none';setPhase('ready');render();const t0=parseMoment();if(t0!=null)prepareMoment(t0);}catch(e){showError(e);}}
+async function init(){if(ONLY){const t='TuoTempo · '+boardLabel(ONLY);document.title=t;const y=document.querySelector('#start p');if(y)y.textContent=boardLabel(ONLY);}try{const entries=await Promise.all(Object.entries(DATA.art).map(async([key,a])=>{const image=await loadImage(a.src),mask=document.createElement('canvas'),comp=document.createElement('canvas');mask.width=comp.width=a.w;mask.height=comp.height=a.h;const o={...a,image,mask,comp,scale:a.width/a.w,dirty:true,shown:false,progress:0};prepareSegments(o);return [key,o];}));objects=Object.fromEntries(entries);handImage=await loadImage(DATA.hand.src);await document.fonts.ready;$('loading').style.display='none';setPhase('ready');render();setContinuous(continuous,true);const t0=parseMoment();if(t0!=null)prepareMoment(t0);}catch(e){showError(e);}}
 $('frame').addEventListener('click',e=>{if(!e.target.closest('#toolbar'))press();});
 $('nextBtn').onclick=next;$('playBtn').onclick=()=>{if(phase==='ready')startFromReady();else togglePause();};$('shareBtn').onclick=e=>{e.stopPropagation();share();};$('shareBox').addEventListener('click',e=>e.stopPropagation());$('shareBox').querySelector('button').onclick=e=>{e.stopPropagation();$('shareBox').classList.remove('on');};$('resetBtn').onclick=()=>{if(phase!=='loading')run();};$('langBtn').onclick=toggleLanguage;
 function fullscreen(){if(document.fullscreenElement){if(document.exitFullscreen)document.exitFullscreen().catch(()=>{});}else if($('frame').requestFullscreen)$('frame').requestFullscreen().catch(()=>{});}
-$('fullBtn').onclick=fullscreen;$('backBtn').onclick=skipBack;$('fwdBtn').onclick=skipForward;$('speedBtn').onclick=()=>setSpeed(SPEEDS[(SPEEDS.indexOf(speed)+1)%SPEEDS.length]||1);buildSeek();setSpeed(speed);$('hideBtn').onclick=()=>uiSetMode(uiMode==='hidden'?'auto':'hidden');uiInit();
-document.addEventListener('keydown',e=>{if(e.repeat||e.altKey||e.ctrlKey||e.metaKey||['INPUT','TEXTAREA','SELECT'].includes(e.target.tagName))return;const k=e.key.toLowerCase();if(e.code==='Space'){e.preventDefault();press();}else if(e.key==='ArrowRight'){e.preventDefault();skipForward();}else if(e.key==='ArrowLeft'){e.preventDefault();skipBack();}else if(e.key==='+'||e.key==='='){e.preventDefault();speedStep(1);}else if(e.key==='-'||e.key==='_'){e.preventDefault();speedStep(-1);}else if(k==='r'){e.preventDefault();if(phase!=='loading')run();}else if(k==='i')toggleLanguage();else if(k==='f')fullscreen();else if(k==='h')uiCycle();});
+$('fullBtn').onclick=fullscreen;$('backBtn').onclick=skipBack;$('fwdBtn').onclick=skipForward;$('speedBtn').onclick=()=>setSpeed(SPEEDS[(SPEEDS.indexOf(speed)+1)%SPEEDS.length]||1);$('autoBtn').onclick=e=>{e.stopPropagation();setContinuous(!continuous);};buildSeek();setSpeed(speed);$('hideBtn').onclick=()=>uiSetMode(uiMode==='hidden'?'auto':'hidden');uiInit();
+document.addEventListener('keydown',e=>{if(e.repeat||e.altKey||e.ctrlKey||e.metaKey||['INPUT','TEXTAREA','SELECT'].includes(e.target.tagName))return;const k=e.key.toLowerCase();if(e.code==='Space'){e.preventDefault();press();}else if(e.key==='ArrowRight'){e.preventDefault();skipForward();}else if(e.key==='ArrowLeft'){e.preventDefault();skipBack();}else if(e.key==='+'||e.key==='='){e.preventDefault();speedStep(1);}else if(e.key==='-'||e.key==='_'){e.preventDefault();speedStep(-1);}else if(k==='r'){e.preventDefault();if(phase!=='loading')run();}else if(k==='c'){e.preventDefault();setContinuous(!continuous);}else if(k==='i')toggleLanguage();else if(k==='f')fullscreen();else if(k==='h')uiCycle();});
 // Read-only diagnostics for local verification; no network, telemetry or external API.
-window.Whiteboard={getState:()=>({status:$('status').textContent,hint:$('startHint').classList.contains('on')?$('startHint').textContent:null,pending:pendingStart&&pendingStart.t,waiting:!!waiter,phase,lang,section:currentSection?.id,cue:currentCue?.en,token:runToken,shown:Object.keys(objects).filter(k=>objects[k].shown),cam:{...cam},nameFilter:nameGag?{...nameGag.frame}:null,finalProgress,finals:{...finals},board:currentSection?boardOf(currentSection.id).id:null,speed,stage,curIdx,pos:position(),total:TOTAL,audioTime:audio?audio.currentTime:null,audioRate:audio?audio.playbackRate:null,paused,clipTime:photoVideo?photoVideo.currentTime:null,clipPaused:photoVideo?photoVideo.paused:null,carousel:car?{ms:Math.round(car.ms),total:car.total}:null,progress:Object.fromEntries(Object.entries(objects).filter(([k,o])=>o.shown).map(([k,o])=>[k,o.progress]))}),next,press,pause,resume,shareLink,share,restart:run,toggleLanguage,seekTo,skipForward,skipBack,setSpeed};
+window.Whiteboard={getState:()=>({status:$('status').textContent,hint:$('startHint').classList.contains('on')?$('startHint').textContent:null,pending:pendingStart&&pendingStart.t,waiting:!!waiter,phase,lang,section:currentSection?.id,cue:currentCue?.en,token:runToken,shown:Object.keys(objects).filter(k=>objects[k].shown),cam:{...cam},nameFilter:nameGag?{...nameGag.frame}:null,finalProgress,finals:{...finals},board:currentSection?boardOf(currentSection.id).id:null,speed,stage,curIdx,pos:position(),total:TOTAL,audioTime:audio?audio.currentTime:null,audioRate:audio?audio.playbackRate:null,paused,continuous,clipTime:photoVideo?photoVideo.currentTime:null,clipPaused:photoVideo?photoVideo.paused:null,carousel:car?{ms:Math.round(car.ms),total:car.total}:null,progress:Object.fromEntries(Object.entries(objects).filter(([k,o])=>o.shown).map(([k,o])=>[k,o.progress]))}),next,press,pause,resume,shareLink,share,restart:run,toggleLanguage,seekTo,skipForward,skipBack,setSpeed,setContinuous};
 init();

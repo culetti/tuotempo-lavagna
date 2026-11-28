@@ -2,12 +2,12 @@
  "voice": "en-US-EmmaMultilingualNeural",
  "rate": "+0%",
  "boundary": "WordBoundary",
- "text": "Then came two bets. The first was the Marketplace. The second was Noa Notes: for the first time, a product for the doctor, not for the patient. It did not catch on\u2026 but the whole company threw itself into it, with an enthusiasm that was a lesson of its own.",
- "spoken": "Then came two bets. The first was the Marketplace. The second was Noa Notes: for the first time, a product for the doctor, not for the patient. It did not catch on\u2026 but the whole company threw itself into it, with an enthusiasm that was a lesson of its own.",
+ "text": "Then came two bets. The first was the Marketplace, a bet for 2025. The second was Noa Notes: in 2024 we built our first product for doctors, not for the patient. In 2025 we gave it everything: it did not catch on\u2026 but the whole company threw itself into it, with an enthusiasm that was a lesson of its own.",
+ "spoken": "Then came two bets. The first was the Marketplace, a bet for 2025. The second was Noa Notes: in 2024 we built our first product for doctors, not for the patient. In 2025 we gave it everything: it did not catch on\u2026 but the whole company threw itself into it, with an enthusiasm that was a lesson of its own.",
  "words": [
   {
-   "offset": 1000000,
-   "duration": 1750000,
+   "offset": 875000,
+   "duration": 1875000,
    "text": "Then"
   },
   {
@@ -17,242 +17,282 @@
   },
   {
    "offset": 5375000,
-   "duration": 1875000,
+   "duration": 1750000,
    "text": "two"
   },
   {
-   "offset": 7375000,
-   "duration": 5500000,
+   "offset": 7250000,
+   "duration": 5250000,
    "text": "bets"
   },
   {
-   "offset": 17000000,
+   "offset": 16625000,
    "duration": 875000,
    "text": "The"
   },
   {
-   "offset": 18000000,
+   "offset": 17625000,
    "duration": 3750000,
    "text": "first"
   },
   {
-   "offset": 21875000,
-   "duration": 1500000,
+   "offset": 21500000,
+   "duration": 1250000,
    "text": "was"
   },
   {
-   "offset": 23500000,
-   "duration": 875000,
+   "offset": 22875000,
+   "duration": 1000000,
    "text": "the"
   },
   {
-   "offset": 24500000,
-   "duration": 9625000,
+   "offset": 24000000,
+   "duration": 8375000,
    "text": "Marketplace"
   },
   {
-   "offset": 38250000,
+   "offset": 35500000,
+   "duration": 750000,
+   "text": "a"
+  },
+  {
+   "offset": 36375000,
+   "duration": 2125000,
+   "text": "bet"
+  },
+  {
+   "offset": 38625000,
+   "duration": 1500000,
+   "text": "for"
+  },
+  {
+   "offset": 40250000,
+   "duration": 11750000,
+   "text": "2025"
+  },
+  {
+   "offset": 56125000,
    "duration": 750000,
    "text": "The"
   },
   {
-   "offset": 39125000,
-   "duration": 4125000,
+   "offset": 57000000,
+   "duration": 3875000,
    "text": "second"
   },
   {
-   "offset": 43375000,
-   "duration": 1750000,
+   "offset": 61000000,
+   "duration": 1625000,
    "text": "was"
   },
   {
-   "offset": 45250000,
-   "duration": 2375000,
+   "offset": 62750000,
+   "duration": 2500000,
    "text": "Noa"
   },
   {
-   "offset": 47750000,
-   "duration": 4750000,
+   "offset": 65375000,
+   "duration": 5000000,
    "text": "Notes"
   },
   {
-   "offset": 55750000,
+   "offset": 74375000,
+   "duration": 10375000,
+   "text": "in 2024"
+  },
+  {
+   "offset": 84875000,
+   "duration": 1125000,
+   "text": "we"
+  },
+  {
+   "offset": 86125000,
+   "duration": 2875000,
+   "text": "built"
+  },
+  {
+   "offset": 89125000,
+   "duration": 1125000,
+   "text": "our"
+  },
+  {
+   "offset": 90375000,
+   "duration": 3250000,
+   "text": "first"
+  },
+  {
+   "offset": 93750000,
+   "duration": 3750000,
+   "text": "product"
+  },
+  {
+   "offset": 97625000,
+   "duration": 1500000,
+   "text": "for"
+  },
+  {
+   "offset": 99250000,
+   "duration": 5875000,
+   "text": "doctors"
+  },
+  {
+   "offset": 107750000,
+   "duration": 2500000,
+   "text": "not"
+  },
+  {
+   "offset": 110375000,
    "duration": 1375000,
    "text": "for"
   },
   {
-   "offset": 57250000,
-   "duration": 1000000,
-   "text": "the"
-  },
-  {
-   "offset": 58375000,
-   "duration": 3625000,
-   "text": "first"
-  },
-  {
-   "offset": 62125000,
-   "duration": 3500000,
-   "text": "time"
-  },
-  {
-   "offset": 67750000,
-   "duration": 500000,
-   "text": "a"
-  },
-  {
-   "offset": 68375000,
-   "duration": 4000000,
-   "text": "product"
-  },
-  {
-   "offset": 72500000,
-   "duration": 1250000,
-   "text": "for"
-  },
-  {
-   "offset": 73875000,
-   "duration": 1000000,
-   "text": "the"
-  },
-  {
-   "offset": 75000000,
-   "duration": 5000000,
-   "text": "doctor"
-  },
-  {
-   "offset": 82375000,
-   "duration": 2375000,
-   "text": "not"
-  },
-  {
-   "offset": 84875000,
-   "duration": 1250000,
-   "text": "for"
-  },
-  {
-   "offset": 86250000,
+   "offset": 111875000,
    "duration": 875000,
    "text": "the"
   },
   {
-   "offset": 87250000,
-   "duration": 6250000,
+   "offset": 112875000,
+   "duration": 6500000,
    "text": "patient"
   },
   {
-   "offset": 97625000,
-   "duration": 1000000,
-   "text": "It"
+   "offset": 123375000,
+   "duration": 11375000,
+   "text": "In 2025"
   },
   {
-   "offset": 98750000,
+   "offset": 134875000,
+   "duration": 1000000,
+   "text": "we"
+  },
+  {
+   "offset": 136000000,
+   "duration": 2250000,
+   "text": "gave"
+  },
+  {
+   "offset": 138375000,
+   "duration": 1250000,
+   "text": "it"
+  },
+  {
+   "offset": 139750000,
+   "duration": 6125000,
+   "text": "everything"
+  },
+  {
+   "offset": 152000000,
+   "duration": 750000,
+   "text": "it"
+  },
+  {
+   "offset": 152875000,
    "duration": 1375000,
    "text": "did"
   },
   {
-   "offset": 100250000,
+   "offset": 154375000,
    "duration": 2125000,
    "text": "not"
   },
   {
-   "offset": 102500000,
-   "duration": 3375000,
+   "offset": 156625000,
+   "duration": 3125000,
    "text": "catch"
   },
   {
-   "offset": 106000000,
-   "duration": 3125000,
+   "offset": 159875000,
+   "duration": 2750000,
    "text": "on"
   },
   {
-   "offset": 112875000,
-   "duration": 1375000,
+   "offset": 165125000,
+   "duration": 1500000,
    "text": "but"
   },
   {
-   "offset": 114375000,
-   "duration": 750000,
+   "offset": 166750000,
+   "duration": 875000,
    "text": "the"
   },
   {
-   "offset": 115250000,
+   "offset": 167750000,
    "duration": 2625000,
    "text": "whole"
   },
   {
-   "offset": 118000000,
+   "offset": 170500000,
    "duration": 4625000,
    "text": "company"
   },
   {
-   "offset": 122750000,
+   "offset": 175250000,
    "duration": 2125000,
    "text": "threw"
   },
   {
-   "offset": 125000000,
+   "offset": 177500000,
    "duration": 4375000,
    "text": "itself"
   },
   {
-   "offset": 129500000,
-   "duration": 3250000,
+   "offset": 182000000,
+   "duration": 3000000,
    "text": "into"
   },
   {
-   "offset": 132875000,
-   "duration": 2000000,
+   "offset": 185125000,
+   "duration": 1750000,
    "text": "it"
   },
   {
-   "offset": 137750000,
+   "offset": 189625000,
    "duration": 1625000,
    "text": "with"
   },
   {
-   "offset": 139500000,
-   "duration": 1000000,
+   "offset": 191375000,
+   "duration": 875000,
    "text": "an"
   },
   {
-   "offset": 140625000,
-   "duration": 8750000,
+   "offset": 192375000,
+   "duration": 8500000,
    "text": "enthusiasm"
   },
   {
-   "offset": 149500000,
+   "offset": 201000000,
    "duration": 1250000,
    "text": "that"
   },
   {
-   "offset": 150875000,
-   "duration": 1250000,
+   "offset": 202375000,
+   "duration": 1375000,
    "text": "was"
   },
   {
-   "offset": 152250000,
-   "duration": 750000,
+   "offset": 203875000,
+   "duration": 625000,
    "text": "a"
   },
   {
-   "offset": 153125000,
+   "offset": 204625000,
    "duration": 4000000,
    "text": "lesson"
   },
   {
-   "offset": 157250000,
-   "duration": 1000000,
+   "offset": 208750000,
+   "duration": 875000,
    "text": "of"
   },
   {
-   "offset": 158375000,
-   "duration": 1750000,
+   "offset": 209750000,
+   "duration": 1500000,
    "text": "its"
   },
   {
-   "offset": 160250000,
-   "duration": 3625000,
+   "offset": 211375000,
+   "duration": 3875000,
    "text": "own"
   }
  ]

@@ -2,252 +2,257 @@
  "voice": "en-US-EmmaMultilingualNeural",
  "rate": "+0%",
  "boundary": "WordBoundary",
- "text": "Then, in 2020, the world stopped. Doctors began to see their patients through a screen, and Tuotempo added video consultations. When the race was over, it was time to find the right size: a lighter, more agile ship. Chaotic, intense years\u2026 but they proved one thing: the potential was real.",
- "spoken": "Then, in 2020, the world stopped. Doctors began to see their patients through a screen, and Tuotempo added video consultations. When the race was over, it was time to find the right size: a lighter, more agile ship. Chaotic, intense years\u2026 but they proved one thing: the potential was real.",
+ "text": "Then, in 2020, when the world stopped. Doctors began to see their patients through a screen, and Tuotempo added video consultations. When the race was over, it was time to find the right size: a lighter, more agile ship. Chaotic, intense years\u2026 but they proved one thing: the potential was real.",
+ "spoken": "Then, in 2020, when the world stopped. Doctors began to see their patients through a screen, and Tuotempo added video consultations. When the race was over, it was time to find the right size: a lighter, more agile ship. Chaotic, intense years\u2026 but they proved one thing: the potential was real.",
  "words": [
   {
    "offset": 875000,
-   "duration": 1750000,
+   "duration": 2125000,
    "text": "Then"
   },
   {
-   "offset": 2875000,
+   "offset": 3250000,
    "duration": 9500000,
    "text": "in 2020"
   },
   {
-   "offset": 14250000,
-   "duration": 1125000,
+   "offset": 15625000,
+   "duration": 1375000,
+   "text": "when"
+  },
+  {
+   "offset": 17125000,
+   "duration": 875000,
    "text": "the"
   },
   {
-   "offset": 15500000,
+   "offset": 18125000,
    "duration": 3125000,
    "text": "world"
   },
   {
-   "offset": 18750000,
-   "duration": 5875000,
+   "offset": 21375000,
+   "duration": 6000000,
    "text": "stopped"
   },
   {
-   "offset": 28750000,
-   "duration": 4375000,
+   "offset": 31500000,
+   "duration": 4625000,
    "text": "Doctors"
   },
   {
-   "offset": 33250000,
-   "duration": 3250000,
+   "offset": 36250000,
+   "duration": 3375000,
    "text": "began"
   },
   {
-   "offset": 36625000,
+   "offset": 39750000,
    "duration": 1000000,
    "text": "to"
   },
   {
-   "offset": 37750000,
-   "duration": 2000000,
+   "offset": 40875000,
+   "duration": 1875000,
    "text": "see"
   },
   {
-   "offset": 39875000,
-   "duration": 1500000,
+   "offset": 42875000,
+   "duration": 1625000,
    "text": "their"
   },
   {
-   "offset": 41500000,
+   "offset": 44625000,
    "duration": 5125000,
    "text": "patients"
   },
   {
-   "offset": 46750000,
-   "duration": 1750000,
+   "offset": 49875000,
+   "duration": 1875000,
    "text": "through"
   },
   {
-   "offset": 48625000,
-   "duration": 625000,
+   "offset": 51875000,
+   "duration": 500000,
    "text": "a"
   },
   {
-   "offset": 49375000,
-   "duration": 5375000,
+   "offset": 52500000,
+   "duration": 5500000,
    "text": "screen"
   },
   {
-   "offset": 58125000,
-   "duration": 1125000,
+   "offset": 61250000,
+   "duration": 1250000,
    "text": "and"
   },
   {
-   "offset": 59375000,
+   "offset": 62625000,
    "duration": 6625000,
    "text": "Tuotempo"
   },
   {
-   "offset": 66125000,
-   "duration": 2875000,
+   "offset": 69375000,
+   "duration": 3000000,
    "text": "added"
   },
   {
-   "offset": 69125000,
+   "offset": 72500000,
    "duration": 3375000,
    "text": "video"
   },
   {
-   "offset": 72625000,
-   "duration": 10750000,
+   "offset": 76000000,
+   "duration": 11000000,
    "text": "consultations"
   },
   {
-   "offset": 87500000,
-   "duration": 1250000,
+   "offset": 91250000,
+   "duration": 1375000,
    "text": "When"
   },
   {
-   "offset": 88875000,
-   "duration": 875000,
+   "offset": 92750000,
+   "duration": 1000000,
    "text": "the"
   },
   {
-   "offset": 89875000,
-   "duration": 2750000,
+   "offset": 93875000,
+   "duration": 2625000,
    "text": "race"
   },
   {
-   "offset": 92750000,
-   "duration": 1750000,
-   "text": "was"
-  },
-  {
-   "offset": 94625000,
-   "duration": 3375000,
-   "text": "over"
-  },
-  {
-   "offset": 99625000,
-   "duration": 750000,
-   "text": "it"
-  },
-  {
-   "offset": 100500000,
-   "duration": 1625000,
-   "text": "was"
-  },
-  {
-   "offset": 102250000,
-   "duration": 2500000,
-   "text": "time"
-  },
-  {
-   "offset": 104875000,
-   "duration": 1000000,
-   "text": "to"
-  },
-  {
-   "offset": 106000000,
-   "duration": 2750000,
-   "text": "find"
-  },
-  {
-   "offset": 108875000,
-   "duration": 625000,
-   "text": "the"
-  },
-  {
-   "offset": 109625000,
-   "duration": 2625000,
-   "text": "right"
-  },
-  {
-   "offset": 112375000,
-   "duration": 4875000,
-   "text": "size"
-  },
-  {
-   "offset": 120875000,
-   "duration": 375000,
-   "text": "a"
-  },
-  {
-   "offset": 121375000,
-   "duration": 4250000,
-   "text": "lighter"
-  },
-  {
-   "offset": 125875000,
-   "duration": 2750000,
-   "text": "more"
-  },
-  {
-   "offset": 128750000,
-   "duration": 3250000,
-   "text": "agile"
-  },
-  {
-   "offset": 132125000,
-   "duration": 4375000,
-   "text": "ship"
-  },
-  {
-   "offset": 140500000,
-   "duration": 5750000,
-   "text": "Chaotic"
-  },
-  {
-   "offset": 147000000,
-   "duration": 4500000,
-   "text": "intense"
-  },
-  {
-   "offset": 151625000,
-   "duration": 5125000,
-   "text": "years"
-  },
-  {
-   "offset": 160500000,
-   "duration": 1500000,
-   "text": "but"
-  },
-  {
-   "offset": 162125000,
-   "duration": 1250000,
-   "text": "they"
-  },
-  {
-   "offset": 163500000,
-   "duration": 3500000,
-   "text": "proved"
-  },
-  {
-   "offset": 167125000,
-   "duration": 2375000,
-   "text": "one"
-  },
-  {
-   "offset": 169625000,
-   "duration": 3500000,
-   "text": "thing"
-  },
-  {
-   "offset": 177250000,
-   "duration": 875000,
-   "text": "the"
-  },
-  {
-   "offset": 178250000,
-   "duration": 5250000,
-   "text": "potential"
-  },
-  {
-   "offset": 183625000,
+   "offset": 96625000,
    "duration": 1875000,
    "text": "was"
   },
   {
-   "offset": 185625000,
+   "offset": 98625000,
+   "duration": 3750000,
+   "text": "over"
+  },
+  {
+   "offset": 104625000,
+   "duration": 875000,
+   "text": "it"
+  },
+  {
+   "offset": 105625000,
+   "duration": 1625000,
+   "text": "was"
+  },
+  {
+   "offset": 107375000,
+   "duration": 2625000,
+   "text": "time"
+  },
+  {
+   "offset": 110125000,
+   "duration": 1000000,
+   "text": "to"
+  },
+  {
+   "offset": 111250000,
+   "duration": 2500000,
+   "text": "find"
+  },
+  {
+   "offset": 113875000,
+   "duration": 750000,
+   "text": "the"
+  },
+  {
+   "offset": 114750000,
+   "duration": 2375000,
+   "text": "right"
+  },
+  {
+   "offset": 117250000,
+   "duration": 5375000,
+   "text": "size"
+  },
+  {
+   "offset": 126375000,
+   "duration": 500000,
+   "text": "a"
+  },
+  {
+   "offset": 127000000,
+   "duration": 4125000,
+   "text": "lighter"
+  },
+  {
+   "offset": 131375000,
+   "duration": 2375000,
+   "text": "more"
+  },
+  {
+   "offset": 133875000,
+   "duration": 3250000,
+   "text": "agile"
+  },
+  {
+   "offset": 137250000,
    "duration": 4500000,
+   "text": "ship"
+  },
+  {
+   "offset": 145875000,
+   "duration": 6000000,
+   "text": "Chaotic"
+  },
+  {
+   "offset": 152375000,
+   "duration": 4750000,
+   "text": "intense"
+  },
+  {
+   "offset": 157250000,
+   "duration": 4750000,
+   "text": "years"
+  },
+  {
+   "offset": 165500000,
+   "duration": 1375000,
+   "text": "but"
+  },
+  {
+   "offset": 167000000,
+   "duration": 1250000,
+   "text": "they"
+  },
+  {
+   "offset": 168375000,
+   "duration": 3500000,
+   "text": "proved"
+  },
+  {
+   "offset": 172000000,
+   "duration": 2375000,
+   "text": "one"
+  },
+  {
+   "offset": 174500000,
+   "duration": 3250000,
+   "text": "thing"
+  },
+  {
+   "offset": 182000000,
+   "duration": 1000000,
+   "text": "the"
+  },
+  {
+   "offset": 183125000,
+   "duration": 5250000,
+   "text": "potential"
+  },
+  {
+   "offset": 188500000,
+   "duration": 1750000,
+   "text": "was"
+  },
+  {
+   "offset": 190375000,
+   "duration": 4375000,
    "text": "real"
   }
  ]

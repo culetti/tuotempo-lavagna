@@ -2,262 +2,282 @@
  "voice": "en-US-EmmaMultilingualNeural",
  "rate": "+0%",
  "boundary": "WordBoundary",
- "text": "2019. A new face arrived in the office: a manager from Turkey, used to big clients and to growing fast. In spring, the deal was done. And Tuotempo set off with a clear mission: to reach the doctors of the large private hospitals, and their patients, where Docplanner had never been.",
- "spoken": "2019. A new face arrived in the office: a manager from Turkey, used to big clients and to growing fast. In spring, the deal was done. And Tuotempo set off with a clear mission: to reach the doctors of the large private hospitals, and their patients, where Docplanner had never been.",
+ "text": "In January 2019, a new face arrived in the office: a manager from Turkey, used to big clients and to growing fast. In the spring of 2019, the deal was done. And Tuotempo set off with a clear mission: to reach the doctors of the large private hospitals, and their patients, where Docplanner had never been.",
+ "spoken": "In January 2019, a new face arrived in the office: a manager from Turkey, used to big clients and to growing fast. In the spring of 2019, the deal was done. And Tuotempo set off with a clear mission: to reach the doctors of the large private hospitals, and their patients, where Docplanner had never been.",
  "words": [
   {
-   "offset": 875000,
-   "duration": 11375000,
-   "text": "2019"
+   "offset": 1000000,
+   "duration": 1250000,
+   "text": "In"
   },
   {
-   "offset": 18625000,
+   "offset": 2375000,
+   "duration": 17250000,
+   "text": "January 2019"
+  },
+  {
+   "offset": 24500000,
    "duration": 250000,
-   "text": "A"
+   "text": "a"
   },
   {
-   "offset": 19000000,
+   "offset": 24875000,
    "duration": 2375000,
    "text": "new"
   },
   {
-   "offset": 21500000,
-   "duration": 3250000,
+   "offset": 27375000,
+   "duration": 3000000,
    "text": "face"
   },
   {
-   "offset": 24875000,
+   "offset": 30500000,
    "duration": 3750000,
    "text": "arrived"
   },
   {
-   "offset": 28750000,
-   "duration": 875000,
+   "offset": 34375000,
+   "duration": 750000,
    "text": "in"
   },
   {
-   "offset": 29750000,
+   "offset": 35250000,
    "duration": 1000000,
    "text": "the"
   },
   {
-   "offset": 30875000,
+   "offset": 36375000,
    "duration": 5500000,
    "text": "office"
   },
   {
-   "offset": 39750000,
+   "offset": 46000000,
    "duration": 500000,
    "text": "a"
   },
   {
-   "offset": 40375000,
-   "duration": 4750000,
+   "offset": 46625000,
+   "duration": 5000000,
    "text": "manager"
   },
   {
-   "offset": 45250000,
+   "offset": 51750000,
    "duration": 2250000,
    "text": "from"
   },
   {
-   "offset": 47625000,
-   "duration": 4875000,
+   "offset": 54125000,
+   "duration": 4625000,
    "text": "Turkey"
   },
   {
-   "offset": 55500000,
-   "duration": 2250000,
+   "offset": 60750000,
+   "duration": 2500000,
    "text": "used"
   },
   {
-   "offset": 57875000,
+   "offset": 63375000,
    "duration": 875000,
    "text": "to"
   },
   {
-   "offset": 58875000,
-   "duration": 2125000,
+   "offset": 64375000,
+   "duration": 2000000,
    "text": "big"
   },
   {
-   "offset": 61125000,
-   "duration": 5000000,
+   "offset": 66500000,
+   "duration": 5375000,
    "text": "clients"
   },
   {
-   "offset": 66250000,
-   "duration": 1625000,
+   "offset": 72000000,
+   "duration": 1500000,
    "text": "and"
   },
   {
-   "offset": 68000000,
-   "duration": 1000000,
+   "offset": 73625000,
+   "duration": 1125000,
    "text": "to"
   },
   {
-   "offset": 69125000,
-   "duration": 3625000,
+   "offset": 74875000,
+   "duration": 3375000,
    "text": "growing"
   },
   {
-   "offset": 72875000,
-   "duration": 6000000,
+   "offset": 78375000,
+   "duration": 6125000,
    "text": "fast"
   },
   {
-   "offset": 83000000,
-   "duration": 1500000,
+   "offset": 88500000,
+   "duration": 1000000,
    "text": "In"
   },
   {
-   "offset": 84625000,
-   "duration": 3875000,
+   "offset": 89625000,
+   "duration": 1000000,
+   "text": "the"
+  },
+  {
+   "offset": 90750000,
+   "duration": 3750000,
    "text": "spring"
   },
   {
-   "offset": 88750000,
+   "offset": 94625000,
+   "duration": 1125000,
+   "text": "of"
+  },
+  {
+   "offset": 95875000,
+   "duration": 12000000,
+   "text": "2019"
+  },
+  {
+   "offset": 110125000,
    "duration": 1125000,
    "text": "the"
   },
   {
-   "offset": 90000000,
-   "duration": 2375000,
+   "offset": 111375000,
+   "duration": 2500000,
    "text": "deal"
   },
   {
-   "offset": 92500000,
+   "offset": 114000000,
    "duration": 1750000,
    "text": "was"
   },
   {
-   "offset": 94375000,
+   "offset": 115875000,
    "duration": 4125000,
    "text": "done"
   },
   {
-   "offset": 102625000,
-   "duration": 1500000,
+   "offset": 124125000,
+   "duration": 1250000,
    "text": "And"
   },
   {
-   "offset": 104250000,
+   "offset": 125500000,
    "duration": 6625000,
    "text": "Tuotempo"
   },
   {
-   "offset": 111000000,
+   "offset": 132250000,
    "duration": 2500000,
    "text": "set"
   },
   {
-   "offset": 113625000,
-   "duration": 2250000,
+   "offset": 134875000,
+   "duration": 2125000,
    "text": "off"
   },
   {
-   "offset": 116000000,
-   "duration": 1250000,
+   "offset": 137125000,
+   "duration": 1375000,
    "text": "with"
   },
   {
-   "offset": 117375000,
-   "duration": 625000,
+   "offset": 138625000,
+   "duration": 500000,
    "text": "a"
   },
   {
-   "offset": 118125000,
-   "duration": 2750000,
+   "offset": 139250000,
+   "duration": 2875000,
    "text": "clear"
   },
   {
-   "offset": 121000000,
-   "duration": 4750000,
+   "offset": 142250000,
+   "duration": 4500000,
    "text": "mission"
   },
   {
-   "offset": 132000000,
-   "duration": 1125000,
+   "offset": 151750000,
+   "duration": 1250000,
    "text": "to"
   },
   {
-   "offset": 133250000,
-   "duration": 2500000,
+   "offset": 153125000,
+   "duration": 2625000,
    "text": "reach"
   },
   {
-   "offset": 135875000,
+   "offset": 155875000,
    "duration": 1125000,
    "text": "the"
   },
   {
-   "offset": 137125000,
-   "duration": 4750000,
+   "offset": 157125000,
+   "duration": 4875000,
    "text": "doctors"
   },
   {
-   "offset": 142000000,
-   "duration": 750000,
+   "offset": 162125000,
+   "duration": 1000000,
    "text": "of"
   },
   {
-   "offset": 142875000,
+   "offset": 163250000,
    "duration": 1000000,
    "text": "the"
   },
   {
-   "offset": 144000000,
-   "duration": 3500000,
+   "offset": 164375000,
+   "duration": 3625000,
    "text": "large"
   },
   {
-   "offset": 147625000,
-   "duration": 3625000,
+   "offset": 168125000,
+   "duration": 3250000,
    "text": "private"
   },
   {
-   "offset": 151375000,
+   "offset": 171500000,
    "duration": 7250000,
    "text": "hospitals"
   },
   {
-   "offset": 161375000,
-   "duration": 1125000,
+   "offset": 180250000,
+   "duration": 1375000,
    "text": "and"
   },
   {
-   "offset": 162625000,
+   "offset": 181750000,
    "duration": 1500000,
    "text": "their"
   },
   {
-   "offset": 164250000,
-   "duration": 6250000,
+   "offset": 183375000,
+   "duration": 6375000,
    "text": "patients"
   },
   {
-   "offset": 172875000,
-   "duration": 1750000,
+   "offset": 192125000,
+   "duration": 1875000,
    "text": "where"
   },
   {
-   "offset": 174750000,
-   "duration": 5875000,
+   "offset": 194125000,
+   "duration": 5750000,
    "text": "Docplanner"
   },
   {
-   "offset": 180750000,
-   "duration": 1625000,
+   "offset": 200000000,
+   "duration": 1500000,
    "text": "had"
   },
   {
-   "offset": 182500000,
-   "duration": 3125000,
+   "offset": 201625000,
+   "duration": 2750000,
    "text": "never"
   },
   {
-   "offset": 185750000,
-   "duration": 3750000,
+   "offset": 204500000,
+   "duration": 3625000,
    "text": "been"
   }
  ]
