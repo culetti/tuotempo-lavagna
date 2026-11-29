@@ -2,468 +2,738 @@
  "voice": "en-US-EmmaMultilingualNeural",
  "rate": "+0%",
  "boundary": "WordBoundary",
- "text": "The idea was not a marketplace, but an online diary each doctor could put on his own website. Except most doctors had no website, and no diary a computer could read. So they went knocking on dentists' doors, starting with the nearest one: Donatello's own dentist, in Bologna. He said yes, and became client number one. One of them, on the viali of Bologna, threw them out so thoroughly that they looked at each other and said: it cannot be this hard. But by then, client number one was already booking online.",
- "spoken": "The idea was not a marketplace, but an online diary each doctor could put on his own website. Except most doctors had no website, and no diary a computer could read. So they went knocking on dentists' doors, starting with the nearest one: Donatello's own dentist, in Bologna. He said yes, and became client number one. One of them, on the viali of Bologna, threw them out so thoroughly that they looked at each other and said: it cannot be this hard. But by then, client number one was already booking online.",
+ "text": "The idea was not a marketplace, but an online diary each doctor could put on his own website. Except most doctors had no website, and no diary a computer could read. So they went knocking on dentists' doors, starting with the nearest one: Donatello's own dentist, in Bologna. He said yes, and became client number one. Not for online booking: he wasn't ready for that. He typed his appointments into Tuotempo, and Tuotempo sent the reminders, the confirmations, the cancellations. Then came a dentist on the viali of Bologna. To spare him typing everything twice, they tried to connect Tuotempo to his own computer. It took hours at his keyboard, while the other one kept the staff talking. Two strangers, on a computer full of patient data: nobody liked it. That day the two of them walked back along the viali, and they were not smiling.",
+ "spoken": "The idea was not a marketplace, but an online diary each doctor could put on his own website. Except most doctors had no website, and no diary a computer could read. So they went knocking on dentists' doors, starting with the nearest one: Donatello's own dentist, in Bologna. He said yes, and became client number one. Not for online booking: he wasn't ready for that. He typed his appointments into Tuotempo, and Tuotempo sent the reminders, the confirmations, the cancellations. Then came a dentist on the viali of Bologna. To spare him typing everything twice, they tried to connect Tuotempo to his own computer. It took hours at his keyboard, while the other one kept the staff talking. Two strangers, on a computer full of patient data: nobody liked it. That day the two of them walked back along the viali, and they were not smiling.",
  "words": [
   {
-   "offset": 875000,
+   "offset": 1000000,
    "duration": 1000000,
    "text": "The"
   },
   {
-   "offset": 2000000,
-   "duration": 4125000,
+   "offset": 2125000,
+   "duration": 3750000,
    "text": "idea"
   },
   {
-   "offset": 6250000,
+   "offset": 6000000,
    "duration": 1625000,
    "text": "was"
   },
   {
-   "offset": 8000000,
-   "duration": 2125000,
+   "offset": 7750000,
+   "duration": 2000000,
    "text": "not"
   },
   {
-   "offset": 10250000,
+   "offset": 9875000,
    "duration": 375000,
    "text": "a"
   },
   {
-   "offset": 10750000,
-   "duration": 8625000,
+   "offset": 10375000,
+   "duration": 8500000,
    "text": "marketplace"
   },
   {
-   "offset": 21500000,
+   "offset": 19250000,
    "duration": 1375000,
    "text": "but"
   },
   {
-   "offset": 23000000,
-   "duration": 1125000,
+   "offset": 20750000,
+   "duration": 1375000,
    "text": "an"
   },
   {
-   "offset": 24250000,
-   "duration": 4125000,
+   "offset": 22250000,
+   "duration": 4000000,
    "text": "online"
   },
   {
-   "offset": 28500000,
-   "duration": 4500000,
+   "offset": 26375000,
+   "duration": 4875000,
    "text": "diary"
   },
   {
-   "offset": 33125000,
-   "duration": 2125000,
+   "offset": 31375000,
+   "duration": 2250000,
    "text": "each"
   },
   {
-   "offset": 35375000,
+   "offset": 33750000,
    "duration": 4250000,
    "text": "doctor"
   },
   {
-   "offset": 39750000,
-   "duration": 1750000,
+   "offset": 38125000,
+   "duration": 1625000,
    "text": "could"
   },
   {
-   "offset": 41625000,
-   "duration": 1875000,
+   "offset": 39875000,
+   "duration": 1625000,
    "text": "put"
   },
   {
-   "offset": 43625000,
-   "duration": 1000000,
+   "offset": 41625000,
+   "duration": 1125000,
    "text": "on"
   },
   {
-   "offset": 44750000,
-   "duration": 1750000,
+   "offset": 42875000,
+   "duration": 1875000,
    "text": "his"
   },
   {
-   "offset": 46625000,
-   "duration": 1500000,
+   "offset": 44875000,
+   "duration": 1625000,
    "text": "own"
   },
   {
-   "offset": 48250000,
-   "duration": 6750000,
+   "offset": 46625000,
+   "duration": 6500000,
    "text": "website"
   },
   {
-   "offset": 59000000,
-   "duration": 4125000,
+   "offset": 57125000,
+   "duration": 3625000,
    "text": "Except"
   },
   {
-   "offset": 63250000,
-   "duration": 2500000,
+   "offset": 60875000,
+   "duration": 2875000,
    "text": "most"
   },
   {
-   "offset": 65875000,
-   "duration": 4250000,
+   "offset": 63875000,
+   "duration": 4625000,
    "text": "doctors"
   },
   {
-   "offset": 70250000,
+   "offset": 68625000,
    "duration": 1750000,
    "text": "had"
   },
   {
-   "offset": 72125000,
+   "offset": 70500000,
    "duration": 1750000,
    "text": "no"
   },
   {
-   "offset": 74000000,
-   "duration": 5750000,
+   "offset": 72375000,
+   "duration": 6375000,
    "text": "website"
   },
   {
-   "offset": 83500000,
+   "offset": 83000000,
    "duration": 875000,
    "text": "and"
   },
   {
-   "offset": 84500000,
+   "offset": 84000000,
    "duration": 1750000,
    "text": "no"
   },
   {
-   "offset": 86375000,
+   "offset": 85875000,
    "duration": 4125000,
    "text": "diary"
   },
   {
-   "offset": 90625000,
+   "offset": 90125000,
    "duration": 625000,
    "text": "a"
   },
   {
-   "offset": 91375000,
-   "duration": 4625000,
+   "offset": 90875000,
+   "duration": 4500000,
    "text": "computer"
   },
   {
-   "offset": 96125000,
-   "duration": 2000000,
+   "offset": 95500000,
+   "duration": 1750000,
    "text": "could"
   },
   {
-   "offset": 98250000,
-   "duration": 4125000,
+   "offset": 97375000,
+   "duration": 3750000,
    "text": "read"
   },
   {
-   "offset": 106375000,
-   "duration": 1625000,
+   "offset": 105125000,
+   "duration": 1500000,
    "text": "So"
   },
   {
-   "offset": 108125000,
+   "offset": 106750000,
    "duration": 1375000,
    "text": "they"
   },
   {
-   "offset": 109625000,
-   "duration": 2125000,
+   "offset": 108250000,
+   "duration": 2375000,
    "text": "went"
   },
   {
-   "offset": 111875000,
+   "offset": 110750000,
    "duration": 3750000,
    "text": "knocking"
   },
   {
-   "offset": 115750000,
+   "offset": 114625000,
    "duration": 1375000,
    "text": "on"
   },
   {
-   "offset": 117250000,
+   "offset": 116125000,
    "duration": 4500000,
    "text": "dentists'"
   },
   {
-   "offset": 121875000,
-   "duration": 4500000,
+   "offset": 120750000,
+   "duration": 4375000,
    "text": "doors"
   },
   {
-   "offset": 129125000,
-   "duration": 3875000,
+   "offset": 126875000,
+   "duration": 4125000,
    "text": "starting"
   },
   {
-   "offset": 133125000,
+   "offset": 131125000,
    "duration": 1375000,
    "text": "with"
   },
   {
-   "offset": 134625000,
-   "duration": 750000,
+   "offset": 132625000,
+   "duration": 875000,
    "text": "the"
   },
   {
-   "offset": 135500000,
-   "duration": 4375000,
+   "offset": 133625000,
+   "duration": 4500000,
    "text": "nearest"
   },
   {
-   "offset": 140000000,
+   "offset": 138250000,
    "duration": 3125000,
    "text": "one"
   },
   {
-   "offset": 147500000,
-   "duration": 6750000,
+   "offset": 146375000,
+   "duration": 7125000,
    "text": "Donatello's"
   },
   {
-   "offset": 154375000,
+   "offset": 153625000,
    "duration": 1500000,
    "text": "own"
   },
   {
-   "offset": 156000000,
-   "duration": 6125000,
+   "offset": 155250000,
+   "duration": 5750000,
    "text": "dentist"
   },
   {
-   "offset": 162750000,
-   "duration": 1125000,
+   "offset": 161375000,
+   "duration": 1000000,
    "text": "in"
   },
   {
-   "offset": 164000000,
-   "duration": 6625000,
+   "offset": 162500000,
+   "duration": 6250000,
    "text": "Bologna"
   },
   {
-   "offset": 174750000,
+   "offset": 173000000,
    "duration": 1125000,
    "text": "He"
   },
   {
-   "offset": 176000000,
-   "duration": 2625000,
+   "offset": 174250000,
+   "duration": 2750000,
    "text": "said"
   },
   {
-   "offset": 178750000,
-   "duration": 3625000,
+   "offset": 177125000,
+   "duration": 3500000,
    "text": "yes"
   },
   {
-   "offset": 183125000,
-   "duration": 1125000,
+   "offset": 181625000,
+   "duration": 1250000,
    "text": "and"
   },
   {
-   "offset": 184375000,
+   "offset": 183000000,
    "duration": 3625000,
    "text": "became"
   },
   {
-   "offset": 188125000,
+   "offset": 186750000,
    "duration": 3750000,
    "text": "client"
   },
   {
-   "offset": 192000000,
-   "duration": 2875000,
-   "text": "number"
-  },
-  {
-   "offset": 195000000,
-   "duration": 3625000,
-   "text": "one"
-  },
-  {
-   "offset": 202625000,
-   "duration": 1875000,
-   "text": "One"
-  },
-  {
-   "offset": 204625000,
-   "duration": 1125000,
-   "text": "of"
-  },
-  {
-   "offset": 205875000,
-   "duration": 2750000,
-   "text": "them"
-  },
-  {
-   "offset": 210875000,
-   "duration": 1125000,
-   "text": "on"
-  },
-  {
-   "offset": 212125000,
-   "duration": 875000,
-   "text": "the"
-  },
-  {
-   "offset": 213125000,
-   "duration": 4375000,
-   "text": "viali"
-  },
-  {
-   "offset": 217625000,
-   "duration": 875000,
-   "text": "of"
-  },
-  {
-   "offset": 218625000,
-   "duration": 5625000,
-   "text": "Bologna"
-  },
-  {
-   "offset": 228875000,
-   "duration": 1750000,
-   "text": "threw"
-  },
-  {
-   "offset": 230750000,
-   "duration": 1500000,
-   "text": "them"
-  },
-  {
-   "offset": 232375000,
-   "duration": 1750000,
-   "text": "out"
-  },
-  {
-   "offset": 234250000,
-   "duration": 2125000,
-   "text": "so"
-  },
-  {
-   "offset": 236500000,
-   "duration": 5250000,
-   "text": "thoroughly"
-  },
-  {
-   "offset": 241875000,
-   "duration": 1625000,
-   "text": "that"
-  },
-  {
-   "offset": 243625000,
-   "duration": 1125000,
-   "text": "they"
-  },
-  {
-   "offset": 244875000,
-   "duration": 2750000,
-   "text": "looked"
-  },
-  {
-   "offset": 247750000,
-   "duration": 750000,
-   "text": "at"
-  },
-  {
-   "offset": 248625000,
-   "duration": 2000000,
-   "text": "each"
-  },
-  {
-   "offset": 250750000,
-   "duration": 2375000,
-   "text": "other"
-  },
-  {
-   "offset": 253250000,
-   "duration": 1125000,
-   "text": "and"
-  },
-  {
-   "offset": 254500000,
-   "duration": 3625000,
-   "text": "said"
-  },
-  {
-   "offset": 262000000,
-   "duration": 1000000,
-   "text": "it"
-  },
-  {
-   "offset": 263125000,
-   "duration": 3375000,
-   "text": "cannot"
-  },
-  {
-   "offset": 266625000,
-   "duration": 1125000,
-   "text": "be"
-  },
-  {
-   "offset": 267875000,
-   "duration": 1875000,
-   "text": "this"
-  },
-  {
-   "offset": 269875000,
-   "duration": 4250000,
-   "text": "hard"
-  },
-  {
-   "offset": 278250000,
-   "duration": 1125000,
-   "text": "But"
-  },
-  {
-   "offset": 279500000,
-   "duration": 1625000,
-   "text": "by"
-  },
-  {
-   "offset": 281250000,
-   "duration": 3625000,
-   "text": "then"
-  },
-  {
-   "offset": 285125000,
-   "duration": 3875000,
-   "text": "client"
-  },
-  {
-   "offset": 289125000,
+   "offset": 190625000,
    "duration": 3000000,
    "text": "number"
   },
   {
-   "offset": 292250000,
-   "duration": 2250000,
+   "offset": 193750000,
+   "duration": 3625000,
    "text": "one"
   },
   {
-   "offset": 294625000,
-   "duration": 1750000,
-   "text": "was"
+   "offset": 201500000,
+   "duration": 2125000,
+   "text": "Not"
   },
   {
-   "offset": 296500000,
-   "duration": 3750000,
-   "text": "already"
+   "offset": 203750000,
+   "duration": 1875000,
+   "text": "for"
   },
   {
-   "offset": 300375000,
-   "duration": 3625000,
+   "offset": 205750000,
+   "duration": 4000000,
+   "text": "online"
+  },
+  {
+   "offset": 209875000,
+   "duration": 4625000,
    "text": "booking"
   },
   {
-   "offset": 304125000,
+   "offset": 219125000,
+   "duration": 750000,
+   "text": "he"
+  },
+  {
+   "offset": 220000000,
+   "duration": 3125000,
+   "text": "wasn't"
+  },
+  {
+   "offset": 223250000,
+   "duration": 2375000,
+   "text": "ready"
+  },
+  {
+   "offset": 225750000,
+   "duration": 1750000,
+   "text": "for"
+  },
+  {
+   "offset": 227625000,
+   "duration": 4250000,
+   "text": "that"
+  },
+  {
+   "offset": 236250000,
+   "duration": 1125000,
+   "text": "He"
+  },
+  {
+   "offset": 237500000,
+   "duration": 2875000,
+   "text": "typed"
+  },
+  {
+   "offset": 240500000,
+   "duration": 1375000,
+   "text": "his"
+  },
+  {
+   "offset": 242000000,
+   "duration": 6000000,
+   "text": "appointments"
+  },
+  {
+   "offset": 248125000,
+   "duration": 2250000,
+   "text": "into"
+  },
+  {
+   "offset": 250500000,
+   "duration": 8125000,
+   "text": "Tuotempo"
+  },
+  {
+   "offset": 261875000,
+   "duration": 1125000,
+   "text": "and"
+  },
+  {
+   "offset": 263125000,
+   "duration": 6625000,
+   "text": "Tuotempo"
+  },
+  {
+   "offset": 269875000,
+   "duration": 2625000,
+   "text": "sent"
+  },
+  {
+   "offset": 272625000,
+   "duration": 875000,
+   "text": "the"
+  },
+  {
+   "offset": 273625000,
+   "duration": 7000000,
+   "text": "reminders"
+  },
+  {
+   "offset": 283125000,
+   "duration": 1000000,
+   "text": "the"
+  },
+  {
+   "offset": 284250000,
+   "duration": 9125000,
+   "text": "confirmations"
+  },
+  {
+   "offset": 293625000,
+   "duration": 1000000,
+   "text": "the"
+  },
+  {
+   "offset": 294750000,
+   "duration": 10250000,
+   "text": "cancellations"
+  },
+  {
+   "offset": 309125000,
+   "duration": 1625000,
+   "text": "Then"
+  },
+  {
+   "offset": 310875000,
+   "duration": 2250000,
+   "text": "came"
+  },
+  {
+   "offset": 313250000,
+   "duration": 875000,
+   "text": "a"
+  },
+  {
+   "offset": 314250000,
+   "duration": 5375000,
+   "text": "dentist"
+  },
+  {
+   "offset": 319750000,
+   "duration": 1125000,
+   "text": "on"
+  },
+  {
+   "offset": 321000000,
+   "duration": 875000,
+   "text": "the"
+  },
+  {
+   "offset": 322000000,
+   "duration": 4750000,
+   "text": "viali"
+  },
+  {
+   "offset": 326875000,
+   "duration": 1125000,
+   "text": "of"
+  },
+  {
+   "offset": 328125000,
+   "duration": 6375000,
+   "text": "Bologna"
+  },
+  {
+   "offset": 338500000,
+   "duration": 875000,
+   "text": "To"
+  },
+  {
+   "offset": 339500000,
+   "duration": 3375000,
+   "text": "spare"
+  },
+  {
+   "offset": 343000000,
+   "duration": 1875000,
+   "text": "him"
+  },
+  {
+   "offset": 345000000,
+   "duration": 4625000,
+   "text": "typing"
+  },
+  {
+   "offset": 349750000,
+   "duration": 4875000,
+   "text": "everything"
+  },
+  {
+   "offset": 354750000,
+   "duration": 5625000,
+   "text": "twice"
+  },
+  {
+   "offset": 363625000,
+   "duration": 1125000,
+   "text": "they"
+  },
+  {
+   "offset": 364875000,
+   "duration": 3125000,
+   "text": "tried"
+  },
+  {
+   "offset": 368125000,
+   "duration": 750000,
+   "text": "to"
+  },
+  {
+   "offset": 369000000,
+   "duration": 3375000,
+   "text": "connect"
+  },
+  {
+   "offset": 372500000,
+   "duration": 6625000,
+   "text": "Tuotempo"
+  },
+  {
+   "offset": 379250000,
+   "duration": 1500000,
+   "text": "to"
+  },
+  {
+   "offset": 380875000,
+   "duration": 2000000,
+   "text": "his"
+  },
+  {
+   "offset": 383000000,
+   "duration": 1625000,
+   "text": "own"
+  },
+  {
+   "offset": 384750000,
+   "duration": 6375000,
+   "text": "computer"
+  },
+  {
+   "offset": 395250000,
+   "duration": 1000000,
+   "text": "It"
+  },
+  {
+   "offset": 396375000,
+   "duration": 2250000,
+   "text": "took"
+  },
+  {
+   "offset": 398750000,
+   "duration": 3625000,
+   "text": "hours"
+  },
+  {
+   "offset": 402500000,
+   "duration": 1000000,
+   "text": "at"
+  },
+  {
+   "offset": 403625000,
+   "duration": 1875000,
+   "text": "his"
+  },
+  {
+   "offset": 405625000,
    "duration": 5750000,
-   "text": "online"
+   "text": "keyboard"
+  },
+  {
+   "offset": 414250000,
+   "duration": 1500000,
+   "text": "while"
+  },
+  {
+   "offset": 415875000,
+   "duration": 1250000,
+   "text": "the"
+  },
+  {
+   "offset": 417250000,
+   "duration": 2500000,
+   "text": "other"
+  },
+  {
+   "offset": 419875000,
+   "duration": 2125000,
+   "text": "one"
+  },
+  {
+   "offset": 422125000,
+   "duration": 2375000,
+   "text": "kept"
+  },
+  {
+   "offset": 424625000,
+   "duration": 750000,
+   "text": "the"
+  },
+  {
+   "offset": 425500000,
+   "duration": 3625000,
+   "text": "staff"
+  },
+  {
+   "offset": 429250000,
+   "duration": 6000000,
+   "text": "talking"
+  },
+  {
+   "offset": 439250000,
+   "duration": 1750000,
+   "text": "Two"
+  },
+  {
+   "offset": 441125000,
+   "duration": 7125000,
+   "text": "strangers"
+  },
+  {
+   "offset": 450125000,
+   "duration": 1250000,
+   "text": "on"
+  },
+  {
+   "offset": 451500000,
+   "duration": 625000,
+   "text": "a"
+  },
+  {
+   "offset": 452250000,
+   "duration": 4625000,
+   "text": "computer"
+  },
+  {
+   "offset": 457000000,
+   "duration": 2125000,
+   "text": "full"
+  },
+  {
+   "offset": 459250000,
+   "duration": 1000000,
+   "text": "of"
+  },
+  {
+   "offset": 460375000,
+   "duration": 4250000,
+   "text": "patient"
+  },
+  {
+   "offset": 464750000,
+   "duration": 3500000,
+   "text": "data"
+  },
+  {
+   "offset": 473875000,
+   "duration": 4375000,
+   "text": "nobody"
+  },
+  {
+   "offset": 478375000,
+   "duration": 3375000,
+   "text": "liked"
+  },
+  {
+   "offset": 481875000,
+   "duration": 2750000,
+   "text": "it"
+  },
+  {
+   "offset": 488750000,
+   "duration": 1750000,
+   "text": "That"
+  },
+  {
+   "offset": 490625000,
+   "duration": 1750000,
+   "text": "day"
+  },
+  {
+   "offset": 492500000,
+   "duration": 1125000,
+   "text": "the"
+  },
+  {
+   "offset": 493750000,
+   "duration": 2000000,
+   "text": "two"
+  },
+  {
+   "offset": 495875000,
+   "duration": 1125000,
+   "text": "of"
+  },
+  {
+   "offset": 497125000,
+   "duration": 2000000,
+   "text": "them"
+  },
+  {
+   "offset": 499250000,
+   "duration": 2875000,
+   "text": "walked"
+  },
+  {
+   "offset": 502250000,
+   "duration": 2500000,
+   "text": "back"
+  },
+  {
+   "offset": 504875000,
+   "duration": 2750000,
+   "text": "along"
+  },
+  {
+   "offset": 507750000,
+   "duration": 750000,
+   "text": "the"
+  },
+  {
+   "offset": 508625000,
+   "duration": 5500000,
+   "text": "viali"
+  },
+  {
+   "offset": 519000000,
+   "duration": 1125000,
+   "text": "and"
+  },
+  {
+   "offset": 520250000,
+   "duration": 1125000,
+   "text": "they"
+  },
+  {
+   "offset": 521500000,
+   "duration": 1125000,
+   "text": "were"
+  },
+  {
+   "offset": 522750000,
+   "duration": 2250000,
+   "text": "not"
+  },
+  {
+   "offset": 525125000,
+   "duration": 6375000,
+   "text": "smiling"
   }
  ]
 }

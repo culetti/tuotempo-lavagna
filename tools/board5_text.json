@@ -49,8 +49,8 @@
     "Quanto può correre un’azienda, se le dai tutto quello che serve: capitali, persone, competenze?"
    ],
    [
-    "The team multiplied, new offices opened in Latin America, and Tuotempo grew stronger in Italy and in Spain.",
-    "La squadra si moltiplica, si aprono sedi in America Latina, e Tuotempo si rafforza in Italia e in Spagna."
+    "The team multiplied, new offices opened in Latin America, Tuotempo tried its luck in Mexico too, and grew stronger in Italy and in Spain.",
+    "La squadra si moltiplica, si aprono sedi in America Latina, Tuotempo tenta anche il Messico, e si rafforza in Italia e in Spagna."
    ],
    [
     "But a company that had grown step by step for fifteen years was not a spaceship built for that speed… and every bolt creaked.",
@@ -62,16 +62,20 @@
   "id": "l5-vienna",
   "cues": [
    [
-    "The pace was so fast that, one evening, on the way back from Poland, two of them changed planes in Vienna.",
-    "Il ritmo era tale che una sera, di ritorno dalla Polonia, due di loro fanno scalo a Vienna."
+    "The pace was so fast that, one evening, Donatello and Gef changed planes in Vienna.",
+    "Il ritmo era tale che una sera Donatello e Gef fanno scalo a Vienna."
    ],
    [
-    "They were so busy talking strategy that they didn't notice their flight leaving… right in front of them.",
-    "Sono così presi a parlare di strategia che non si accorgono del loro volo che parte… proprio davanti a loro."
+    "They were so deep in strategy that they didn't notice their flight leaving… right in front of them.",
+    "Sono così presi dalla strategia che non si accorgono del loro volo che parte… proprio davanti a loro."
    ],
    [
-    "It was the last one of the evening. That night, they slept at the airport.",
-    "Era l’ultimo della sera. Quella notte dormirono in aeroporto."
+    "It was the last flight of the night.",
+    "Era l’ultimo volo della notte."
+   ],
+   [
+    "The strategy, at last, was crystal clear. The departures board was empty.",
+    "La strategia, finalmente, era chiarissima. Il tabellone delle partenze, vuoto."
    ]
   ]
  },

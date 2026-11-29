@@ -63,7 +63,7 @@ Sottotitoli (dal 20/11/2026, richiesta di Gef): testo bianco in grassetto (peso 
 
 ## Voce Emma ed etichette degli anni (dal 19/11/2026)
 - **Voce**: tutta la narrazione è **en-US-EmmaMultilingualNeural, velocità +0%** (scelta di Lele sul campione 03), impostata in un solo punto, `tools/voice.py`, usato da `board1_tts.py` … `board6_tts.py`. Le correzioni di pronuncia valgono solo per il testo dato alla voce (`SPOKEN` in `tools/voice.py`); sottotitoli e tempi tengono il testo scritto: Gef → "Jeff", Ugo → "Oogo" (Emma diceva "Yugo"), Farini → "Fareeni" (Emma diceva "Fa-rai-ni"). Controllo fatto con una trascrizione automatica (faster-whisper) della voce generata.
-- Durate voce (28/11/2026, dopo le frasi aggiornate delle Lavagne 5 e 6): L1 2'27", L2 2'36", L3 1'47", L4 1'49", L5 1'43", L6 1'48", totale 12'09" (729 s). In modalità continua (C / `?auto=1`) si aggiungono il carosello (~35 s), lo spezzone video (~13 s oltre la sosta) e 39 soste da 6 s (foto, pause, nome, fine lavagna, griglia finale): circa 16'51", più i movimenti di camera e lo zoom finale già presenti in entrambe le modalità.
+- Durate voce (29/11/2026, dopo il feedback di Donatello): L1 3'07", L2 2'49", L3 2'09", L4 1'49", L5 1'46", L6 1'51", totale 13'30" (810 s; prima 12'09"). In modalità continua (C / `?auto=1`) si aggiungono il carosello (~35 s), lo spezzone video (~13 s oltre la sosta) e 39 soste da 6 s (foto, pause, nome, fine lavagna, griglia finale): circa 18'12", più i movimenti di camera e lo zoom finale già presenti in entrambe le modalità.
 - **Etichette**: le lavagne possono avere un `tag` oltre agli anni. Lavagna 2 «In casa · 2007–2011», Lavagna 3 «All’estero · 2009–2015» (2 e 3 sono storie parallele). L'etichetta compare nella schermata iniziale di `?lavagna=N`, nel cerchio finale della lavagna e nella linea del tempo finale. Lavagna 5 «The race · 2019–2022» (arancio), Lavagna 6 «Back on course · 2022–2026» (magenta). La linea del tempo finale è in anni (2005 → 2026): le lavagne che si sovrappongono stanno su tracce parallele (Lavagna 3 sotto la 2).
 - **Cartello** «intanto, all’estero…» (etichetta `small` in `tools/board3_build.py`): la mano lo scrive all'inizio della Lavagna 3, prima della voce (circa 2,8 s, non conteggiati nella barra); la voce non cambia.
 
@@ -77,6 +77,20 @@ Sottotitoli (dal 20/11/2026, richiesta di Gef): testo bianco in grassetto (peso 
 
 ## Ordine dei tratti (dal 18/11/2026)
 `build.py` passa ogni disegno per `tools/stroke_order.py`: la mano completa un oggetto prima di passare al successivo. Gli oggetti sono i blocchi d'inchiostro separati (figure, parole, cartelli); un blocco grande quanto una scena viene diviso in parti compatte, tenendo separato l'inchiostro colorato (es. l'auto viola). Oggetti da sinistra a destra, ogni parola scritta lettera per lettera da sinistra a destra. Le fini degli oggetti (`breaks`) servono al player per chiudere ogni sottotitolo su un oggetto finito (tolleranza ±8% del disegno). I file `boards/*.art.json` conservano l'ordine grezzo dei generatori: rigenerare una lavagna non perde la correzione. Anteprime: `python3 tools/preview_stroke_order.py` → `/workspace/previews/ordine-tratti/`.
+
+## Feedback di Donatello (29/11/2026)
+Vocale di Donatello del 29/11 (gruppo «Tuotempo origins»; trascrizione in `tuotempo-materiali/feedback-don-2026-11-29.md`), anteprima approvata da Lele (`previews/feedback-don/anteprima.md`). Voce Emma rigenerata per remote, dentist, l2-troiano, l3-spagna, l3-abudhabi, l5-razzo, l5-vienna, l6-rotta, l6-voce; originali in `tuotempo-materiali/backup/feedback-don-2026-11-29/`.
+- 1.3: non più «Ask Mabel» ma l'«effetto Mabel» (scetticismo: la receptionist sembrava insostituibile); scritta del disegno «The Mabel effect · USA».
+- 1.4: «Bookino» tolto dai nomi che scorrono sul foglio.
+- 1.5: il primo cliente usava promemoria, conferme e disdette, non la prenotazione online; il dentista dei viali e la diffidenza per estranei sul computer con i dati dei pazienti. Disegno: via il ragazzo alla porta, Lele al computer. Foto dello stop rigenerata (ricostruzione AI, etichettata) con due soli, Lele e Donatello, delusi.
+- 2.2: niente API né collaborazione dei gestionali dentali; il sincro legge il database; la prima vera integrazione, anni dopo, è GIPO di Ianiro Informatica (poliambulatori).
+- 3.1: la Spagna nasce da una richiesta di informazioni di Tarragona quasi persa, recuperata da Donatello a fine giornata; niente «2009» e niente «buio» in voce; tolta la luna dal disegno.
+- 3.2: Abu Dhabi ha finanziato la crescita per anni (niente venture capital né banca); eccezione di Lele: Ercole si trasferisce là e trova l'amore. Disegno rigenerato con un cuoricino rosso; stop sulla copertina della proposta «ANH Integration / Centralization» del 9/9/2014 (dal Gmail di Lele; la data in italiano è stata tolta dall'immagine), al posto della mail «Last Notice».
+- 5.3: Messico colorato sulla mappa e «tried its luck in Mexico too» in voce.
+- 5.4: «Donatello and Gef», niente Polonia (in attesa di Don) e niente notte in aeroporto; tolti i due che dormono dal disegno.
+- 6.1 / 6.3: «the new guide» → «the new CEO»; nella 6.3 i tre al tavolo sono detti esplicitamente.
+- Carosello: accanto alla scheda il nome del modulo è scritto grande a pennarello, l'anno più piccolo sotto (prima l'anno era enorme e il nome si leggeva solo nella scheda).
+- Pronuncia (solo per la voce, `tools/voice.py`): Ercole → "Airkolay", GIPO → "Jeepo", Ianiro → "Yaneero".
 
 ## Correggere scene e aggiungere voce
 La fonte modificabile sono i file in **boards/** (vedi sopra), non l'HTML generato; qui sotto «scenes.json» indica quei file. `sections` contiene testi, sottotitoli EN/IT, durate, assegnazioni ai disegni, foto e audio. `art` contiene asset e percorsi del pennarello. Il player non legge JSON esterni all'apertura per evitare i blocchi `file://` dei browser.

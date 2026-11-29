@@ -137,46 +137,46 @@
         "l5-razzo"
       ],
       "narration": {
-        "en": "Then came the great experiment of those years: hypergrowth. How fast can a company go, if you give it everything it needs: capital, people, skills? The team multiplied, new offices opened in Latin America, and Tuotempo grew stronger in Italy and in Spain. But a company that had grown step by step for fifteen years was not a spaceship built for that speed… and every bolt creaked.",
-        "it": "Poi arriva il grande esperimento di quegli anni: l’ipercrescita. Quanto può correre un’azienda, se le dai tutto quello che serve: capitali, persone, competenze? La squadra si moltiplica, si aprono sedi in America Latina, e Tuotempo si rafforza in Italia e in Spagna. Ma un’azienda cresciuta passo dopo passo per quindici anni non era un’astronave costruita per quella velocità… e ogni bullone scricchiolava."
+        "en": "Then came the great experiment of those years: hypergrowth. How fast can a company go, if you give it everything it needs: capital, people, skills? The team multiplied, new offices opened in Latin America, Tuotempo tried its luck in Mexico too, and grew stronger in Italy and in Spain. But a company that had grown step by step for fifteen years was not a spaceship built for that speed… and every bolt creaked.",
+        "it": "Poi arriva il grande esperimento di quegli anni: l’ipercrescita. Quanto può correre un’azienda, se le dai tutto quello che serve: capitali, persone, competenze? La squadra si moltiplica, si aprono sedi in America Latina, Tuotempo tenta anche il Messico, e si rafforza in Italia e in Spagna. Ma un’azienda cresciuta passo dopo passo per quindici anni non era un’astronave costruita per quella velocità… e ogni bullone scricchiolava."
       },
       "cues": [
         {
           "en": "Then came the great experiment of those years: hypergrowth.",
           "it": "Poi arriva il grande esperimento di quegli anni: l’ipercrescita.",
           "art": "l5-razzo",
-          "start": 0.0875,
-          "end": 3.6375,
-          "duration": 3.55
+          "start": 0.1,
+          "end": 3.725,
+          "duration": 3.625
         },
         {
           "en": "How fast can a company go, if you give it everything it needs: capital, people, skills?",
           "it": "Quanto può correre un’azienda, se le dai tutto quello che serve: capitali, persone, competenze?",
           "art": "l5-razzo",
-          "start": 4.0375,
-          "end": 9.3125,
-          "duration": 5.275
+          "start": 4.125,
+          "end": 9.775,
+          "duration": 5.65
         },
         {
-          "en": "The team multiplied, new offices opened in Latin America, and Tuotempo grew stronger in Italy and in Spain.",
-          "it": "La squadra si moltiplica, si aprono sedi in America Latina, e Tuotempo si rafforza in Italia e in Spagna.",
+          "en": "The team multiplied, new offices opened in Latin America, Tuotempo tried its luck in Mexico too, and grew stronger in Italy and in Spain.",
+          "it": "La squadra si moltiplica, si aprono sedi in America Latina, Tuotempo tenta anche il Messico, e si rafforza in Italia e in Spagna.",
           "art": "l5-razzo",
-          "start": 9.7125,
-          "end": 16.3,
-          "duration": 6.5875
+          "start": 10.2,
+          "end": 18.575,
+          "duration": 8.375
         },
         {
           "en": "But a company that had grown step by step for fifteen years was not a spaceship built for that speed… and every bolt creaked.",
           "it": "Ma un’azienda cresciuta passo dopo passo per quindici anni non era un’astronave costruita per quella velocità… e ogni bullone scricchiolava.",
           "art": "l5-razzo",
-          "start": 16.7125,
-          "end": 24.048,
-          "duration": 7.3355
+          "start": 19.0125,
+          "end": 26.376,
+          "duration": 7.3635
         }
       ],
       "audio": "audio/l5-razzo-en.mp3",
       "photo": null,
-      "notes": "Don (00:02:54–00:05:48): l’hyperscaling 2019–2021, filiali in America Latina (Brasile, Cile), leadership in Italia e Spagna, la «navicella» non pronta. Chi guida: Donatello con C. (Lele 27/11); C. resta «a manager from Turkey». Voce: «The team multiplied» (Claude / Lele: niente cifre; a braccio Don «quasi 200», M. «da 20 a 100»). Niente fatturato in voce.",
+      "notes": "Feedback di Don 29/11: l’ipercrescita è stata tentata anche in Messico (in voce e Messico colorato sulla mappa). Don (00:02:54–00:05:48): l’hyperscaling 2019–2021, filiali in America Latina (Brasile, Cile), leadership in Italia e Spagna, la «navicella» non pronta. Chi guida: Donatello con C. (Lele 27/11); C. resta «a manager from Turkey». Voce: «The team multiplied» (Claude / Lele: niente cifre; a braccio Don «quasi 200», M. «da 20 a 100»). Niente fatturato in voce.",
       "incomplete": false
     },
     {
@@ -187,38 +187,46 @@
         "l5-vienna"
       ],
       "narration": {
-        "en": "The pace was so fast that, one evening, on the way back from Poland, two of them changed planes in Vienna. They were so busy talking strategy that they didn't notice their flight leaving… right in front of them. It was the last one of the evening. That night, they slept at the airport.",
-        "it": "Il ritmo era tale che una sera, di ritorno dalla Polonia, due di loro fanno scalo a Vienna. Sono così presi a parlare di strategia che non si accorgono del loro volo che parte… proprio davanti a loro. Era l’ultimo della sera. Quella notte dormirono in aeroporto."
+        "en": "The pace was so fast that, one evening, Donatello and Gef changed planes in Vienna. They were so deep in strategy that they didn't notice their flight leaving… right in front of them. It was the last flight of the night. The strategy, at last, was crystal clear. The departures board was empty.",
+        "it": "Il ritmo era tale che una sera Donatello e Gef fanno scalo a Vienna. Sono così presi dalla strategia che non si accorgono del loro volo che parte… proprio davanti a loro. Era l’ultimo volo della notte. La strategia, finalmente, era chiarissima. Il tabellone delle partenze, vuoto."
       },
       "cues": [
         {
-          "en": "The pace was so fast that, one evening, on the way back from Poland, two of them changed planes in Vienna.",
-          "it": "Il ritmo era tale che una sera, di ritorno dalla Polonia, due di loro fanno scalo a Vienna.",
+          "en": "The pace was so fast that, one evening, Donatello and Gef changed planes in Vienna.",
+          "it": "Il ritmo era tale che una sera Donatello e Gef fanno scalo a Vienna.",
           "art": "l5-vienna",
-          "start": 0.1125,
-          "end": 6.0875,
-          "duration": 5.975
+          "start": 0.1,
+          "end": 4.7875,
+          "duration": 4.6875
         },
         {
-          "en": "They were so busy talking strategy that they didn't notice their flight leaving… right in front of them.",
-          "it": "Sono così presi a parlare di strategia che non si accorgono del loro volo che parte… proprio davanti a loro.",
+          "en": "They were so deep in strategy that they didn't notice their flight leaving… right in front of them.",
+          "it": "Sono così presi dalla strategia che non si accorgono del loro volo che parte… proprio davanti a loro.",
           "art": "l5-vienna",
-          "start": 6.5125,
-          "end": 11.7125,
-          "duration": 5.2
+          "start": 5.2,
+          "end": 10.1875,
+          "duration": 4.9875
         },
         {
-          "en": "It was the last one of the evening. That night, they slept at the airport.",
-          "it": "Era l’ultimo della sera. Quella notte dormirono in aeroporto.",
+          "en": "It was the last flight of the night.",
+          "it": "Era l’ultimo volo della notte.",
           "art": "l5-vienna",
-          "start": 12.125,
-          "end": 16.824,
-          "duration": 4.699
+          "start": 10.5875,
+          "end": 12.2625,
+          "duration": 1.675
+        },
+        {
+          "en": "The strategy, at last, was crystal clear. The departures board was empty.",
+          "it": "La strategia, finalmente, era chiarissima. Il tabellone delle partenze, vuoto.",
+          "art": "l5-vienna",
+          "start": 12.6625,
+          "end": 17.712,
+          "duration": 5.0495
         }
       ],
       "audio": "audio/l5-vienna-en.mp3",
       "photo": null,
-      "notes": "Don (00:09:50): di ritorno dalla Polonia, scalo a Vienna, presi dalla strategia perdono l’ultimo volo e dormono in aeroporto. In voce «two of them», nessun nome e nessun anno (Claude: da chiedere a Don; nella Gmail personale di Lele 2019–2022 non c’è traccia). Dubbio 4 ancora aperto.",
+      "notes": "Feedback di Don 29/11 (approvato da Lele): erano Donatello e Gef, perso l’ultimo volo della notte; non hanno dormito in aeroporto (in voce non si dice dove; disegno senza i due che dormono). Polonia tolta dalla voce in attesa della conferma di Don. Don (00:09:50): di ritorno dalla Polonia, scalo a Vienna, presi dalla strategia perdono l’ultimo volo e dormono in aeroporto. In voce «two of them», nessun nome e nessun anno (Claude: da chiedere a Don; nella Gmail personale di Lele 2019–2022 non c’è traccia). Dubbio 4 ancora aperto.",
       "incomplete": false
     },
     {

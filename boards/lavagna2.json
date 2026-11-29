@@ -108,41 +108,49 @@
         "l2-troiano"
       ],
       "narration": {
-        "en": "2008: the first real integration, with the software dentists used to run their practices. Back then, there were no APIs to plug into. So a small program went to live inside the clinic's computer, and quietly told Tuotempo what was happening in the diary. They called it the sincro, and it never stopped talking to Tuotempo.",
-        "it": "2008: la prima integrazione vera, con il gestionale dei dentisti. Allora non c'erano API a cui collegarsi. Così un piccolo programma andò a vivere dentro il computer dello studio, e raccontava a Tuotempo cosa succedeva in agenda. Lo chiamavano il sincro, e non smetteva mai di parlare con Tuotempo."
+        "en": "2008: the sincro. Dentists ran their practices on management software, and those programs had no APIs, and their makers had no wish to open one. So a small program went to live inside the clinic's computer, read the diary straight from its database, and quietly told Tuotempo what was happening. They called it the sincro, and it never stopped talking to Tuotempo. The first software house to really open its doors came only years later, and it wasn't a dental one: it was GIPO, by Ianiro Informatica, for polyclinics.",
+        "it": "2008: il sincro. I dentisti gestivano lo studio con un gestionale, e quei programmi non avevano API, né i loro produttori avevano voglia di aprirne una. Così un piccolo programma andò a vivere dentro il computer dello studio, leggeva l'agenda direttamente dal suo database, e raccontava a Tuotempo cosa succedeva. Lo chiamavano il sincro, e non smetteva mai di parlare con Tuotempo. Il primo produttore ad aprire davvero le porte arrivò solo anni dopo, e non era dei dentisti: fu GIPO, di Ianiro Informatica, per i poliambulatori."
       },
       "cues": [
         {
-          "en": "2008: the first real integration, with the software dentists used to run their practices.",
-          "it": "2008: la prima integrazione vera, con il gestionale dei dentisti.",
+          "en": "2008: the sincro.",
+          "it": "2008: il sincro.",
           "art": "l2-troiano",
           "start": 0.0875,
-          "end": 6.1625,
-          "duration": 6.075
+          "end": 2.15,
+          "duration": 2.0625
         },
         {
-          "en": "Back then, there were no APIs to plug into.",
-          "it": "Allora non c'erano API a cui collegarsi.",
+          "en": "Dentists ran their practices on management software, and those programs had no APIs, and their makers had no wish to open one.",
+          "it": "I dentisti gestivano lo studio con un gestionale, e quei programmi non avevano API, né i loro produttori avevano voglia di aprirne una.",
           "art": "l2-troiano",
-          "start": 6.575,
-          "end": 9.3125,
-          "duration": 2.7375
+          "start": 2.5625,
+          "end": 10.1,
+          "duration": 7.5375
         },
         {
-          "en": "So a small program went to live inside the clinic's computer, and quietly told Tuotempo what was happening in the diary.",
-          "it": "Così un piccolo programma andò a vivere dentro il computer dello studio, e raccontava a Tuotempo cosa succedeva in agenda.",
+          "en": "So a small program went to live inside the clinic's computer, read the diary straight from its database, and quietly told Tuotempo what was happening.",
+          "it": "Così un piccolo programma andò a vivere dentro il computer dello studio, leggeva l'agenda direttamente dal suo database, e raccontava a Tuotempo cosa succedeva.",
           "art": "l2-troiano",
-          "start": 9.7375,
-          "end": 16.475,
-          "duration": 6.7375
+          "start": 10.5,
+          "end": 19.175,
+          "duration": 8.675
         },
         {
           "en": "They called it the sincro, and it never stopped talking to Tuotempo.",
           "it": "Lo chiamavano il sincro, e non smetteva mai di parlare con Tuotempo.",
           "art": "l2-troiano",
-          "start": 16.875,
-          "end": 20.928,
-          "duration": 4.053
+          "start": 19.6125,
+          "end": 23.35,
+          "duration": 3.7375
+        },
+        {
+          "en": "The first software house to really open its doors came only years later, and it wasn't a dental one: it was GIPO, by Ianiro Informatica, for polyclinics.",
+          "it": "Il primo produttore ad aprire davvero le porte arrivò solo anni dopo, e non era dei dentisti: fu GIPO, di Ianiro Informatica, per i poliambulatori.",
+          "art": "l2-troiano",
+          "start": 23.775,
+          "end": 33.768,
+          "duration": 9.993
         }
       ],
       "audio": "audio/l2-troiano-en.mp3",
@@ -152,7 +160,7 @@
         "kind": "screen",
         "disclosure": "Original frame from the promotional video “tuOtempO Memo” (YouTube, 20/07/2007); syncing with the practice software was already announced"
       },
-      "notes": "Master §3 marzo 2008 (integrazione Orisdent con Elite Computer, il “troiano”, in voce chiamato «il sincro» (il troiano si racconta a braccio dal vivo): Don “non era un malware, non esistevano le API”) e §6 momento 2. Nessun nome di gestionale in voce. Mail Orisdent 2008 e manuale tuOtempO_help_ita non trovati nella Gmail personale (ricerca 18/11): stop sul fotogramma SINCRO del video 2007.",
+      "notes": "Feedback di Don 29/11 (approvato da Lele): nessun produttore di gestionali dentali ha mai collaborato né aveva API (forse accesso diretto al database); la prima integrazione vera, anni dopo, fu GIPO di Ianiro Informatica per i poliambulatori (nome deciso da Lele 29/11; datazione GIPO da verificare: il master dice «sincro su Gipo» a marzo 2009). Master §3 marzo 2008 (integrazione Orisdent con Elite Computer, il “troiano”, in voce chiamato «il sincro» (il troiano si racconta a braccio dal vivo): Don “non era un malware, non esistevano le API”) e §6 momento 2. Nessun nome di gestionale in voce. Mail Orisdent 2008 e manuale tuOtempO_help_ita non trovati nella Gmail personale (ricerca 18/11): stop sul fotogramma SINCRO del video 2007.",
       "incomplete": false
     },
     {

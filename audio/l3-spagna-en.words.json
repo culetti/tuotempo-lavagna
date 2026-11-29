@@ -2,333 +2,568 @@
  "voice": "en-US-EmmaMultilingualNeural",
  "rate": "+0%",
  "boundary": "WordBoundary",
- "text": "2009. Spain began with a phone call. One evening at half past six, when it was already dark, Donatello found a number in a file, and dialled it. The man who answered would open Spain for Tuotempo. Soon came the first distribution agreement: around sixty dental clinics, from Tarragona to Andorra. As they still say: Spain exists because, at half past six, it was dark.",
- "spoken": "2009. Spain began with a phone call. One evening at half past six, when it was already dark, Donatello found a number in a file, and dialled it. The man who answered would open Spain for Tuotempo. Soon came the first distribution agreement: around sixty dental clinics, from Tarragona to Andorra. As they still say: Spain exists because, at half past six, it was dark.",
+ "text": "Spain began with a phone call, and with a contact that had almost been lost. Someone who represented Tuotempo had received an enquiry from a small company in Tarragona; he followed it without much conviction, and then, for personal reasons, had to stop. Donatello remembered that enquiry, dug out the contact, and called them, one evening at half past six. The end of the day is the quiet hour, when you find the things you weren't looking for. The man who answered would open Spain for Tuotempo. Soon came the first distribution agreement: around sixty dental clinics, from Tarragona to Andorra. As they still say: Spain exists because of half past six.",
+ "spoken": "Spain began with a phone call, and with a contact that had almost been lost. Someone who represented Tuotempo had received an enquiry from a small company in Tarragona; he followed it without much conviction, and then, for personal reasons, had to stop. Donatello remembered that enquiry, dug out the contact, and called them, one evening at half past six. The end of the day is the quiet hour, when you find the things you weren't looking for. The man who answered would open Spain for Tuotempo. Soon came the first distribution agreement: around sixty dental clinics, from Tarragona to Andorra. As they still say: Spain exists because of half past six.",
  "words": [
   {
    "offset": 875000,
-   "duration": 9125000,
-   "text": "2009"
-  },
-  {
-   "offset": 15000000,
-   "duration": 3625000,
+   "duration": 3750000,
    "text": "Spain"
   },
   {
-   "offset": 18750000,
-   "duration": 3625000,
+   "offset": 4750000,
+   "duration": 3750000,
    "text": "began"
   },
   {
-   "offset": 22500000,
-   "duration": 1500000,
+   "offset": 8625000,
+   "duration": 1375000,
    "text": "with"
   },
   {
-   "offset": 24125000,
+   "offset": 10125000,
    "duration": 500000,
    "text": "a"
   },
   {
-   "offset": 24750000,
-   "duration": 3000000,
+   "offset": 10750000,
+   "duration": 2875000,
    "text": "phone"
   },
   {
-   "offset": 27875000,
-   "duration": 4375000,
+   "offset": 13750000,
+   "duration": 4000000,
    "text": "call"
   },
   {
-   "offset": 36375000,
-   "duration": 2125000,
-   "text": "One"
-  },
-  {
-   "offset": 38625000,
-   "duration": 3750000,
-   "text": "evening"
-  },
-  {
-   "offset": 42500000,
-   "duration": 875000,
-   "text": "at"
-  },
-  {
-   "offset": 43500000,
-   "duration": 2625000,
-   "text": "half"
-  },
-  {
-   "offset": 46250000,
-   "duration": 3250000,
-   "text": "past"
-  },
-  {
-   "offset": 49625000,
-   "duration": 4375000,
-   "text": "six"
-  },
-  {
-   "offset": 56125000,
-   "duration": 1625000,
-   "text": "when"
-  },
-  {
-   "offset": 57875000,
-   "duration": 875000,
-   "text": "it"
-  },
-  {
-   "offset": 58875000,
-   "duration": 1625000,
-   "text": "was"
-  },
-  {
-   "offset": 60625000,
-   "duration": 4125000,
-   "text": "already"
-  },
-  {
-   "offset": 64875000,
-   "duration": 4000000,
-   "text": "dark"
-  },
-  {
-   "offset": 72000000,
-   "duration": 6500000,
-   "text": "Donatello"
-  },
-  {
-   "offset": 78625000,
-   "duration": 2625000,
-   "text": "found"
-  },
-  {
-   "offset": 81375000,
-   "duration": 375000,
-   "text": "a"
-  },
-  {
-   "offset": 81875000,
-   "duration": 3750000,
-   "text": "number"
-  },
-  {
-   "offset": 85750000,
-   "duration": 1000000,
-   "text": "in"
-  },
-  {
-   "offset": 86875000,
-   "duration": 625000,
-   "text": "a"
-  },
-  {
-   "offset": 87625000,
-   "duration": 5000000,
-   "text": "file"
-  },
-  {
-   "offset": 94875000,
-   "duration": 875000,
+   "offset": 20750000,
+   "duration": 750000,
    "text": "and"
   },
   {
-   "offset": 95875000,
-   "duration": 4125000,
-   "text": "dialled"
+   "offset": 21625000,
+   "duration": 1500000,
+   "text": "with"
   },
   {
-   "offset": 100125000,
-   "duration": 2625000,
-   "text": "it"
+   "offset": 23250000,
+   "duration": 500000,
+   "text": "a"
   },
   {
-   "offset": 106875000,
-   "duration": 750000,
-   "text": "The"
+   "offset": 23875000,
+   "duration": 6125000,
+   "text": "contact"
   },
   {
-   "offset": 107750000,
-   "duration": 2625000,
-   "text": "man"
+   "offset": 30125000,
+   "duration": 1125000,
+   "text": "that"
   },
   {
-   "offset": 110500000,
-   "duration": 1625000,
+   "offset": 31375000,
+   "duration": 1375000,
+   "text": "had"
+  },
+  {
+   "offset": 32875000,
+   "duration": 3750000,
+   "text": "almost"
+  },
+  {
+   "offset": 36750000,
+   "duration": 1750000,
+   "text": "been"
+  },
+  {
+   "offset": 38625000,
+   "duration": 5500000,
+   "text": "lost"
+  },
+  {
+   "offset": 48125000,
+   "duration": 3750000,
+   "text": "Someone"
+  },
+  {
+   "offset": 52000000,
+   "duration": 1375000,
    "text": "who"
   },
   {
-   "offset": 112250000,
-   "duration": 4500000,
-   "text": "answered"
+   "offset": 53500000,
+   "duration": 6500000,
+   "text": "represented"
   },
   {
-   "offset": 116875000,
-   "duration": 1500000,
-   "text": "would"
-  },
-  {
-   "offset": 118500000,
-   "duration": 3125000,
-   "text": "open"
-  },
-  {
-   "offset": 121750000,
-   "duration": 3875000,
-   "text": "Spain"
-  },
-  {
-   "offset": 125750000,
-   "duration": 1750000,
-   "text": "for"
-  },
-  {
-   "offset": 127625000,
-   "duration": 7750000,
+   "offset": 60125000,
+   "duration": 6750000,
    "text": "Tuotempo"
   },
   {
-   "offset": 139500000,
-   "duration": 3125000,
-   "text": "Soon"
+   "offset": 67000000,
+   "duration": 1875000,
+   "text": "had"
   },
   {
-   "offset": 142750000,
-   "duration": 2250000,
-   "text": "came"
+   "offset": 69000000,
+   "duration": 4250000,
+   "text": "received"
   },
   {
-   "offset": 145125000,
+   "offset": 73375000,
    "duration": 875000,
-   "text": "the"
+   "text": "an"
   },
   {
-   "offset": 146125000,
-   "duration": 3625000,
-   "text": "first"
-  },
-  {
-   "offset": 149875000,
-   "duration": 6875000,
-   "text": "distribution"
-  },
-  {
-   "offset": 156875000,
+   "offset": 74375000,
    "duration": 5500000,
-   "text": "agreement"
+   "text": "enquiry"
   },
   {
-   "offset": 167875000,
-   "duration": 3000000,
-   "text": "around"
-  },
-  {
-   "offset": 171000000,
-   "duration": 4125000,
-   "text": "sixty"
-  },
-  {
-   "offset": 175250000,
-   "duration": 3500000,
-   "text": "dental"
-  },
-  {
-   "offset": 178875000,
-   "duration": 5750000,
-   "text": "clinics"
-  },
-  {
-   "offset": 187125000,
+   "offset": 80000000,
    "duration": 1875000,
    "text": "from"
   },
   {
-   "offset": 189125000,
-   "duration": 6125000,
+   "offset": 82000000,
+   "duration": 625000,
+   "text": "a"
+  },
+  {
+   "offset": 82750000,
+   "duration": 3375000,
+   "text": "small"
+  },
+  {
+   "offset": 86250000,
+   "duration": 4375000,
+   "text": "company"
+  },
+  {
+   "offset": 90750000,
+   "duration": 1125000,
+   "text": "in"
+  },
+  {
+   "offset": 92000000,
+   "duration": 6750000,
    "text": "Tarragona"
   },
   {
-   "offset": 195375000,
+   "offset": 105625000,
+   "duration": 1125000,
+   "text": "he"
+  },
+  {
+   "offset": 106875000,
+   "duration": 4000000,
+   "text": "followed"
+  },
+  {
+   "offset": 111000000,
+   "duration": 1000000,
+   "text": "it"
+  },
+  {
+   "offset": 112125000,
+   "duration": 3375000,
+   "text": "without"
+  },
+  {
+   "offset": 115625000,
+   "duration": 2500000,
+   "text": "much"
+  },
+  {
+   "offset": 118250000,
+   "duration": 6750000,
+   "text": "conviction"
+  },
+  {
+   "offset": 129500000,
+   "duration": 1375000,
+   "text": "and"
+  },
+  {
+   "offset": 131000000,
+   "duration": 2250000,
+   "text": "then"
+  },
+  {
+   "offset": 133500000,
    "duration": 1625000,
+   "text": "for"
+  },
+  {
+   "offset": 135250000,
+   "duration": 5000000,
+   "text": "personal"
+  },
+  {
+   "offset": 140375000,
+   "duration": 5000000,
+   "text": "reasons"
+  },
+  {
+   "offset": 145625000,
+   "duration": 1500000,
+   "text": "had"
+  },
+  {
+   "offset": 147250000,
+   "duration": 875000,
    "text": "to"
   },
   {
-   "offset": 197125000,
+   "offset": 148250000,
+   "duration": 5625000,
+   "text": "stop"
+  },
+  {
+   "offset": 158000000,
+   "duration": 6125000,
+   "text": "Donatello"
+  },
+  {
+   "offset": 164250000,
+   "duration": 4875000,
+   "text": "remembered"
+  },
+  {
+   "offset": 169250000,
+   "duration": 1625000,
+   "text": "that"
+  },
+  {
+   "offset": 171000000,
    "duration": 6250000,
-   "text": "Andorra"
+   "text": "enquiry"
   },
   {
-   "offset": 207500000,
+   "offset": 180500000,
+   "duration": 1875000,
+   "text": "dug"
+  },
+  {
+   "offset": 182500000,
    "duration": 1375000,
-   "text": "As"
+   "text": "out"
   },
   {
-   "offset": 209000000,
-   "duration": 1250000,
-   "text": "they"
+   "offset": 184000000,
+   "duration": 750000,
+   "text": "the"
   },
   {
-   "offset": 210375000,
-   "duration": 2750000,
-   "text": "still"
+   "offset": 184875000,
+   "duration": 6875000,
+   "text": "contact"
   },
   {
-   "offset": 213250000,
+   "offset": 194000000,
+   "duration": 1000000,
+   "text": "and"
+  },
+  {
+   "offset": 195125000,
    "duration": 3125000,
-   "text": "say"
+   "text": "called"
   },
   {
-   "offset": 221375000,
+   "offset": 198375000,
+   "duration": 2000000,
+   "text": "them"
+  },
+  {
+   "offset": 201125000,
+   "duration": 2125000,
+   "text": "one"
+  },
+  {
+   "offset": 203375000,
    "duration": 3375000,
-   "text": "Spain"
+   "text": "evening"
   },
   {
-   "offset": 224875000,
-   "duration": 4375000,
-   "text": "exists"
-  },
-  {
-   "offset": 229375000,
-   "duration": 3500000,
-   "text": "because"
-  },
-  {
-   "offset": 233125000,
+   "offset": 206875000,
    "duration": 875000,
    "text": "at"
   },
   {
-   "offset": 234125000,
-   "duration": 2750000,
+   "offset": 207875000,
+   "duration": 3000000,
    "text": "half"
   },
   {
-   "offset": 237000000,
+   "offset": 211000000,
+   "duration": 3375000,
+   "text": "past"
+  },
+  {
+   "offset": 214500000,
+   "duration": 4875000,
+   "text": "six"
+  },
+  {
+   "offset": 223375000,
+   "duration": 1000000,
+   "text": "The"
+  },
+  {
+   "offset": 224500000,
+   "duration": 2250000,
+   "text": "end"
+  },
+  {
+   "offset": 226875000,
+   "duration": 875000,
+   "text": "of"
+  },
+  {
+   "offset": 227875000,
+   "duration": 1125000,
+   "text": "the"
+  },
+  {
+   "offset": 229125000,
+   "duration": 3000000,
+   "text": "day"
+  },
+  {
+   "offset": 232250000,
+   "duration": 1500000,
+   "text": "is"
+  },
+  {
+   "offset": 233875000,
+   "duration": 875000,
+   "text": "the"
+  },
+  {
+   "offset": 234875000,
+   "duration": 3875000,
+   "text": "quiet"
+  },
+  {
+   "offset": 238875000,
+   "duration": 3625000,
+   "text": "hour"
+  },
+  {
+   "offset": 245125000,
+   "duration": 1250000,
+   "text": "when"
+  },
+  {
+   "offset": 246500000,
+   "duration": 1125000,
+   "text": "you"
+  },
+  {
+   "offset": 247750000,
+   "duration": 2750000,
+   "text": "find"
+  },
+  {
+   "offset": 250625000,
+   "duration": 625000,
+   "text": "the"
+  },
+  {
+   "offset": 251375000,
+   "duration": 3125000,
+   "text": "things"
+  },
+  {
+   "offset": 254625000,
+   "duration": 1000000,
+   "text": "you"
+  },
+  {
+   "offset": 255750000,
+   "duration": 2500000,
+   "text": "weren't"
+  },
+  {
+   "offset": 258375000,
+   "duration": 3125000,
+   "text": "looking"
+  },
+  {
+   "offset": 261625000,
+   "duration": 4000000,
+   "text": "for"
+  },
+  {
+   "offset": 269750000,
+   "duration": 750000,
+   "text": "The"
+  },
+  {
+   "offset": 270625000,
+   "duration": 2625000,
+   "text": "man"
+  },
+  {
+   "offset": 273375000,
+   "duration": 1500000,
+   "text": "who"
+  },
+  {
+   "offset": 275000000,
+   "duration": 4750000,
+   "text": "answered"
+  },
+  {
+   "offset": 279875000,
+   "duration": 1625000,
+   "text": "would"
+  },
+  {
+   "offset": 281625000,
+   "duration": 3125000,
+   "text": "open"
+  },
+  {
+   "offset": 284875000,
+   "duration": 3750000,
+   "text": "Spain"
+  },
+  {
+   "offset": 288750000,
+   "duration": 1500000,
+   "text": "for"
+  },
+  {
+   "offset": 290375000,
+   "duration": 7750000,
+   "text": "Tuotempo"
+  },
+  {
+   "offset": 302250000,
+   "duration": 2875000,
+   "text": "Soon"
+  },
+  {
+   "offset": 305250000,
+   "duration": 2125000,
+   "text": "came"
+  },
+  {
+   "offset": 307500000,
+   "duration": 1000000,
+   "text": "the"
+  },
+  {
+   "offset": 308625000,
+   "duration": 3375000,
+   "text": "first"
+  },
+  {
+   "offset": 312125000,
+   "duration": 6750000,
+   "text": "distribution"
+  },
+  {
+   "offset": 319000000,
+   "duration": 5250000,
+   "text": "agreement"
+  },
+  {
+   "offset": 330750000,
+   "duration": 3125000,
+   "text": "around"
+  },
+  {
+   "offset": 334000000,
+   "duration": 4250000,
+   "text": "sixty"
+  },
+  {
+   "offset": 338375000,
+   "duration": 3625000,
+   "text": "dental"
+  },
+  {
+   "offset": 342125000,
+   "duration": 5875000,
+   "text": "clinics"
+  },
+  {
+   "offset": 349750000,
+   "duration": 2000000,
+   "text": "from"
+  },
+  {
+   "offset": 351875000,
+   "duration": 5875000,
+   "text": "Tarragona"
+  },
+  {
+   "offset": 357875000,
+   "duration": 1625000,
+   "text": "to"
+  },
+  {
+   "offset": 359625000,
+   "duration": 6000000,
+   "text": "Andorra"
+  },
+  {
+   "offset": 369750000,
+   "duration": 1375000,
+   "text": "As"
+  },
+  {
+   "offset": 371250000,
+   "duration": 1250000,
+   "text": "they"
+  },
+  {
+   "offset": 372625000,
+   "duration": 3000000,
+   "text": "still"
+  },
+  {
+   "offset": 375750000,
+   "duration": 3375000,
+   "text": "say"
+  },
+  {
+   "offset": 383500000,
+   "duration": 3625000,
+   "text": "Spain"
+  },
+  {
+   "offset": 387250000,
+   "duration": 4875000,
+   "text": "exists"
+  },
+  {
+   "offset": 392250000,
+   "duration": 3250000,
+   "text": "because"
+  },
+  {
+   "offset": 395625000,
+   "duration": 875000,
+   "text": "of"
+  },
+  {
+   "offset": 396625000,
+   "duration": 3000000,
+   "text": "half"
+  },
+  {
+   "offset": 399750000,
    "duration": 3250000,
    "text": "past"
   },
   {
-   "offset": 240375000,
-   "duration": 3625000,
+   "offset": 403125000,
+   "duration": 4625000,
    "text": "six"
-  },
-  {
-   "offset": 244250000,
-   "duration": 875000,
-   "text": "it"
-  },
-  {
-   "offset": 245250000,
-   "duration": 1750000,
-   "text": "was"
-  },
-  {
-   "offset": 247125000,
-   "duration": 4375000,
-   "text": "dark"
   }
  ]
 }

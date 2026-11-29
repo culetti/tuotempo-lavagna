@@ -6,10 +6,11 @@
   ["That summer, the very first automatic reminder went out.","Quell'estate partì il primo promemoria automatico."],
   ["And to explain it all, Tuotempo even made a promotional video, in Amazing English accent.","E per spiegare tutto, Tuotempo girò perfino un video promozionale, con un fantastico accento inglese."]]},
  {"id":"l2-troiano","cues":[
-  ["2008: the first real integration, with the software dentists used to run their practices.","2008: la prima integrazione vera, con il gestionale dei dentisti."],
-  ["Back then, there were no APIs to plug into.","Allora non c'erano API a cui collegarsi."],
-  ["So a small program went to live inside the clinic's computer, and quietly told Tuotempo what was happening in the diary.","Così un piccolo programma andò a vivere dentro il computer dello studio, e raccontava a Tuotempo cosa succedeva in agenda."],
-  ["They called it the sincro, and it never stopped talking to Tuotempo.","Lo chiamavano il sincro, e non smetteva mai di parlare con Tuotempo."]]},
+  ["2008: the sincro.","2008: il sincro."],
+  ["Dentists ran their practices on management software, and those programs had no APIs, and their makers had no wish to open one.","I dentisti gestivano lo studio con un gestionale, e quei programmi non avevano API, né i loro produttori avevano voglia di aprirne una."],
+  ["So a small program went to live inside the clinic's computer, read the diary straight from its database, and quietly told Tuotempo what was happening.","Così un piccolo programma andò a vivere dentro il computer dello studio, leggeva l'agenda direttamente dal suo database, e raccontava a Tuotempo cosa succedeva."],
+  ["They called it the sincro, and it never stopped talking to Tuotempo.","Lo chiamavano il sincro, e non smetteva mai di parlare con Tuotempo."],
+  ["The first software house to really open its doors came only years later, and it wasn't a dental one: it was GIPO, by Ianiro Informatica, for polyclinics.","Il primo produttore ad aprire davvero le porte arrivò solo anni dopo, e non era dei dentisti: fu GIPO, di Ianiro Informatica, per i poliambulatori."]]},
  {"id":"l2-salotto","cues":[
   ["In 2009, the company got an office in Bologna, in via Ugo Bassi.","Nel 2009 l'azienda ebbe un ufficio a Bologna, in via Ugo Bassi."],
   ["On paper, a business-centre phone number.","Sulla carta, il numero di telefono di un business center."],

@@ -2,587 +2,837 @@
  "voice": "en-US-EmmaMultilingualNeural",
  "rate": "+0%",
  "boundary": "WordBoundary",
- "text": "Donatello went looking for a world where computers already existed, and found one experiment in America: 'Ask Mabel', the medical receptionist you could book online. In Europe: nothing. And remember 2006: no iPhone, no apps, no cloud. Two doctors out of three kept their appointments on paper. They called the third friend in Valencia, because there was no AI to ask. He and Gef built the first product together, starting from an open-source project and rebuilding it piece by piece, with help from Spanish collaborators. So, somewhere between 2005 and 2006, three friends founded a company. Tuotempo was born remote: Bologna on one end, Valencia on the other, Skype in between, and a cheap flight every now and then.",
- "spoken": "Donatello went looking for a world where computers already existed, and found one experiment in America: 'Ask Mabel', the medical receptionist you could book online. In Europe: nothing. And remember 2006: no iPhone, no apps, no cloud. Two doctors out of three kept their appointments on paper. They called the third friend in Valencia, because there was no AI to ask. He and Jeff built the first product together, starting from an open-source project and rebuilding it piece by piece, with help from Spanish collaborators. So, somewhere between 2005 and 2006, three friends founded a company. Tuotempo was born remote: Bologna on one end, Valencia on the other, Skype in between, and a cheap flight every now and then.",
+ "text": "Donatello went looking for a world where computers already existed. In America, a couple of experiments were under way, but many were sceptical. Everyone feared the 'Mabel effect': Mabel was the receptionist who answered the phone and knew every one of the doctor's preferences, and surely no online system could ever do her job. Still, a few clinics were already taking bookings online: compared with the world of sport, light years behind, it was reassuring. In Europe: nothing. And remember 2006: no iPhone, no apps, no cloud. Two doctors out of three kept their appointments on paper. They called the third friend in Valencia, because there was no AI to ask. He and Gef built the first product together, starting from an open-source project and rebuilding it piece by piece, with help from Spanish collaborators. So, somewhere between 2005 and 2006, three friends founded a company. Tuotempo was born remote: Bologna on one end, Valencia on the other, Skype in between, and a cheap flight every now and then.",
+ "spoken": "Donatello went looking for a world where computers already existed. In America, a couple of experiments were under way, but many were sceptical. Everyone feared the 'Mabel effect': Mabel was the receptionist who answered the phone and knew every one of the doctor's preferences, and surely no online system could ever do her job. Still, a few clinics were already taking bookings online: compared with the world of sport, light years behind, it was reassuring. In Europe: nothing. And remember 2006: no iPhone, no apps, no cloud. Two doctors out of three kept their appointments on paper. They called the third friend in Valencia, because there was no AI to ask. He and Jeff built the first product together, starting from an open-source project and rebuilding it piece by piece, with help from Spanish collaborators. So, somewhere between 2005 and 2006, three friends founded a company. Tuotempo was born remote: Bologna on one end, Valencia on the other, Skype in between, and a cheap flight every now and then.",
  "words": [
   {
-   "offset": 1000000,
-   "duration": 6000000,
+   "offset": 875000,
+   "duration": 6125000,
    "text": "Donatello"
   },
   {
    "offset": 7125000,
-   "duration": 2125000,
+   "duration": 2250000,
    "text": "went"
   },
   {
-   "offset": 9375000,
-   "duration": 3125000,
+   "offset": 9500000,
+   "duration": 3375000,
    "text": "looking"
   },
   {
-   "offset": 12625000,
-   "duration": 1500000,
+   "offset": 13000000,
+   "duration": 1750000,
    "text": "for"
   },
   {
-   "offset": 14250000,
+   "offset": 14875000,
    "duration": 625000,
    "text": "a"
   },
   {
-   "offset": 15000000,
-   "duration": 3125000,
+   "offset": 15625000,
+   "duration": 3875000,
    "text": "world"
   },
   {
-   "offset": 18250000,
+   "offset": 19625000,
    "duration": 1500000,
    "text": "where"
   },
   {
-   "offset": 19875000,
-   "duration": 5500000,
+   "offset": 21250000,
+   "duration": 5750000,
    "text": "computers"
   },
   {
-   "offset": 25500000,
+   "offset": 27125000,
    "duration": 3625000,
    "text": "already"
   },
   {
-   "offset": 29250000,
-   "duration": 6125000,
+   "offset": 30875000,
+   "duration": 6875000,
    "text": "existed"
   },
   {
-   "offset": 39500000,
+   "offset": 41750000,
    "duration": 1125000,
-   "text": "and"
+   "text": "In"
   },
   {
-   "offset": 40750000,
-   "duration": 3125000,
-   "text": "found"
-  },
-  {
-   "offset": 44000000,
-   "duration": 1875000,
-   "text": "one"
-  },
-  {
-   "offset": 46000000,
-   "duration": 7375000,
-   "text": "experiment"
-  },
-  {
-   "offset": 53500000,
-   "duration": 1000000,
-   "text": "in"
-  },
-  {
-   "offset": 54625000,
-   "duration": 5500000,
+   "offset": 43000000,
+   "duration": 6625000,
    "text": "America"
+  },
+  {
+   "offset": 51875000,
+   "duration": 625000,
+   "text": "a"
+  },
+  {
+   "offset": 52625000,
+   "duration": 3250000,
+   "text": "couple"
+  },
+  {
+   "offset": 56000000,
+   "duration": 1000000,
+   "text": "of"
+  },
+  {
+   "offset": 57125000,
+   "duration": 7500000,
+   "text": "experiments"
+  },
+  {
+   "offset": 64750000,
+   "duration": 1625000,
+   "text": "were"
   },
   {
    "offset": 66500000,
    "duration": 2750000,
-   "text": "Ask"
+   "text": "under"
   },
   {
    "offset": 69375000,
-   "duration": 4125000,
+   "duration": 3250000,
+   "text": "way"
+  },
+  {
+   "offset": 75625000,
+   "duration": 1500000,
+   "text": "but"
+  },
+  {
+   "offset": 77250000,
+   "duration": 2625000,
+   "text": "many"
+  },
+  {
+   "offset": 80000000,
+   "duration": 1375000,
+   "text": "were"
+  },
+  {
+   "offset": 81500000,
+   "duration": 7500000,
+   "text": "sceptical"
+  },
+  {
+   "offset": 93000000,
+   "duration": 5250000,
+   "text": "Everyone"
+  },
+  {
+   "offset": 98375000,
+   "duration": 3125000,
+   "text": "feared"
+  },
+  {
+   "offset": 101625000,
+   "duration": 750000,
+   "text": "the"
+  },
+  {
+   "offset": 102625000,
+   "duration": 3000000,
    "text": "Mabel"
   },
   {
-   "offset": 76625000,
+   "offset": 105750000,
+   "duration": 4875000,
+   "text": "effect"
+  },
+  {
+   "offset": 117000000,
+   "duration": 3375000,
+   "text": "Mabel"
+  },
+  {
+   "offset": 120500000,
+   "duration": 1625000,
+   "text": "was"
+  },
+  {
+   "offset": 122250000,
+   "duration": 1000000,
+   "text": "the"
+  },
+  {
+   "offset": 123375000,
+   "duration": 8000000,
+   "text": "receptionist"
+  },
+  {
+   "offset": 131500000,
+   "duration": 1000000,
+   "text": "who"
+  },
+  {
+   "offset": 132625000,
+   "duration": 3875000,
+   "text": "answered"
+  },
+  {
+   "offset": 136625000,
    "duration": 875000,
    "text": "the"
   },
   {
-   "offset": 77625000,
-   "duration": 4375000,
-   "text": "medical"
+   "offset": 137625000,
+   "duration": 3250000,
+   "text": "phone"
   },
   {
-   "offset": 82125000,
-   "duration": 7500000,
-   "text": "receptionist"
+   "offset": 141000000,
+   "duration": 1125000,
+   "text": "and"
   },
   {
-   "offset": 89750000,
-   "duration": 875000,
-   "text": "you"
+   "offset": 142250000,
+   "duration": 1875000,
+   "text": "knew"
   },
   {
-   "offset": 90750000,
+   "offset": 144250000,
+   "duration": 3000000,
+   "text": "every"
+  },
+  {
+   "offset": 147375000,
    "duration": 1625000,
-   "text": "could"
+   "text": "one"
   },
   {
-   "offset": 92500000,
-   "duration": 2250000,
-   "text": "book"
+   "offset": 149125000,
+   "duration": 750000,
+   "text": "of"
   },
   {
-   "offset": 94875000,
-   "duration": 5750000,
+   "offset": 150000000,
+   "duration": 875000,
+   "text": "the"
+  },
+  {
+   "offset": 151000000,
+   "duration": 4250000,
+   "text": "doctor's"
+  },
+  {
+   "offset": 155375000,
+   "duration": 7625000,
+   "text": "preferences"
+  },
+  {
+   "offset": 167375000,
+   "duration": 1250000,
+   "text": "and"
+  },
+  {
+   "offset": 168750000,
+   "duration": 3750000,
+   "text": "surely"
+  },
+  {
+   "offset": 172625000,
+   "duration": 2500000,
+   "text": "no"
+  },
+  {
+   "offset": 175250000,
+   "duration": 4125000,
    "text": "online"
   },
   {
-   "offset": 104625000,
+   "offset": 179500000,
+   "duration": 4250000,
+   "text": "system"
+  },
+  {
+   "offset": 183875000,
+   "duration": 1750000,
+   "text": "could"
+  },
+  {
+   "offset": 185750000,
+   "duration": 2250000,
+   "text": "ever"
+  },
+  {
+   "offset": 188125000,
    "duration": 1500000,
+   "text": "do"
+  },
+  {
+   "offset": 189750000,
+   "duration": 1250000,
+   "text": "her"
+  },
+  {
+   "offset": 191125000,
+   "duration": 4375000,
+   "text": "job"
+  },
+  {
+   "offset": 199625000,
+   "duration": 5125000,
+   "text": "Still"
+  },
+  {
+   "offset": 207125000,
+   "duration": 500000,
+   "text": "a"
+  },
+  {
+   "offset": 207750000,
+   "duration": 2375000,
+   "text": "few"
+  },
+  {
+   "offset": 210250000,
+   "duration": 4750000,
+   "text": "clinics"
+  },
+  {
+   "offset": 215125000,
+   "duration": 1125000,
+   "text": "were"
+  },
+  {
+   "offset": 216375000,
+   "duration": 3500000,
+   "text": "already"
+  },
+  {
+   "offset": 220000000,
+   "duration": 3625000,
+   "text": "taking"
+  },
+  {
+   "offset": 223750000,
+   "duration": 4000000,
+   "text": "bookings"
+  },
+  {
+   "offset": 227875000,
+   "duration": 5500000,
+   "text": "online"
+  },
+  {
+   "offset": 238625000,
+   "duration": 4500000,
+   "text": "compared"
+  },
+  {
+   "offset": 243250000,
+   "duration": 1250000,
+   "text": "with"
+  },
+  {
+   "offset": 244625000,
+   "duration": 1000000,
+   "text": "the"
+  },
+  {
+   "offset": 245750000,
+   "duration": 2875000,
+   "text": "world"
+  },
+  {
+   "offset": 248750000,
+   "duration": 875000,
+   "text": "of"
+  },
+  {
+   "offset": 249750000,
+   "duration": 4875000,
+   "text": "sport"
+  },
+  {
+   "offset": 257500000,
+   "duration": 2250000,
+   "text": "light"
+  },
+  {
+   "offset": 259875000,
+   "duration": 2875000,
+   "text": "years"
+  },
+  {
+   "offset": 262875000,
+   "duration": 5000000,
+   "text": "behind"
+  },
+  {
+   "offset": 268750000,
+   "duration": 750000,
+   "text": "it"
+  },
+  {
+   "offset": 269625000,
+   "duration": 1625000,
+   "text": "was"
+  },
+  {
+   "offset": 271375000,
+   "duration": 7125000,
+   "text": "reassuring"
+  },
+  {
+   "offset": 282625000,
+   "duration": 1375000,
    "text": "In"
   },
   {
-   "offset": 106250000,
-   "duration": 4875000,
+   "offset": 284125000,
+   "duration": 4500000,
    "text": "Europe"
   },
   {
-   "offset": 114000000,
-   "duration": 5375000,
+   "offset": 291625000,
+   "duration": 5500000,
    "text": "nothing"
   },
   {
-   "offset": 123375000,
+   "offset": 301250000,
    "duration": 1125000,
    "text": "And"
   },
   {
-   "offset": 124625000,
-   "duration": 3875000,
+   "offset": 302500000,
+   "duration": 4125000,
    "text": "remember"
   },
   {
-   "offset": 128625000,
-   "duration": 10625000,
+   "offset": 306750000,
+   "duration": 11000000,
    "text": "2006"
   },
   {
-   "offset": 141875000,
-   "duration": 2125000,
-   "text": "no"
-  },
-  {
-   "offset": 144125000,
-   "duration": 4250000,
-   "text": "iPhone"
-  },
-  {
-   "offset": 148625000,
+   "offset": 320250000,
    "duration": 2000000,
    "text": "no"
   },
   {
-   "offset": 150750000,
-   "duration": 3375000,
+   "offset": 322375000,
+   "duration": 4625000,
+   "text": "iPhone"
+  },
+  {
+   "offset": 327250000,
+   "duration": 2500000,
+   "text": "no"
+  },
+  {
+   "offset": 329875000,
+   "duration": 3750000,
    "text": "apps"
   },
   {
-   "offset": 154375000,
+   "offset": 333875000,
    "duration": 1875000,
    "text": "no"
   },
   {
-   "offset": 156375000,
-   "duration": 4750000,
+   "offset": 335875000,
+   "duration": 5000000,
    "text": "cloud"
   },
   {
-   "offset": 165125000,
+   "offset": 344875000,
    "duration": 1750000,
    "text": "Two"
   },
   {
-   "offset": 167000000,
-   "duration": 4875000,
+   "offset": 346750000,
+   "duration": 5375000,
    "text": "doctors"
   },
   {
-   "offset": 172000000,
-   "duration": 1250000,
+   "offset": 352250000,
+   "duration": 1500000,
    "text": "out"
   },
   {
-   "offset": 173375000,
-   "duration": 1125000,
+   "offset": 353875000,
+   "duration": 1000000,
    "text": "of"
   },
   {
-   "offset": 174625000,
-   "duration": 3250000,
+   "offset": 355000000,
+   "duration": 2875000,
    "text": "three"
   },
   {
-   "offset": 178000000,
-   "duration": 2625000,
+   "offset": 358000000,
+   "duration": 2500000,
    "text": "kept"
   },
   {
-   "offset": 180750000,
-   "duration": 1375000,
+   "offset": 360625000,
+   "duration": 1250000,
    "text": "their"
   },
   {
-   "offset": 182250000,
-   "duration": 5750000,
+   "offset": 362000000,
+   "duration": 6000000,
    "text": "appointments"
   },
   {
-   "offset": 188125000,
+   "offset": 368125000,
    "duration": 1375000,
    "text": "on"
   },
   {
-   "offset": 189625000,
-   "duration": 5125000,
+   "offset": 369625000,
+   "duration": 5500000,
    "text": "paper"
   },
   {
-   "offset": 198875000,
-   "duration": 1000000,
+   "offset": 379250000,
+   "duration": 1125000,
    "text": "They"
   },
   {
-   "offset": 200000000,
-   "duration": 2375000,
+   "offset": 380500000,
+   "duration": 2500000,
    "text": "called"
   },
   {
-   "offset": 202500000,
+   "offset": 383125000,
    "duration": 875000,
    "text": "the"
   },
   {
-   "offset": 203500000,
-   "duration": 3125000,
+   "offset": 384125000,
+   "duration": 3250000,
    "text": "third"
   },
   {
-   "offset": 206750000,
+   "offset": 387500000,
    "duration": 2875000,
    "text": "friend"
   },
   {
-   "offset": 209750000,
-   "duration": 1000000,
+   "offset": 390500000,
+   "duration": 875000,
    "text": "in"
   },
   {
-   "offset": 210875000,
-   "duration": 6625000,
+   "offset": 391500000,
+   "duration": 6750000,
    "text": "Valencia"
   },
   {
-   "offset": 220750000,
-   "duration": 2750000,
+   "offset": 401500000,
+   "duration": 3000000,
    "text": "because"
   },
   {
-   "offset": 223625000,
+   "offset": 404625000,
    "duration": 1250000,
    "text": "there"
   },
   {
-   "offset": 225000000,
+   "offset": 406000000,
    "duration": 1500000,
    "text": "was"
   },
   {
-   "offset": 226625000,
-   "duration": 2125000,
+   "offset": 407625000,
+   "duration": 2250000,
    "text": "no"
   },
   {
-   "offset": 228875000,
-   "duration": 3125000,
+   "offset": 410000000,
+   "duration": 3000000,
    "text": "AI"
   },
   {
-   "offset": 232125000,
-   "duration": 1375000,
+   "offset": 413125000,
+   "duration": 1500000,
    "text": "to"
   },
   {
-   "offset": 233625000,
+   "offset": 414750000,
    "duration": 5375000,
    "text": "ask"
   },
   {
-   "offset": 243125000,
-   "duration": 1875000,
+   "offset": 424250000,
+   "duration": 1625000,
    "text": "He"
   },
   {
-   "offset": 245125000,
-   "duration": 1250000,
+   "offset": 426000000,
+   "duration": 1375000,
    "text": "and"
   },
   {
-   "offset": 246500000,
-   "duration": 3000000,
+   "offset": 427500000,
+   "duration": 2750000,
    "text": "Gef"
   },
   {
-   "offset": 249625000,
-   "duration": 2250000,
+   "offset": 430375000,
+   "duration": 2125000,
    "text": "built"
   },
   {
-   "offset": 252000000,
+   "offset": 432625000,
    "duration": 875000,
    "text": "the"
   },
   {
-   "offset": 253000000,
-   "duration": 3125000,
+   "offset": 433625000,
+   "duration": 3500000,
    "text": "first"
   },
   {
-   "offset": 256250000,
+   "offset": 437250000,
    "duration": 3500000,
    "text": "product"
   },
   {
-   "offset": 259875000,
+   "offset": 440875000,
    "duration": 5000000,
    "text": "together"
   },
   {
-   "offset": 267875000,
-   "duration": 3750000,
+   "offset": 448000000,
+   "duration": 4000000,
    "text": "starting"
   },
   {
-   "offset": 271750000,
-   "duration": 1750000,
+   "offset": 452125000,
+   "duration": 1875000,
    "text": "from"
   },
   {
-   "offset": 273625000,
-   "duration": 1500000,
+   "offset": 454125000,
+   "duration": 1375000,
    "text": "an"
   },
   {
-   "offset": 275250000,
-   "duration": 5750000,
+   "offset": 455625000,
+   "duration": 5500000,
    "text": "open-source"
   },
   {
-   "offset": 281125000,
-   "duration": 6000000,
+   "offset": 461250000,
+   "duration": 5875000,
    "text": "project"
   },
   {
-   "offset": 287875000,
-   "duration": 1250000,
+   "offset": 467375000,
+   "duration": 1125000,
    "text": "and"
   },
   {
-   "offset": 289250000,
-   "duration": 5250000,
+   "offset": 468625000,
+   "duration": 5125000,
    "text": "rebuilding"
   },
   {
-   "offset": 294625000,
+   "offset": 473875000,
    "duration": 1125000,
    "text": "it"
   },
   {
-   "offset": 295875000,
-   "duration": 2750000,
+   "offset": 475125000,
+   "duration": 2500000,
    "text": "piece"
   },
   {
-   "offset": 298750000,
+   "offset": 477750000,
    "duration": 1500000,
    "text": "by"
   },
   {
-   "offset": 300375000,
-   "duration": 5000000,
+   "offset": 479375000,
+   "duration": 4875000,
    "text": "piece"
   },
   {
-   "offset": 308500000,
-   "duration": 1625000,
+   "offset": 487500000,
+   "duration": 1500000,
    "text": "with"
   },
   {
-   "offset": 310250000,
-   "duration": 2250000,
+   "offset": 489125000,
+   "duration": 2375000,
    "text": "help"
   },
   {
-   "offset": 312625000,
-   "duration": 1750000,
+   "offset": 491625000,
+   "duration": 1875000,
    "text": "from"
   },
   {
-   "offset": 314500000,
+   "offset": 493625000,
    "duration": 4625000,
    "text": "Spanish"
   },
   {
-   "offset": 319250000,
+   "offset": 498375000,
    "duration": 9750000,
    "text": "collaborators"
   },
   {
-   "offset": 333000000,
-   "duration": 2375000,
+   "offset": 512125000,
+   "duration": 2750000,
    "text": "So"
   },
   {
-   "offset": 335625000,
-   "duration": 4000000,
+   "offset": 515125000,
+   "duration": 4250000,
    "text": "somewhere"
   },
   {
-   "offset": 339750000,
+   "offset": 519500000,
    "duration": 25500000,
    "text": "between 2005 and 2006"
   },
   {
-   "offset": 368375000,
-   "duration": 2250000,
+   "offset": 548250000,
+   "duration": 2375000,
    "text": "three"
   },
   {
-   "offset": 370750000,
-   "duration": 3625000,
+   "offset": 550750000,
+   "duration": 4000000,
    "text": "friends"
   },
   {
-   "offset": 374500000,
-   "duration": 3375000,
+   "offset": 554875000,
+   "duration": 3750000,
    "text": "founded"
   },
   {
-   "offset": 378000000,
+   "offset": 558750000,
    "duration": 500000,
    "text": "a"
   },
   {
-   "offset": 378625000,
-   "duration": 5750000,
+   "offset": 559375000,
+   "duration": 5875000,
    "text": "company"
   },
   {
-   "offset": 388375000,
-   "duration": 5750000,
+   "offset": 569375000,
+   "duration": 6000000,
    "text": "Tuotempo"
   },
   {
-   "offset": 394250000,
+   "offset": 575500000,
    "duration": 1875000,
    "text": "was"
   },
   {
-   "offset": 396250000,
+   "offset": 577500000,
    "duration": 2875000,
    "text": "born"
   },
   {
-   "offset": 399250000,
+   "offset": 580500000,
    "duration": 5375000,
    "text": "remote"
   },
   {
-   "offset": 409375000,
-   "duration": 5000000,
+   "offset": 590375000,
+   "duration": 4750000,
    "text": "Bologna"
   },
   {
-   "offset": 414500000,
-   "duration": 1500000,
+   "offset": 595250000,
+   "duration": 1625000,
    "text": "on"
   },
   {
-   "offset": 416125000,
-   "duration": 2125000,
+   "offset": 597000000,
+   "duration": 2000000,
    "text": "one"
   },
   {
-   "offset": 418375000,
-   "duration": 3000000,
+   "offset": 599125000,
+   "duration": 2750000,
    "text": "end"
   },
   {
-   "offset": 423375000,
-   "duration": 5750000,
+   "offset": 603750000,
+   "duration": 6000000,
    "text": "Valencia"
   },
   {
-   "offset": 429250000,
+   "offset": 609875000,
    "duration": 1125000,
    "text": "on"
   },
   {
-   "offset": 430500000,
+   "offset": 611125000,
    "duration": 1000000,
    "text": "the"
   },
   {
-   "offset": 431625000,
-   "duration": 3625000,
+   "offset": 612250000,
+   "duration": 3375000,
    "text": "other"
   },
   {
-   "offset": 437750000,
+   "offset": 617500000,
    "duration": 3125000,
    "text": "Skype"
   },
   {
-   "offset": 441000000,
-   "duration": 875000,
+   "offset": 620750000,
+   "duration": 1125000,
    "text": "in"
   },
   {
-   "offset": 442000000,
-   "duration": 4625000,
+   "offset": 622000000,
+   "duration": 5125000,
    "text": "between"
   },
   {
-   "offset": 447000000,
-   "duration": 1125000,
+   "offset": 629500000,
+   "duration": 1000000,
    "text": "and"
   },
   {
-   "offset": 448250000,
-   "duration": 500000,
+   "offset": 630625000,
+   "duration": 625000,
    "text": "a"
   },
   {
-   "offset": 448875000,
-   "duration": 2750000,
+   "offset": 631375000,
+   "duration": 2625000,
    "text": "cheap"
   },
   {
-   "offset": 451750000,
-   "duration": 3375000,
+   "offset": 634125000,
+   "duration": 3750000,
    "text": "flight"
   },
   {
-   "offset": 455250000,
+   "offset": 638000000,
    "duration": 2250000,
    "text": "every"
   },
   {
-   "offset": 457625000,
-   "duration": 2375000,
+   "offset": 640375000,
+   "duration": 2250000,
    "text": "now"
   },
   {
-   "offset": 460125000,
+   "offset": 642750000,
    "duration": 1125000,
    "text": "and"
   },
   {
-   "offset": 461375000,
-   "duration": 3625000,
+   "offset": 644000000,
+   "duration": 3250000,
    "text": "then"
   }
  ]

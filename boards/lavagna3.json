@@ -41,49 +41,73 @@
         "l3-spagna"
       ],
       "narration": {
-        "en": "2009. Spain began with a phone call. One evening at half past six, when it was already dark, Donatello found a number in a file, and dialled it. The man who answered would open Spain for Tuotempo. Soon came the first distribution agreement: around sixty dental clinics, from Tarragona to Andorra. As they still say: Spain exists because, at half past six, it was dark.",
-        "it": "2009. La Spagna cominciò con una telefonata. Una sera alle sei e mezza, quando era già buio, Donatello trovò un numero in un file, e lo chiamò. Chi rispose avrebbe aperto la Spagna per Tuotempo. Presto arrivò il primo accordo di distribuzione: circa sessanta cliniche dentali, da Tarragona ad Andorra. Come si dice ancora: la Spagna esiste perché alle sei e mezza era buio."
+        "en": "Spain began with a phone call, and with a contact that had almost been lost. Someone who represented Tuotempo had received an enquiry from a small company in Tarragona; he followed it without much conviction, and then, for personal reasons, had to stop. Donatello remembered that enquiry, dug out the contact, and called them, one evening at half past six. The end of the day is the quiet hour, when you find the things you weren't looking for. The man who answered would open Spain for Tuotempo. Soon came the first distribution agreement: around sixty dental clinics, from Tarragona to Andorra. As they still say: Spain exists because of half past six.",
+        "it": "La Spagna cominciò con una telefonata, e con un contatto che si era quasi perso. Chi rappresentava Tuotempo aveva ricevuto una richiesta di informazioni da una piccola azienda di Tarragona; la seguì senza troppa convinzione, e poi, per motivi personali, dovette smettere. Donatello si ricordò di quella richiesta, recuperò il contatto e li chiamò, una sera alle sei e mezza. La fine della giornata è l'ora calma, quella in cui trovi le cose che non stavi cercando. Chi rispose avrebbe aperto la Spagna per Tuotempo. Presto arrivò il primo accordo di distribuzione: circa sessanta cliniche dentali, da Tarragona ad Andorra. Come si dice ancora: la Spagna esiste grazie alle sei e mezza."
       },
       "cues": [
         {
-          "en": "2009. Spain began with a phone call.",
-          "it": "2009. La Spagna cominciò con una telefonata.",
+          "en": "Spain began with a phone call, and with a contact that had almost been lost.",
+          "it": "La Spagna cominciò con una telefonata, e con un contatto che si era quasi perso.",
           "art": "l3-spagna",
           "start": 0.0875,
-          "end": 3.225,
-          "duration": 3.1375
+          "end": 4.4125,
+          "duration": 4.325
         },
         {
-          "en": "One evening at half past six, when it was already dark, Donatello found a number in a file, and dialled it.",
-          "it": "Una sera alle sei e mezza, quando era già buio, Donatello trovò un numero in un file, e lo chiamò.",
+          "en": "Someone who represented Tuotempo had received an enquiry from a small company in Tarragona;",
+          "it": "Chi rappresentava Tuotempo aveva ricevuto una richiesta di informazioni da una piccola azienda di Tarragona;",
           "art": "l3-spagna",
-          "start": 3.6375,
-          "end": 10.275,
-          "duration": 6.6375
+          "start": 4.8125,
+          "end": 9.875,
+          "duration": 5.0625
+        },
+        {
+          "en": "he followed it without much conviction, and then, for personal reasons, had to stop.",
+          "it": "la seguì senza troppa convinzione, e poi, per motivi personali, dovette smettere.",
+          "art": "l3-spagna",
+          "start": 10.5625,
+          "end": 15.3875,
+          "duration": 4.825
+        },
+        {
+          "en": "Donatello remembered that enquiry, dug out the contact, and called them, one evening at half past six.",
+          "it": "Donatello si ricordò di quella richiesta, recuperò il contatto e li chiamò, una sera alle sei e mezza.",
+          "art": "l3-spagna",
+          "start": 15.8,
+          "end": 21.9375,
+          "duration": 6.1375
+        },
+        {
+          "en": "The end of the day is the quiet hour, when you find the things you weren't looking for.",
+          "it": "La fine della giornata è l'ora calma, quella in cui trovi le cose che non stavi cercando.",
+          "art": "l3-spagna",
+          "start": 22.3375,
+          "end": 26.5625,
+          "duration": 4.225
         },
         {
           "en": "The man who answered would open Spain for Tuotempo.",
           "it": "Chi rispose avrebbe aperto la Spagna per Tuotempo.",
           "art": "l3-spagna",
-          "start": 10.6875,
-          "end": 13.5375,
-          "duration": 2.85
+          "start": 26.975,
+          "end": 29.8125,
+          "duration": 2.8375
         },
         {
           "en": "Soon came the first distribution agreement: around sixty dental clinics, from Tarragona to Andorra.",
           "it": "Presto arrivò il primo accordo di distribuzione: circa sessanta cliniche dentali, da Tarragona ad Andorra.",
           "art": "l3-spagna",
-          "start": 13.95,
-          "end": 20.3375,
-          "duration": 6.3875
+          "start": 30.225,
+          "end": 36.5625,
+          "duration": 6.3375
         },
         {
-          "en": "As they still say: Spain exists because, at half past six, it was dark.",
-          "it": "Come si dice ancora: la Spagna esiste perché alle sei e mezza era buio.",
+          "en": "As they still say: Spain exists because of half past six.",
+          "it": "Come si dice ancora: la Spagna esiste grazie alle sei e mezza.",
           "art": "l3-spagna",
-          "start": 20.75,
-          "end": 25.512,
-          "duration": 4.762
+          "start": 36.975,
+          "end": 41.136,
+          "duration": 4.161
         }
       ],
       "audio": "audio/l3-spagna-en.mp3",
@@ -93,7 +117,7 @@
         "kind": "doc",
         "disclosure": "Original email text, re-typeset; sender hidden"
       },
-      "notes": "Master §3 “Come nasce la Spagna” e §6 momento 9. Telefonata delle 18:30 (RICORDO, data incerta: 2009 o poco prima); mail “Acuerdos” 24/09/2009 (CERTO): accordo di distribuzione con i partner Infomed per Tarragona, Lleida, Huesca e Andorra, circa 60 cliniche dentali. Nessun nome del collaboratore in voce. Stop: mail ricomposta dal testo originale (Gmail di Lele).",
+      "notes": "Feedback di Don 29/11 (approvato da Lele): niente numero trovato a caso né «buio»; un rappresentante aveva una richiesta di informazioni da una piccola azienda di Tarragona, la seguì poco e smise per motivi personali; Don recuperò il contatto e chiamò a fine giornata (ora calma). Anno 2009 tolto dalla voce (incerto); nel disegno tolta la luna. Master §3 “Come nasce la Spagna” e §6 momento 9. Telefonata delle 18:30 (RICORDO, data incerta: 2009 o poco prima); mail “Acuerdos” 24/09/2009 (CERTO): accordo di distribuzione con i partner Infomed per Tarragona, Lleida, Huesca e Andorra, circa 60 cliniche dentali. Nessun nome del collaboratore in voce. Stop: mail ricomposta dal testo originale (Gmail di Lele).",
       "incomplete": false
     },
     {
@@ -104,8 +128,8 @@
         "l3-abudhabi"
       ],
       "narration": {
-        "en": "Then came the first big hospital, in Abu Dhabi. It arrived through a former colleague from the Cezanne days, who had become the medical director of a hospital group. A big customer, far from home… and the first customer who didn't pay. In March 2010 came the first ever last notice: service suspended on the 1st of April.",
-        "it": "Poi arrivò il primo grande ospedale, ad Abu Dhabi. Arrivò grazie a un ex collega dei tempi di Cezanne, diventato direttore sanitario di un gruppo ospedaliero. Un grande cliente, lontano da casa… e il primo cliente che non pagava. A marzo 2010 partì il primo avviso di sospensione della storia: servizio sospeso dal 1° aprile."
+        "en": "Then came the first big hospital, in Abu Dhabi. It arrived through a former colleague from the Cezanne days, who had become the medical director of a hospital group. A big customer, far from home… and for several years much more than a customer: its projects paid for Tuotempo's growth. No venture capital, no bank: Abu Dhabi. Ercole moved out there for a while, to follow the client up close… and in Abu Dhabi, he found love.",
+        "it": "Poi arrivò il primo grande ospedale, ad Abu Dhabi. Arrivò grazie a un ex collega dei tempi di Cezanne, diventato direttore sanitario di un gruppo ospedaliero. Un grande cliente, lontano da casa… e per diversi anni molto più di un cliente: i suoi progetti hanno pagato la crescita di Tuotempo. Niente venture capital, niente banca: Abu Dhabi. Ercole si trasferì là per un po', per seguire il cliente da vicino… e ad Abu Dhabi trovò l'amore."
       },
       "cues": [
         {
@@ -113,42 +137,50 @@
           "it": "Poi arrivò il primo grande ospedale, ad Abu Dhabi.",
           "art": "l3-abudhabi",
           "start": 0.1,
-          "end": 2.9625,
-          "duration": 2.8625
+          "end": 3.025,
+          "duration": 2.925
         },
         {
           "en": "It arrived through a former colleague from the Cezanne days, who had become the medical director of a hospital group.",
           "it": "Arrivò grazie a un ex collega dei tempi di Cezanne, diventato direttore sanitario di un gruppo ospedaliero.",
           "art": "l3-abudhabi",
-          "start": 3.3625,
-          "end": 9.3,
-          "duration": 5.9375
+          "start": 3.425,
+          "end": 9.4,
+          "duration": 5.975
         },
         {
-          "en": "A big customer, far from home… and the first customer who didn't pay.",
-          "it": "Un grande cliente, lontano da casa… e il primo cliente che non pagava.",
+          "en": "A big customer, far from home… and for several years much more than a customer: its projects paid for Tuotempo's growth.",
+          "it": "Un grande cliente, lontano da casa… e per diversi anni molto più di un cliente: i suoi progetti hanno pagato la crescita di Tuotempo.",
           "art": "l3-abudhabi",
-          "start": 9.7,
-          "end": 13.9625,
-          "duration": 4.2625
+          "start": 9.8125,
+          "end": 17.6,
+          "duration": 7.7875
         },
         {
-          "en": "In March 2010 came the first ever last notice: service suspended on the 1st of April.",
-          "it": "A marzo 2010 partì il primo avviso di sospensione della storia: servizio sospeso dal 1° aprile.",
+          "en": "No venture capital, no bank: Abu Dhabi.",
+          "it": "Niente venture capital, niente banca: Abu Dhabi.",
           "art": "l3-abudhabi",
-          "start": 14.3625,
-          "end": 20.784,
-          "duration": 6.4215
+          "start": 18.0,
+          "end": 20.85,
+          "duration": 2.85
+        },
+        {
+          "en": "Ercole moved out there for a while, to follow the client up close… and in Abu Dhabi, he found love.",
+          "it": "Ercole si trasferì là per un po', per seguire il cliente da vicino… e ad Abu Dhabi trovò l'amore.",
+          "art": "l3-abudhabi",
+          "start": 21.25,
+          "end": 27.264,
+          "duration": 6.014
         }
       ],
       "audio": "audio/l3-abudhabi-en.mp3",
       "photo": {
-        "src": "assets/l3-mail-lastnotice.png",
-        "caption": "“Last Notice” · March 21, 2010",
+        "src": "assets/l3-anh-proposal.png",
+        "caption": "“ANH Integration / Centralization” proposal · September 9, 2014",
         "kind": "doc",
-        "disclosure": "Original email text, re-typeset; sender and recipients hidden, amounts left out"
+        "disclosure": "Cover of the original 25-page proposal sent to the hospital group"
       },
-      "notes": "Master §3 “Abu Dhabi: le date dalle mail” e §6 momento 10. L’ex collega di Cezanne diventato direttore sanitario (CERTO, Lele 11/11), nessun nome in voce. Mail 21/03/2010 “Automatic Suspension of Service on April 1st – Last Notice” (CERTO); scadenza poi spostata al 1° agosto (a braccio). Importi omessi. La foto di Don nel deserto (EXIF 12/12/2008) è lo stop del momento successivo.",
+      "notes": "Feedback di Don 29/11 (approvato da Lele): il cliente ha pagato e ci ha finanziato per anni (alternativa a venture capital e banca), conflitti solo sulle ultime fatture: niente focus sul mancato pagamento. Eccezione di Lele 29/11 al divieto di nomi: Ercole si trasferì ad Abu Dhabi per seguire il cliente e lì trovò l’amore. Disegno rigenerato (via busta, calendario e server triste, aggiunto un cuoricino rosso). Stop: copertina della proposta «ANH Integration / Centralization» mandata da Ercole il 9/9/2014 (25 pagine, Gmail di Lele), data in italiano tolta dall’immagine. Master §3 “Abu Dhabi: le date dalle mail” e §6 momento 10. L’ex collega di Cezanne diventato direttore sanitario (CERTO, Lele 11/11), nessun nome in voce. Mail 21/03/2010 “Automatic Suspension of Service on April 1st – Last Notice” (CERTO); scadenza poi spostata al 1° agosto (a braccio). Importi omessi. La foto di Don nel deserto (EXIF 12/12/2008) è lo stop del momento successivo.",
       "incomplete": false
     },
     {

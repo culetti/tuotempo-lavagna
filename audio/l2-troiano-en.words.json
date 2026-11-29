@@ -2,288 +2,453 @@
  "voice": "en-US-EmmaMultilingualNeural",
  "rate": "+0%",
  "boundary": "WordBoundary",
- "text": "2008: the first real integration, with the software dentists used to run their practices. Back then, there were no APIs to plug into. So a small program went to live inside the clinic's computer, and quietly told Tuotempo what was happening in the diary. They called it the sincro, and it never stopped talking to Tuotempo.",
- "spoken": "2008: the first real integration, with the software dentists used to run their practices. Back then, there were no APIs to plug into. So a small program went to live inside the clinic's computer, and quietly told Tuotempo what was happening in the diary. They called it the sincro, and it never stopped talking to Tuotempo.",
+ "text": "2008: the sincro. Dentists ran their practices on management software, and those programs had no APIs, and their makers had no wish to open one. So a small program went to live inside the clinic's computer, read the diary straight from its database, and quietly told Tuotempo what was happening. They called it the sincro, and it never stopped talking to Tuotempo. The first software house to really open its doors came only years later, and it wasn't a dental one: it was GIPO, by Ianiro Informatica, for polyclinics.",
+ "spoken": "2008: the sincro. Dentists ran their practices on management software, and those programs had no APIs, and their makers had no wish to open one. So a small program went to live inside the clinic's computer, read the diary straight from its database, and quietly told Tuotempo what was happening. They called it the sincro, and it never stopped talking to Tuotempo. The first software house to really open its doors came only years later, and it wasn't a dental one: it was Jeepo, by Yaneero Informatica, for polyclinics.",
  "words": [
   {
    "offset": 875000,
-   "duration": 9375000,
+   "duration": 9000000,
    "text": "2008"
   },
   {
-   "offset": 14750000,
-   "duration": 1125000,
-   "text": "the"
-  },
-  {
-   "offset": 16000000,
-   "duration": 3625000,
-   "text": "first"
-  },
-  {
-   "offset": 19750000,
-   "duration": 2000000,
-   "text": "real"
-  },
-  {
-   "offset": 21875000,
-   "duration": 8000000,
-   "text": "integration"
-  },
-  {
-   "offset": 33000000,
-   "duration": 1375000,
-   "text": "with"
-  },
-  {
-   "offset": 34500000,
+   "offset": 14125000,
    "duration": 1000000,
    "text": "the"
   },
   {
-   "offset": 35625000,
-   "duration": 5000000,
-   "text": "software"
+   "offset": 15250000,
+   "duration": 6250000,
+   "text": "sincro"
   },
   {
-   "offset": 40750000,
-   "duration": 5125000,
-   "text": "dentists"
+   "offset": 25625000,
+   "duration": 4625000,
+   "text": "Dentists"
   },
   {
-   "offset": 46000000,
-   "duration": 2625000,
-   "text": "used"
-  },
-  {
-   "offset": 48750000,
-   "duration": 875000,
-   "text": "to"
-  },
-  {
-   "offset": 49750000,
+   "offset": 30375000,
    "duration": 2000000,
-   "text": "run"
+   "text": "ran"
   },
   {
-   "offset": 51875000,
+   "offset": 32500000,
    "duration": 1375000,
    "text": "their"
   },
   {
-   "offset": 53375000,
-   "duration": 8250000,
+   "offset": 34000000,
+   "duration": 6750000,
    "text": "practices"
   },
   {
-   "offset": 65750000,
-   "duration": 2125000,
-   "text": "Back"
+   "offset": 40875000,
+   "duration": 1250000,
+   "text": "on"
   },
   {
-   "offset": 68000000,
-   "duration": 2875000,
-   "text": "then"
+   "offset": 42250000,
+   "duration": 5250000,
+   "text": "management"
   },
   {
-   "offset": 72875000,
-   "duration": 1500000,
-   "text": "there"
+   "offset": 47625000,
+   "duration": 6125000,
+   "text": "software"
   },
   {
-   "offset": 74500000,
-   "duration": 1125000,
-   "text": "were"
+   "offset": 56875000,
+   "duration": 750000,
+   "text": "and"
   },
   {
-   "offset": 75750000,
-   "duration": 2125000,
+   "offset": 57750000,
+   "duration": 2375000,
+   "text": "those"
+  },
+  {
+   "offset": 60250000,
+   "duration": 5500000,
+   "text": "programs"
+  },
+  {
+   "offset": 65875000,
+   "duration": 1750000,
+   "text": "had"
+  },
+  {
+   "offset": 67750000,
+   "duration": 2000000,
    "text": "no"
   },
   {
-   "offset": 78000000,
-   "duration": 6000000,
+   "offset": 69875000,
+   "duration": 7375000,
    "text": "APIs"
   },
   {
-   "offset": 84125000,
+   "offset": 80250000,
    "duration": 1125000,
+   "text": "and"
+  },
+  {
+   "offset": 81500000,
+   "duration": 1375000,
+   "text": "their"
+  },
+  {
+   "offset": 83000000,
+   "duration": 3875000,
+   "text": "makers"
+  },
+  {
+   "offset": 87000000,
+   "duration": 1750000,
+   "text": "had"
+  },
+  {
+   "offset": 88875000,
+   "duration": 1875000,
+   "text": "no"
+  },
+  {
+   "offset": 90875000,
+   "duration": 2375000,
+   "text": "wish"
+  },
+  {
+   "offset": 93375000,
+   "duration": 1000000,
    "text": "to"
   },
   {
-   "offset": 85375000,
-   "duration": 2875000,
-   "text": "plug"
+   "offset": 94500000,
+   "duration": 3000000,
+   "text": "open"
   },
   {
-   "offset": 88375000,
-   "duration": 4750000,
-   "text": "into"
+   "offset": 97625000,
+   "duration": 3375000,
+   "text": "one"
   },
   {
-   "offset": 97375000,
-   "duration": 1750000,
+   "offset": 105000000,
+   "duration": 1875000,
    "text": "So"
   },
   {
-   "offset": 99250000,
+   "offset": 107000000,
    "duration": 625000,
    "text": "a"
   },
   {
-   "offset": 100000000,
+   "offset": 107750000,
    "duration": 3250000,
    "text": "small"
   },
   {
-   "offset": 103375000,
-   "duration": 5125000,
+   "offset": 111125000,
+   "duration": 5500000,
    "text": "program"
   },
   {
-   "offset": 108625000,
-   "duration": 1750000,
+   "offset": 116750000,
+   "duration": 1875000,
    "text": "went"
   },
   {
-   "offset": 110500000,
+   "offset": 118750000,
    "duration": 1125000,
    "text": "to"
   },
   {
-   "offset": 111750000,
-   "duration": 2125000,
+   "offset": 120000000,
+   "duration": 3000000,
    "text": "live"
   },
   {
-   "offset": 114000000,
-   "duration": 3750000,
+   "offset": 123125000,
+   "duration": 4000000,
    "text": "inside"
   },
   {
-   "offset": 117875000,
+   "offset": 127250000,
+   "duration": 750000,
+   "text": "the"
+  },
+  {
+   "offset": 128125000,
+   "duration": 4000000,
+   "text": "clinic's"
+  },
+  {
+   "offset": 132250000,
+   "duration": 5875000,
+   "text": "computer"
+  },
+  {
+   "offset": 142750000,
+   "duration": 1625000,
+   "text": "read"
+  },
+  {
+   "offset": 144500000,
    "duration": 875000,
    "text": "the"
   },
   {
-   "offset": 118875000,
-   "duration": 4125000,
-   "text": "clinic's"
+   "offset": 145500000,
+   "duration": 3750000,
+   "text": "diary"
   },
   {
-   "offset": 123125000,
-   "duration": 6000000,
-   "text": "computer"
+   "offset": 149375000,
+   "duration": 3500000,
+   "text": "straight"
   },
   {
-   "offset": 132500000,
-   "duration": 1125000,
+   "offset": 153000000,
+   "duration": 1625000,
+   "text": "from"
+  },
+  {
+   "offset": 154750000,
+   "duration": 1625000,
+   "text": "its"
+  },
+  {
+   "offset": 156500000,
+   "duration": 6625000,
+   "text": "database"
+  },
+  {
+   "offset": 166125000,
+   "duration": 1500000,
    "text": "and"
   },
   {
-   "offset": 133750000,
-   "duration": 5000000,
+   "offset": 167750000,
+   "duration": 4875000,
    "text": "quietly"
   },
   {
-   "offset": 138875000,
-   "duration": 3125000,
+   "offset": 172750000,
+   "duration": 2875000,
    "text": "told"
   },
   {
-   "offset": 142125000,
+   "offset": 175750000,
    "duration": 7000000,
    "text": "Tuotempo"
   },
   {
-   "offset": 149250000,
-   "duration": 1625000,
+   "offset": 182875000,
+   "duration": 1500000,
    "text": "what"
   },
   {
-   "offset": 151000000,
+   "offset": 184500000,
    "duration": 1250000,
    "text": "was"
   },
   {
-   "offset": 152375000,
-   "duration": 4875000,
+   "offset": 185875000,
+   "duration": 5875000,
    "text": "happening"
   },
   {
-   "offset": 157375000,
-   "duration": 875000,
-   "text": "in"
-  },
-  {
-   "offset": 158375000,
-   "duration": 875000,
-   "text": "the"
-  },
-  {
-   "offset": 159375000,
-   "duration": 5375000,
-   "text": "diary"
-  },
-  {
-   "offset": 168750000,
-   "duration": 1000000,
+   "offset": 196125000,
+   "duration": 1125000,
    "text": "They"
   },
   {
-   "offset": 169875000,
-   "duration": 3000000,
+   "offset": 197375000,
+   "duration": 2875000,
    "text": "called"
   },
   {
-   "offset": 173000000,
-   "duration": 875000,
+   "offset": 200375000,
+   "duration": 1000000,
    "text": "it"
   },
   {
-   "offset": 174000000,
+   "offset": 201500000,
    "duration": 1000000,
    "text": "the"
   },
   {
-   "offset": 175125000,
-   "duration": 5875000,
+   "offset": 202625000,
+   "duration": 6125000,
    "text": "sincro"
   },
   {
-   "offset": 183375000,
-   "duration": 1375000,
+   "offset": 211250000,
+   "duration": 1250000,
    "text": "and"
   },
   {
-   "offset": 184875000,
-   "duration": 1125000,
+   "offset": 212625000,
+   "duration": 1000000,
    "text": "it"
   },
   {
-   "offset": 186125000,
+   "offset": 213750000,
    "duration": 2875000,
    "text": "never"
   },
   {
-   "offset": 189125000,
-   "duration": 3375000,
+   "offset": 216750000,
+   "duration": 3625000,
    "text": "stopped"
   },
   {
-   "offset": 192625000,
-   "duration": 3750000,
+   "offset": 220500000,
+   "duration": 3875000,
    "text": "talking"
   },
   {
-   "offset": 196500000,
-   "duration": 1000000,
+   "offset": 224500000,
+   "duration": 1125000,
    "text": "to"
   },
   {
-   "offset": 197625000,
-   "duration": 8000000,
+   "offset": 225750000,
+   "duration": 7750000,
    "text": "Tuotempo"
+  },
+  {
+   "offset": 237750000,
+   "duration": 750000,
+   "text": "The"
+  },
+  {
+   "offset": 238625000,
+   "duration": 3250000,
+   "text": "first"
+  },
+  {
+   "offset": 242000000,
+   "duration": 4375000,
+   "text": "software"
+  },
+  {
+   "offset": 246500000,
+   "duration": 2375000,
+   "text": "house"
+  },
+  {
+   "offset": 249000000,
+   "duration": 1250000,
+   "text": "to"
+  },
+  {
+   "offset": 250375000,
+   "duration": 3625000,
+   "text": "really"
+  },
+  {
+   "offset": 254125000,
+   "duration": 2750000,
+   "text": "open"
+  },
+  {
+   "offset": 257000000,
+   "duration": 1750000,
+   "text": "its"
+  },
+  {
+   "offset": 258875000,
+   "duration": 3625000,
+   "text": "doors"
+  },
+  {
+   "offset": 262625000,
+   "duration": 2500000,
+   "text": "came"
+  },
+  {
+   "offset": 265250000,
+   "duration": 2375000,
+   "text": "only"
+  },
+  {
+   "offset": 267750000,
+   "duration": 3000000,
+   "text": "years"
+  },
+  {
+   "offset": 270875000,
+   "duration": 4125000,
+   "text": "later"
+  },
+  {
+   "offset": 278250000,
+   "duration": 875000,
+   "text": "and"
+  },
+  {
+   "offset": 279250000,
+   "duration": 1250000,
+   "text": "it"
+  },
+  {
+   "offset": 280625000,
+   "duration": 3250000,
+   "text": "wasn't"
+  },
+  {
+   "offset": 284000000,
+   "duration": 625000,
+   "text": "a"
+  },
+  {
+   "offset": 284750000,
+   "duration": 3750000,
+   "text": "dental"
+  },
+  {
+   "offset": 288625000,
+   "duration": 3250000,
+   "text": "one"
+  },
+  {
+   "offset": 297125000,
+   "duration": 875000,
+   "text": "it"
+  },
+  {
+   "offset": 298125000,
+   "duration": 1750000,
+   "text": "was"
+  },
+  {
+   "offset": 300000000,
+   "duration": 5000000,
+   "text": "GIPO"
+  },
+  {
+   "offset": 305375000,
+   "duration": 1250000,
+   "text": "by"
+  },
+  {
+   "offset": 306750000,
+   "duration": 5250000,
+   "text": "Ianiro"
+  },
+  {
+   "offset": 312125000,
+   "duration": 8750000,
+   "text": "Informatica"
+  },
+  {
+   "offset": 322750000,
+   "duration": 1625000,
+   "text": "for"
+  },
+  {
+   "offset": 324500000,
+   "duration": 9250000,
+   "text": "polyclinics"
   }
  ]
 }

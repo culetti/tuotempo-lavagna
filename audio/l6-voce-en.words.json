@@ -2,322 +2,347 @@
  "voice": "en-US-EmmaMultilingualNeural",
  "rate": "+0%",
  "boundary": "WordBoundary",
- "text": "In 2023, long meetings, three people around a table. Donatello: \u201cVoice has had its day: the future is chat.\u201d Gef: \u201cWe don't have the resources for something that big.\u201d And the new guide: \u201cWe need new products to sell.\u201d Make or buy? In the end, they built it at home. In 2025, years after that first robot call in the night, the voice was back.",
- "spoken": "In 2023, long meetings, three people around a table. Donatello: \u201cVoice has had its day: the future is chat.\u201d Jeff: \u201cWe don't have the resources for something that big.\u201d And the new guide: \u201cWe need new products to sell.\u201d Make or buy? In the end, they built it at home. In 2025, years after that first robot call in the night, the voice was back.",
+ "text": "In 2023, long meetings, three people around a table: Donatello, Gef and the new CEO. Donatello: \u201cVoice has had its day: the future is chat.\u201d Gef: \u201cWe don't have the resources for something that big.\u201d And the CEO: \u201cWe need new products to sell.\u201d Make or buy? In the end, they built it at home. In 2025, years after that first robot call in the night, the voice was back.",
+ "spoken": "In 2023, long meetings, three people around a table: Donatello, Jeff and the new CEO. Donatello: \u201cVoice has had its day: the future is chat.\u201d Jeff: \u201cWe don't have the resources for something that big.\u201d And the CEO: \u201cWe need new products to sell.\u201d Make or buy? In the end, they built it at home. In 2025, years after that first robot call in the night, the voice was back.",
  "words": [
   {
    "offset": 875000,
-   "duration": 11875000,
+   "duration": 10500000,
    "text": "In 2023"
   },
   {
-   "offset": 14875000,
-   "duration": 2750000,
+   "offset": 11875000,
+   "duration": 2625000,
    "text": "long"
   },
   {
-   "offset": 17750000,
+   "offset": 14625000,
    "duration": 5125000,
    "text": "meetings"
   },
   {
-   "offset": 25125000,
-   "duration": 2000000,
+   "offset": 20250000,
+   "duration": 2500000,
    "text": "three"
   },
   {
-   "offset": 27250000,
-   "duration": 3500000,
+   "offset": 22875000,
+   "duration": 3625000,
    "text": "people"
   },
   {
-   "offset": 30875000,
-   "duration": 3125000,
+   "offset": 26625000,
+   "duration": 2875000,
    "text": "around"
   },
   {
-   "offset": 34125000,
-   "duration": 375000,
+   "offset": 29625000,
+   "duration": 500000,
    "text": "a"
   },
   {
-   "offset": 34625000,
-   "duration": 5250000,
+   "offset": 30250000,
+   "duration": 4625000,
    "text": "table"
   },
   {
-   "offset": 43875000,
+   "offset": 39125000,
    "duration": 6500000,
    "text": "Donatello"
   },
   {
-   "offset": 56625000,
+   "offset": 46125000,
    "duration": 3000000,
+   "text": "Gef"
+  },
+  {
+   "offset": 49250000,
+   "duration": 875000,
+   "text": "and"
+  },
+  {
+   "offset": 50250000,
+   "duration": 750000,
+   "text": "the"
+  },
+  {
+   "offset": 51125000,
+   "duration": 1750000,
+   "text": "new"
+  },
+  {
+   "offset": 53000000,
+   "duration": 6750000,
+   "text": "CEO"
+  },
+  {
+   "offset": 63875000,
+   "duration": 6625000,
+   "text": "Donatello"
+  },
+  {
+   "offset": 76875000,
+   "duration": 2875000,
    "text": "Voice"
   },
   {
-   "offset": 59750000,
-   "duration": 1625000,
+   "offset": 79875000,
+   "duration": 1500000,
    "text": "has"
   },
   {
-   "offset": 61500000,
-   "duration": 2125000,
+   "offset": 81500000,
+   "duration": 2000000,
    "text": "had"
   },
   {
-   "offset": 63750000,
+   "offset": 83625000,
    "duration": 1750000,
    "text": "its"
   },
   {
-   "offset": 65625000,
-   "duration": 3250000,
+   "offset": 85500000,
+   "duration": 3375000,
    "text": "day"
   },
   {
-   "offset": 72375000,
+   "offset": 93375000,
    "duration": 1000000,
    "text": "the"
   },
   {
-   "offset": 73500000,
-   "duration": 4125000,
+   "offset": 94500000,
+   "duration": 4375000,
    "text": "future"
   },
   {
-   "offset": 77750000,
+   "offset": 99000000,
    "duration": 1250000,
    "text": "is"
   },
   {
-   "offset": 79125000,
-   "duration": 5125000,
+   "offset": 100375000,
+   "duration": 5375000,
    "text": "chat"
   },
   {
-   "offset": 91375000,
-   "duration": 4375000,
+   "offset": 112375000,
+   "duration": 4125000,
    "text": "Gef"
   },
   {
-   "offset": 99625000,
+   "offset": 121375000,
    "duration": 1125000,
    "text": "We"
   },
   {
-   "offset": 100875000,
-   "duration": 2250000,
+   "offset": 122625000,
+   "duration": 2125000,
    "text": "don't"
   },
   {
-   "offset": 103250000,
+   "offset": 124875000,
    "duration": 2125000,
    "text": "have"
   },
   {
-   "offset": 105500000,
-   "duration": 875000,
+   "offset": 127125000,
+   "duration": 1000000,
    "text": "the"
   },
   {
-   "offset": 106500000,
-   "duration": 6750000,
+   "offset": 128250000,
+   "duration": 7000000,
    "text": "resources"
   },
   {
-   "offset": 113375000,
-   "duration": 1375000,
+   "offset": 135375000,
+   "duration": 1250000,
    "text": "for"
   },
   {
-   "offset": 114875000,
+   "offset": 136750000,
    "duration": 3625000,
    "text": "something"
   },
   {
-   "offset": 118625000,
+   "offset": 140500000,
    "duration": 2125000,
    "text": "that"
   },
   {
-   "offset": 120875000,
-   "duration": 3750000,
+   "offset": 142750000,
+   "duration": 3875000,
    "text": "big"
   },
   {
-   "offset": 133125000,
+   "offset": 154625000,
    "duration": 1000000,
    "text": "And"
   },
   {
-   "offset": 134250000,
-   "duration": 875000,
+   "offset": 155750000,
+   "duration": 1000000,
    "text": "the"
   },
   {
-   "offset": 135250000,
-   "duration": 2000000,
-   "text": "new"
+   "offset": 156875000,
+   "duration": 5500000,
+   "text": "CEO"
   },
   {
-   "offset": 137375000,
-   "duration": 4125000,
-   "text": "guide"
-  },
-  {
-   "offset": 146875000,
-   "duration": 1125000,
+   "offset": 167375000,
+   "duration": 1000000,
    "text": "We"
   },
   {
-   "offset": 148125000,
-   "duration": 1875000,
+   "offset": 168500000,
+   "duration": 2000000,
    "text": "need"
   },
   {
-   "offset": 150125000,
+   "offset": 170625000,
    "duration": 1375000,
    "text": "new"
   },
   {
-   "offset": 151625000,
-   "duration": 4875000,
+   "offset": 172125000,
+   "duration": 5000000,
    "text": "products"
   },
   {
-   "offset": 156625000,
+   "offset": 177250000,
    "duration": 1000000,
    "text": "to"
   },
   {
-   "offset": 157750000,
+   "offset": 178375000,
    "duration": 4875000,
    "text": "sell"
   },
   {
-   "offset": 169500000,
-   "duration": 2125000,
+   "offset": 190375000,
+   "duration": 2500000,
    "text": "Make"
   },
   {
-   "offset": 171750000,
-   "duration": 1375000,
+   "offset": 193000000,
+   "duration": 1250000,
    "text": "or"
   },
   {
-   "offset": 173250000,
+   "offset": 194375000,
    "duration": 3750000,
    "text": "buy"
   },
   {
-   "offset": 181000000,
+   "offset": 202125000,
    "duration": 1125000,
    "text": "In"
   },
   {
-   "offset": 182250000,
-   "duration": 1000000,
+   "offset": 203375000,
+   "duration": 750000,
    "text": "the"
   },
   {
-   "offset": 183375000,
-   "duration": 2875000,
+   "offset": 204250000,
+   "duration": 3000000,
    "text": "end"
   },
   {
-   "offset": 188875000,
+   "offset": 209375000,
    "duration": 1250000,
    "text": "they"
   },
   {
-   "offset": 190250000,
-   "duration": 3000000,
+   "offset": 210750000,
+   "duration": 3250000,
    "text": "built"
   },
   {
-   "offset": 193375000,
+   "offset": 214125000,
    "duration": 1000000,
    "text": "it"
   },
   {
-   "offset": 194500000,
-   "duration": 1000000,
+   "offset": 215250000,
+   "duration": 1125000,
    "text": "at"
   },
   {
-   "offset": 195625000,
+   "offset": 216500000,
    "duration": 4625000,
    "text": "home"
   },
   {
-   "offset": 204250000,
-   "duration": 12750000,
+   "offset": 225125000,
+   "duration": 12625000,
    "text": "In 2025"
   },
   {
-   "offset": 221500000,
-   "duration": 3250000,
+   "offset": 241875000,
+   "duration": 3125000,
    "text": "years"
   },
   {
-   "offset": 224875000,
-   "duration": 2875000,
+   "offset": 245125000,
+   "duration": 3000000,
    "text": "after"
   },
   {
-   "offset": 227875000,
-   "duration": 2125000,
+   "offset": 248250000,
+   "duration": 2000000,
    "text": "that"
   },
   {
-   "offset": 230125000,
-   "duration": 3375000,
+   "offset": 250375000,
+   "duration": 3625000,
    "text": "first"
   },
   {
-   "offset": 233625000,
-   "duration": 3875000,
+   "offset": 254125000,
+   "duration": 3750000,
    "text": "robot"
   },
   {
-   "offset": 237625000,
-   "duration": 2625000,
+   "offset": 258000000,
+   "duration": 2750000,
    "text": "call"
   },
   {
-   "offset": 240375000,
-   "duration": 750000,
+   "offset": 260875000,
+   "duration": 875000,
    "text": "in"
   },
   {
-   "offset": 241250000,
-   "duration": 875000,
+   "offset": 261875000,
+   "duration": 750000,
    "text": "the"
   },
   {
-   "offset": 242250000,
-   "duration": 3625000,
+   "offset": 262750000,
+   "duration": 3375000,
    "text": "night"
   },
   {
-   "offset": 248625000,
+   "offset": 269125000,
    "duration": 1000000,
    "text": "the"
   },
   {
-   "offset": 249750000,
+   "offset": 270250000,
    "duration": 3250000,
    "text": "voice"
   },
   {
-   "offset": 253125000,
-   "duration": 1625000,
+   "offset": 273625000,
+   "duration": 1750000,
    "text": "was"
   },
   {
-   "offset": 254875000,
-   "duration": 5000000,
+   "offset": 275500000,
+   "duration": 5125000,
    "text": "back"
   }
  ]

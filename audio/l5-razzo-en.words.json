@@ -2,342 +2,372 @@
  "voice": "en-US-EmmaMultilingualNeural",
  "rate": "+0%",
  "boundary": "WordBoundary",
- "text": "Then came the great experiment of those years: hypergrowth. How fast can a company go, if you give it everything it needs: capital, people, skills? The team multiplied, new offices opened in Latin America, and Tuotempo grew stronger in Italy and in Spain. But a company that had grown step by step for fifteen years was not a spaceship built for that speed\u2026 and every bolt creaked.",
- "spoken": "Then came the great experiment of those years: hypergrowth. How fast can a company go, if you give it everything it needs: capital, people, skills? The team multiplied, new offices opened in Latin America, and Tuotempo grew stronger in Italy and in Spain. But a company that had grown step by step for fifteen years was not a spaceship built for that speed\u2026 and every bolt creaked.",
+ "text": "Then came the great experiment of those years: hypergrowth. How fast can a company go, if you give it everything it needs: capital, people, skills? The team multiplied, new offices opened in Latin America, Tuotempo tried its luck in Mexico too, and grew stronger in Italy and in Spain. But a company that had grown step by step for fifteen years was not a spaceship built for that speed\u2026 and every bolt creaked.",
+ "spoken": "Then came the great experiment of those years: hypergrowth. How fast can a company go, if you give it everything it needs: capital, people, skills? The team multiplied, new offices opened in Latin America, Tuotempo tried its luck in Mexico too, and grew stronger in Italy and in Spain. But a company that had grown step by step for fifteen years was not a spaceship built for that speed\u2026 and every bolt creaked.",
  "words": [
   {
-   "offset": 875000,
-   "duration": 2000000,
+   "offset": 1000000,
+   "duration": 1750000,
    "text": "Then"
   },
   {
-   "offset": 3000000,
-   "duration": 2375000,
+   "offset": 2875000,
+   "duration": 2250000,
    "text": "came"
   },
   {
-   "offset": 5500000,
+   "offset": 5250000,
    "duration": 1000000,
    "text": "the"
   },
   {
-   "offset": 6625000,
-   "duration": 2875000,
+   "offset": 6375000,
+   "duration": 2625000,
    "text": "great"
   },
   {
-   "offset": 9625000,
-   "duration": 6750000,
+   "offset": 9125000,
+   "duration": 7000000,
    "text": "experiment"
   },
   {
-   "offset": 16500000,
+   "offset": 16250000,
    "duration": 875000,
    "text": "of"
   },
   {
-   "offset": 17500000,
-   "duration": 2500000,
+   "offset": 17250000,
+   "duration": 2625000,
    "text": "those"
   },
   {
-   "offset": 20125000,
-   "duration": 4500000,
+   "offset": 20000000,
+   "duration": 4875000,
    "text": "years"
   },
   {
-   "offset": 28500000,
-   "duration": 7875000,
+   "offset": 29125000,
+   "duration": 8125000,
    "text": "hypergrowth"
   },
   {
-   "offset": 40375000,
+   "offset": 41250000,
    "duration": 1500000,
    "text": "How"
   },
   {
-   "offset": 42000000,
-   "duration": 3625000,
+   "offset": 42875000,
+   "duration": 3500000,
    "text": "fast"
   },
   {
-   "offset": 45750000,
-   "duration": 1125000,
+   "offset": 46500000,
+   "duration": 1250000,
    "text": "can"
   },
   {
-   "offset": 47000000,
+   "offset": 47875000,
    "duration": 625000,
    "text": "a"
   },
   {
-   "offset": 47750000,
-   "duration": 4375000,
+   "offset": 48625000,
+   "duration": 4125000,
    "text": "company"
   },
   {
-   "offset": 52250000,
-   "duration": 2875000,
+   "offset": 52875000,
+   "duration": 3125000,
    "text": "go"
   },
   {
-   "offset": 57500000,
-   "duration": 1250000,
+   "offset": 59125000,
+   "duration": 1125000,
    "text": "if"
   },
   {
-   "offset": 58875000,
+   "offset": 60375000,
    "duration": 1125000,
    "text": "you"
   },
   {
-   "offset": 60125000,
-   "duration": 1875000,
+   "offset": 61625000,
+   "duration": 2000000,
    "text": "give"
   },
   {
-   "offset": 62125000,
-   "duration": 1125000,
+   "offset": 63750000,
+   "duration": 1000000,
    "text": "it"
   },
   {
-   "offset": 63375000,
-   "duration": 4875000,
+   "offset": 64875000,
+   "duration": 4625000,
    "text": "everything"
   },
   {
-   "offset": 68375000,
+   "offset": 69625000,
    "duration": 1125000,
    "text": "it"
   },
   {
-   "offset": 69625000,
-   "duration": 4625000,
+   "offset": 70875000,
+   "duration": 4750000,
    "text": "needs"
   },
   {
-   "offset": 77625000,
-   "duration": 5000000,
+   "offset": 80500000,
+   "duration": 5375000,
    "text": "capital"
   },
   {
-   "offset": 82875000,
-   "duration": 4125000,
+   "offset": 87500000,
+   "duration": 3875000,
    "text": "people"
   },
   {
-   "offset": 87250000,
-   "duration": 5875000,
+   "offset": 91625000,
+   "duration": 6125000,
    "text": "skills"
   },
   {
-   "offset": 97125000,
+   "offset": 102000000,
    "duration": 875000,
    "text": "The"
   },
   {
-   "offset": 98125000,
-   "duration": 2750000,
+   "offset": 103000000,
+   "duration": 2875000,
    "text": "team"
   },
   {
-   "offset": 101000000,
-   "duration": 7250000,
+   "offset": 106000000,
+   "duration": 6875000,
    "text": "multiplied"
   },
   {
-   "offset": 110625000,
-   "duration": 1750000,
+   "offset": 113250000,
+   "duration": 1875000,
    "text": "new"
   },
   {
-   "offset": 112500000,
-   "duration": 5375000,
+   "offset": 115250000,
+   "duration": 5625000,
    "text": "offices"
   },
   {
-   "offset": 118000000,
+   "offset": 121000000,
    "duration": 2875000,
    "text": "opened"
   },
   {
-   "offset": 121000000,
-   "duration": 1125000,
+   "offset": 124000000,
+   "duration": 1250000,
    "text": "in"
   },
   {
-   "offset": 122250000,
+   "offset": 125375000,
    "duration": 2875000,
    "text": "Latin"
   },
   {
-   "offset": 125250000,
-   "duration": 5875000,
+   "offset": 128375000,
+   "duration": 5625000,
    "text": "America"
   },
   {
-   "offset": 134250000,
-   "duration": 1250000,
-   "text": "and"
-  },
-  {
-   "offset": 135625000,
+   "offset": 137000000,
    "duration": 6000000,
    "text": "Tuotempo"
   },
   {
-   "offset": 141750000,
-   "duration": 2125000,
+   "offset": 143125000,
+   "duration": 2750000,
+   "text": "tried"
+  },
+  {
+   "offset": 146000000,
+   "duration": 1500000,
+   "text": "its"
+  },
+  {
+   "offset": 147625000,
+   "duration": 2250000,
+   "text": "luck"
+  },
+  {
+   "offset": 150000000,
+   "duration": 1000000,
+   "text": "in"
+  },
+  {
+   "offset": 151125000,
+   "duration": 4875000,
+   "text": "Mexico"
+  },
+  {
+   "offset": 156125000,
+   "duration": 3500000,
+   "text": "too"
+  },
+  {
+   "offset": 162750000,
+   "duration": 1375000,
+   "text": "and"
+  },
+  {
+   "offset": 164250000,
+   "duration": 2000000,
    "text": "grew"
   },
   {
-   "offset": 144000000,
-   "duration": 5000000,
+   "offset": 166375000,
+   "duration": 5250000,
    "text": "stronger"
   },
   {
-   "offset": 149125000,
+   "offset": 171750000,
    "duration": 1125000,
    "text": "in"
   },
   {
-   "offset": 150375000,
-   "duration": 4250000,
+   "offset": 173000000,
+   "duration": 4375000,
    "text": "Italy"
   },
   {
-   "offset": 154750000,
+   "offset": 177500000,
    "duration": 1500000,
    "text": "and"
   },
   {
-   "offset": 156375000,
-   "duration": 1250000,
+   "offset": 179125000,
+   "duration": 1375000,
    "text": "in"
   },
   {
-   "offset": 157750000,
-   "duration": 5250000,
+   "offset": 180625000,
+   "duration": 5125000,
    "text": "Spain"
   },
   {
-   "offset": 167125000,
-   "duration": 875000,
+   "offset": 190125000,
+   "duration": 1000000,
    "text": "But"
   },
   {
-   "offset": 168125000,
+   "offset": 191250000,
    "duration": 500000,
    "text": "a"
   },
   {
-   "offset": 168750000,
-   "duration": 4375000,
+   "offset": 191875000,
+   "duration": 4625000,
    "text": "company"
   },
   {
-   "offset": 173250000,
-   "duration": 1625000,
+   "offset": 196625000,
+   "duration": 1375000,
    "text": "that"
   },
   {
-   "offset": 175000000,
+   "offset": 198125000,
    "duration": 1875000,
    "text": "had"
   },
   {
-   "offset": 177000000,
-   "duration": 3000000,
+   "offset": 200125000,
+   "duration": 3125000,
    "text": "grown"
   },
   {
-   "offset": 180125000,
+   "offset": 203375000,
    "duration": 2875000,
    "text": "step"
   },
   {
-   "offset": 183125000,
+   "offset": 206375000,
    "duration": 1375000,
    "text": "by"
   },
   {
-   "offset": 184625000,
-   "duration": 3125000,
+   "offset": 207875000,
+   "duration": 3250000,
    "text": "step"
   },
   {
-   "offset": 187875000,
+   "offset": 211250000,
    "duration": 1500000,
    "text": "for"
   },
   {
-   "offset": 189500000,
-   "duration": 5125000,
+   "offset": 212875000,
+   "duration": 4750000,
    "text": "fifteen"
   },
   {
-   "offset": 194750000,
-   "duration": 3625000,
+   "offset": 217750000,
+   "duration": 3750000,
    "text": "years"
   },
   {
-   "offset": 198500000,
+   "offset": 221625000,
    "duration": 1625000,
    "text": "was"
   },
   {
-   "offset": 200250000,
-   "duration": 2125000,
+   "offset": 223375000,
+   "duration": 2000000,
    "text": "not"
   },
   {
-   "offset": 202500000,
+   "offset": 225500000,
    "duration": 500000,
    "text": "a"
   },
   {
-   "offset": 203125000,
-   "duration": 5500000,
+   "offset": 226125000,
+   "duration": 5375000,
    "text": "spaceship"
   },
   {
-   "offset": 208750000,
-   "duration": 2500000,
+   "offset": 231625000,
+   "duration": 2375000,
    "text": "built"
   },
   {
-   "offset": 211375000,
+   "offset": 234125000,
    "duration": 1375000,
    "text": "for"
   },
   {
-   "offset": 212875000,
-   "duration": 2125000,
+   "offset": 235625000,
+   "duration": 2250000,
    "text": "that"
   },
   {
-   "offset": 215125000,
+   "offset": 238000000,
    "duration": 4625000,
    "text": "speed"
   },
   {
-   "offset": 224375000,
-   "duration": 1375000,
+   "offset": 247875000,
+   "duration": 1250000,
    "text": "and"
   },
   {
-   "offset": 225875000,
-   "duration": 2625000,
+   "offset": 249250000,
+   "duration": 2500000,
    "text": "every"
   },
   {
-   "offset": 228625000,
-   "duration": 2625000,
+   "offset": 251875000,
+   "duration": 2750000,
    "text": "bolt"
   },
   {
-   "offset": 231375000,
-   "duration": 5500000,
+   "offset": 254750000,
+   "duration": 5375000,
    "text": "creaked"
   }
  ]

@@ -2,293 +2,393 @@
  "voice": "en-US-EmmaMultilingualNeural",
  "rate": "+0%",
  "boundary": "WordBoundary",
- "text": "Then came the first big hospital, in Abu Dhabi. It arrived through a former colleague from the Cezanne days, who had become the medical director of a hospital group. A big customer, far from home\u2026 and the first customer who didn't pay. In March 2010 came the first ever last notice: service suspended on the 1st of April.",
- "spoken": "Then came the first big hospital, in Abu Dhabi. It arrived through a former colleague from the Cezanne days, who had become the medical director of a hospital group. A big customer, far from home\u2026 and the first customer who didn't pay. In March 2010 came the first ever last notice: service suspended on the 1st of April.",
+ "text": "Then came the first big hospital, in Abu Dhabi. It arrived through a former colleague from the Cezanne days, who had become the medical director of a hospital group. A big customer, far from home\u2026 and for several years much more than a customer: its projects paid for Tuotempo's growth. No venture capital, no bank: Abu Dhabi. Ercole moved out there for a while, to follow the client up close\u2026 and in Abu Dhabi, he found love.",
+ "spoken": "Then came the first big hospital, in Abu Dhabi. It arrived through a former colleague from the Cezanne days, who had become the medical director of a hospital group. A big customer, far from home\u2026 and for several years much more than a customer: its projects paid for Tuotempo's growth. No venture capital, no bank: Abu Dhabi. Airkolay moved out there for a while, to follow the client up close\u2026 and in Abu Dhabi, he found love.",
  "words": [
   {
    "offset": 1000000,
-   "duration": 1875000,
+   "duration": 1750000,
    "text": "Then"
   },
   {
-   "offset": 3000000,
+   "offset": 2875000,
    "duration": 2250000,
    "text": "came"
   },
   {
-   "offset": 5375000,
+   "offset": 5250000,
    "duration": 875000,
    "text": "the"
   },
   {
-   "offset": 6375000,
-   "duration": 3625000,
+   "offset": 6250000,
+   "duration": 3500000,
    "text": "first"
   },
   {
-   "offset": 10125000,
+   "offset": 9875000,
    "duration": 1625000,
    "text": "big"
   },
   {
-   "offset": 11875000,
-   "duration": 6500000,
+   "offset": 11625000,
+   "duration": 6875000,
    "text": "hospital"
   },
   {
-   "offset": 20500000,
-   "duration": 1375000,
+   "offset": 21250000,
+   "duration": 1250000,
    "text": "in"
   },
   {
-   "offset": 22000000,
+   "offset": 22625000,
    "duration": 2625000,
    "text": "Abu"
   },
   {
-   "offset": 24750000,
+   "offset": 25375000,
    "duration": 4875000,
    "text": "Dhabi"
   },
   {
-   "offset": 33625000,
+   "offset": 34250000,
    "duration": 1000000,
    "text": "It"
   },
   {
-   "offset": 34750000,
+   "offset": 35375000,
    "duration": 4125000,
    "text": "arrived"
   },
   {
-   "offset": 39000000,
-   "duration": 1750000,
+   "offset": 39625000,
+   "duration": 1625000,
    "text": "through"
   },
   {
-   "offset": 40875000,
-   "duration": 750000,
-   "text": "a"
-  },
-  {
-   "offset": 41750000,
-   "duration": 3875000,
-   "text": "former"
-  },
-  {
-   "offset": 45750000,
-   "duration": 3750000,
-   "text": "colleague"
-  },
-  {
-   "offset": 49625000,
-   "duration": 1875000,
-   "text": "from"
-  },
-  {
-   "offset": 51625000,
-   "duration": 875000,
-   "text": "the"
-  },
-  {
-   "offset": 52625000,
-   "duration": 5250000,
-   "text": "Cezanne"
-  },
-  {
-   "offset": 58000000,
-   "duration": 4250000,
-   "text": "days"
-  },
-  {
-   "offset": 65125000,
-   "duration": 875000,
-   "text": "who"
-  },
-  {
-   "offset": 66125000,
-   "duration": 1250000,
-   "text": "had"
-  },
-  {
-   "offset": 67500000,
-   "duration": 3375000,
-   "text": "become"
-  },
-  {
-   "offset": 71000000,
-   "duration": 750000,
-   "text": "the"
-  },
-  {
-   "offset": 71875000,
-   "duration": 4125000,
-   "text": "medical"
-  },
-  {
-   "offset": 76125000,
-   "duration": 5250000,
-   "text": "director"
-  },
-  {
-   "offset": 81500000,
-   "duration": 750000,
-   "text": "of"
-  },
-  {
-   "offset": 82375000,
+   "offset": 41375000,
    "duration": 625000,
    "text": "a"
   },
   {
-   "offset": 83125000,
-   "duration": 5375000,
-   "text": "hospital"
+   "offset": 42125000,
+   "duration": 4125000,
+   "text": "former"
   },
   {
-   "offset": 88625000,
-   "duration": 4375000,
-   "text": "group"
+   "offset": 46375000,
+   "duration": 3875000,
+   "text": "colleague"
   },
   {
-   "offset": 97000000,
-   "duration": 1125000,
-   "text": "A"
-  },
-  {
-   "offset": 98250000,
-   "duration": 2250000,
-   "text": "big"
-  },
-  {
-   "offset": 100625000,
-   "duration": 6125000,
-   "text": "customer"
-  },
-  {
-   "offset": 107625000,
-   "duration": 2625000,
-   "text": "far"
-  },
-  {
-   "offset": 110375000,
-   "duration": 2125000,
+   "offset": 50375000,
+   "duration": 1625000,
    "text": "from"
   },
   {
-   "offset": 112625000,
-   "duration": 3875000,
-   "text": "home"
-  },
-  {
-   "offset": 120500000,
-   "duration": 1000000,
-   "text": "and"
-  },
-  {
-   "offset": 121625000,
+   "offset": 52125000,
    "duration": 875000,
    "text": "the"
   },
   {
-   "offset": 122625000,
-   "duration": 3375000,
-   "text": "first"
+   "offset": 53125000,
+   "duration": 5250000,
+   "text": "Cezanne"
   },
   {
-   "offset": 126125000,
-   "duration": 5000000,
-   "text": "customer"
+   "offset": 58500000,
+   "duration": 4375000,
+   "text": "days"
   },
   {
-   "offset": 131250000,
-   "duration": 1250000,
+   "offset": 65875000,
+   "duration": 1000000,
    "text": "who"
   },
   {
-   "offset": 132625000,
-   "duration": 2875000,
-   "text": "didn't"
-  },
-  {
-   "offset": 135625000,
-   "duration": 4000000,
-   "text": "pay"
-  },
-  {
-   "offset": 143625000,
+   "offset": 67000000,
    "duration": 1125000,
-   "text": "In"
+   "text": "had"
   },
   {
-   "offset": 144875000,
-   "duration": 12500000,
-   "text": "March 2010"
-  },
-  {
-   "offset": 157500000,
-   "duration": 2125000,
-   "text": "came"
-  },
-  {
-   "offset": 159750000,
-   "duration": 1000000,
-   "text": "the"
-  },
-  {
-   "offset": 160875000,
-   "duration": 3875000,
-   "text": "first"
-  },
-  {
-   "offset": 164875000,
-   "duration": 2375000,
-   "text": "ever"
-  },
-  {
-   "offset": 167375000,
-   "duration": 3125000,
-   "text": "last"
-  },
-  {
-   "offset": 170625000,
-   "duration": 5250000,
-   "text": "notice"
-  },
-  {
-   "offset": 182375000,
-   "duration": 4125000,
-   "text": "service"
-  },
-  {
-   "offset": 186625000,
-   "duration": 5375000,
-   "text": "suspended"
-  },
-  {
-   "offset": 192125000,
-   "duration": 1125000,
-   "text": "on"
-  },
-  {
-   "offset": 193375000,
-   "duration": 750000,
-   "text": "the"
-  },
-  {
-   "offset": 194250000,
+   "offset": 68250000,
    "duration": 3500000,
-   "text": "1st"
+   "text": "become"
   },
   {
-   "offset": 197875000,
-   "duration": 1000000,
+   "offset": 71875000,
+   "duration": 875000,
+   "text": "the"
+  },
+  {
+   "offset": 72875000,
+   "duration": 4000000,
+   "text": "medical"
+  },
+  {
+   "offset": 77000000,
+   "duration": 5375000,
+   "text": "director"
+  },
+  {
+   "offset": 82500000,
+   "duration": 875000,
    "text": "of"
   },
   {
-   "offset": 199000000,
+   "offset": 83500000,
+   "duration": 500000,
+   "text": "a"
+  },
+  {
+   "offset": 84125000,
+   "duration": 5500000,
+   "text": "hospital"
+  },
+  {
+   "offset": 89750000,
+   "duration": 4250000,
+   "text": "group"
+  },
+  {
+   "offset": 98125000,
+   "duration": 875000,
+   "text": "A"
+  },
+  {
+   "offset": 99125000,
+   "duration": 2375000,
+   "text": "big"
+  },
+  {
+   "offset": 101625000,
+   "duration": 6000000,
+   "text": "customer"
+  },
+  {
+   "offset": 109500000,
+   "duration": 2500000,
+   "text": "far"
+  },
+  {
+   "offset": 112125000,
+   "duration": 2125000,
+   "text": "from"
+  },
+  {
+   "offset": 114375000,
+   "duration": 3875000,
+   "text": "home"
+  },
+  {
+   "offset": 123750000,
+   "duration": 1125000,
+   "text": "and"
+  },
+  {
+   "offset": 125000000,
+   "duration": 1375000,
+   "text": "for"
+  },
+  {
+   "offset": 126500000,
+   "duration": 4000000,
+   "text": "several"
+  },
+  {
+   "offset": 130625000,
+   "duration": 3875000,
+   "text": "years"
+  },
+  {
+   "offset": 134625000,
+   "duration": 2500000,
+   "text": "much"
+  },
+  {
+   "offset": 137250000,
+   "duration": 2250000,
+   "text": "more"
+  },
+  {
+   "offset": 139625000,
+   "duration": 1250000,
+   "text": "than"
+  },
+  {
+   "offset": 141000000,
+   "duration": 500000,
+   "text": "a"
+  },
+  {
+   "offset": 141625000,
+   "duration": 5750000,
+   "text": "customer"
+  },
+  {
+   "offset": 152500000,
+   "duration": 1375000,
+   "text": "its"
+  },
+  {
+   "offset": 154000000,
+   "duration": 5000000,
+   "text": "projects"
+  },
+  {
+   "offset": 159125000,
+   "duration": 2750000,
+   "text": "paid"
+  },
+  {
+   "offset": 162000000,
+   "duration": 1500000,
+   "text": "for"
+  },
+  {
+   "offset": 163625000,
+   "duration": 7250000,
+   "text": "Tuotempo's"
+  },
+  {
+   "offset": 171000000,
+   "duration": 5000000,
+   "text": "growth"
+  },
+  {
+   "offset": 180000000,
+   "duration": 1875000,
+   "text": "No"
+  },
+  {
+   "offset": 182000000,
+   "duration": 4125000,
+   "text": "venture"
+  },
+  {
+   "offset": 186250000,
+   "duration": 5375000,
+   "text": "capital"
+  },
+  {
+   "offset": 191875000,
+   "duration": 1750000,
+   "text": "no"
+  },
+  {
+   "offset": 193750000,
+   "duration": 4250000,
+   "text": "bank"
+  },
+  {
+   "offset": 201000000,
+   "duration": 2250000,
+   "text": "Abu"
+  },
+  {
+   "offset": 203375000,
    "duration": 5125000,
-   "text": "April"
+   "text": "Dhabi"
+  },
+  {
+   "offset": 212500000,
+   "duration": 4375000,
+   "text": "Ercole"
+  },
+  {
+   "offset": 217000000,
+   "duration": 2875000,
+   "text": "moved"
+  },
+  {
+   "offset": 220000000,
+   "duration": 1500000,
+   "text": "out"
+  },
+  {
+   "offset": 221625000,
+   "duration": 1500000,
+   "text": "there"
+  },
+  {
+   "offset": 223250000,
+   "duration": 1500000,
+   "text": "for"
+  },
+  {
+   "offset": 224875000,
+   "duration": 500000,
+   "text": "a"
+  },
+  {
+   "offset": 225500000,
+   "duration": 3625000,
+   "text": "while"
+  },
+  {
+   "offset": 230375000,
+   "duration": 1125000,
+   "text": "to"
+  },
+  {
+   "offset": 231625000,
+   "duration": 3250000,
+   "text": "follow"
+  },
+  {
+   "offset": 235000000,
+   "duration": 1125000,
+   "text": "the"
+  },
+  {
+   "offset": 236250000,
+   "duration": 4125000,
+   "text": "client"
+  },
+  {
+   "offset": 240500000,
+   "duration": 1250000,
+   "text": "up"
+  },
+  {
+   "offset": 241875000,
+   "duration": 4750000,
+   "text": "close"
+  },
+  {
+   "offset": 250125000,
+   "duration": 1375000,
+   "text": "and"
+  },
+  {
+   "offset": 251625000,
+   "duration": 1250000,
+   "text": "in"
+  },
+  {
+   "offset": 253000000,
+   "duration": 2500000,
+   "text": "Abu"
+  },
+  {
+   "offset": 255625000,
+   "duration": 4250000,
+   "text": "Dhabi"
+  },
+  {
+   "offset": 260125000,
+   "duration": 1250000,
+   "text": "he"
+  },
+  {
+   "offset": 261500000,
+   "duration": 3250000,
+   "text": "found"
+  },
+  {
+   "offset": 264875000,
+   "duration": 4125000,
+   "text": "love"
   }
  ]
 }

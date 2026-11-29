@@ -183,89 +183,113 @@
         "remote"
       ],
       "narration": {
-        "en": "Donatello went looking for a world where computers already existed, and found one experiment in America: 'Ask Mabel', the medical receptionist you could book online. In Europe: nothing. And remember 2006: no iPhone, no apps, no cloud. Two doctors out of three kept their appointments on paper. They called the third friend in Valencia, because there was no AI to ask. He and Gef built the first product together, starting from an open-source project and rebuilding it piece by piece, with help from Spanish collaborators. So, somewhere between 2005 and 2006, three friends founded a company. Tuotempo was born remote: Bologna on one end, Valencia on the other, Skype in between, and a cheap flight every now and then.",
-        "it": "Donatello cerca un mondo dove i computer ci siano già e trova un esperimento in America: \"Ask Mabel\", la receptionist medica che si poteva prenotare online. In Europa: niente. E ricordate il 2006: niente iPhone, niente app, niente cloud. Due medici su tre tengono gli appuntamenti su carta. Chiamano il terzo amico a Valencia, perché non c'è nessuna AI a cui chiedere. Lui e Gef costruiscono insieme il primo prodotto, partendo da un progetto open source e rifacendolo pezzo per pezzo, con l'aiuto di collaboratori spagnoli. Così, tra il 2005 e il 2006, tre amici fondano una società. Tuotempo nasce remota: Bologna da una parte, Valencia dall'altra, Skype in mezzo, e ogni tanto un volo low cost."
+        "en": "Donatello went looking for a world where computers already existed. In America, a couple of experiments were under way, but many were sceptical. Everyone feared the 'Mabel effect': Mabel was the receptionist who answered the phone and knew every one of the doctor's preferences, and surely no online system could ever do her job. Still, a few clinics were already taking bookings online: compared with the world of sport, light years behind, it was reassuring. In Europe: nothing. And remember 2006: no iPhone, no apps, no cloud. Two doctors out of three kept their appointments on paper. They called the third friend in Valencia, because there was no AI to ask. He and Gef built the first product together, starting from an open-source project and rebuilding it piece by piece, with help from Spanish collaborators. So, somewhere between 2005 and 2006, three friends founded a company. Tuotempo was born remote: Bologna on one end, Valencia on the other, Skype in between, and a cheap flight every now and then.",
+        "it": "Donatello cerca un mondo dove i computer ci siano già. In America sono in corso un paio di sperimentazioni, ma lo scetticismo è tanto. Tutti temono l'«effetto Mabel»: Mabel è la receptionist che risponde al telefono e sa tutto delle preferenze del dottore, e nessun sistema online, si dice, potrà mai fare il suo lavoro. Eppure qualche centro prenota già online: rispetto al mondo dello sport, lontano anni luce, è rassicurante. In Europa: niente. E ricordate il 2006: niente iPhone, niente app, niente cloud. Due medici su tre tengono gli appuntamenti su carta. Chiamano il terzo amico a Valencia, perché non c'è nessuna AI a cui chiedere. Lui e Gef costruiscono insieme il primo prodotto, partendo da un progetto open source e rifacendolo pezzo per pezzo, con l'aiuto di collaboratori spagnoli. Così, tra il 2005 e il 2006, tre amici fondano una società. Tuotempo nasce remota: Bologna da una parte, Valencia dall'altra, Skype in mezzo, e ogni tanto un volo low cost."
       },
       "cues": [
         {
-          "en": "Donatello went looking for a world where computers already existed, and found one experiment in America: 'Ask Mabel',",
-          "it": "Donatello cerca un mondo dove i computer ci siano già e trova un esperimento in America: \"Ask Mabel\",",
-          "duration": 7.25,
+          "en": "Donatello went looking for a world where computers already existed.",
+          "it": "Donatello cerca un mondo dove i computer ci siano già.",
           "art": "mabel",
-          "start": 0.1,
-          "end": 7.35
+          "start": 0.0875,
+          "end": 3.775,
+          "duration": 3.6875
         },
         {
-          "en": "the medical receptionist you could book online.",
-          "it": "la receptionist medica che si poteva prenotare online.",
-          "duration": 2.4,
+          "en": "In America, a couple of experiments were under way, but many were sceptical.",
+          "it": "In America sono in corso un paio di sperimentazioni, ma lo scetticismo è tanto.",
           "art": "mabel",
-          "start": 7.6625,
-          "end": 10.0625
+          "start": 4.175,
+          "end": 8.9,
+          "duration": 4.725
+        },
+        {
+          "en": "Everyone feared the 'Mabel effect': Mabel was the receptionist who answered the phone and knew every one of the doctor's preferences,",
+          "it": "Tutti temono l'«effetto Mabel»: Mabel è la receptionist che risponde al telefono e sa tutto delle preferenze del dottore,",
+          "art": "mabel",
+          "start": 9.3,
+          "end": 16.3,
+          "duration": 7.0
+        },
+        {
+          "en": "and surely no online system could ever do her job.",
+          "it": "e nessun sistema online, si dice, potrà mai fare il suo lavoro.",
+          "art": "mabel",
+          "start": 16.7375,
+          "end": 19.55,
+          "duration": 2.8125
+        },
+        {
+          "en": "Still, a few clinics were already taking bookings online: compared with the world of sport, light years behind, it was reassuring.",
+          "it": "Eppure qualche centro prenota già online: rispetto al mondo dello sport, lontano anni luce, è rassicurante.",
+          "art": "mabel",
+          "start": 19.9625,
+          "end": 27.85,
+          "duration": 7.8875
         },
         {
           "en": "In Europe: nothing.",
           "it": "In Europa: niente.",
-          "duration": 1.475,
           "art": "mabel",
-          "start": 10.4625,
-          "end": 11.9375
+          "start": 28.2625,
+          "end": 29.7125,
+          "duration": 1.45
         },
         {
           "en": "And remember 2006: no iPhone, no apps, no cloud.",
           "it": "E ricordate il 2006: niente iPhone, niente app, niente cloud.",
-          "duration": 3.775,
           "art": "mabel",
-          "start": 12.3375,
-          "end": 16.1125
+          "start": 30.125,
+          "end": 34.0875,
+          "duration": 3.9625
         },
         {
           "en": "Two doctors out of three kept their appointments on paper.",
           "it": "Due medici su tre tengono gli appuntamenti su carta.",
-          "duration": 2.9625,
           "art": "mabel",
-          "start": 16.5125,
-          "end": 19.475
+          "start": 34.4875,
+          "end": 37.5125,
+          "duration": 3.025
         },
         {
           "en": "They called the third friend in Valencia, because there was no AI to ask.",
           "it": "Chiamano il terzo amico a Valencia, perché non c'è nessuna AI a cui chiedere.",
-          "duration": 4.0125,
           "art": "remote",
-          "start": 19.8875,
-          "end": 23.9
+          "start": 37.925,
+          "end": 42.0125,
+          "duration": 4.0875
         },
         {
           "en": "He and Gef built the first product together, starting from an open-source project and rebuilding it piece by piece, with help from Spanish collaborators.",
           "it": "Lui e Gef costruiscono insieme il primo prodotto, partendo da un progetto open source e rifacendolo pezzo per pezzo, con l'aiuto di collaboratori spagnoli.",
-          "duration": 8.5875,
           "art": "remote",
-          "start": 24.3125,
-          "end": 32.9
+          "start": 42.425,
+          "end": 50.8125,
+          "duration": 8.3875
         },
         {
           "en": "So, somewhere between 2005 and 2006, three friends founded a company.",
           "it": "Così, tra il 2005 e il 2006, tre amici fondano una società.",
-          "duration": 5.1375,
           "art": "remote",
-          "start": 33.3,
-          "end": 38.4375
+          "start": 51.2125,
+          "end": 56.525,
+          "duration": 5.3125
         },
         {
           "en": "Tuotempo was born remote: Bologna on one end, Valencia on the other,",
           "it": "Tuotempo nasce remota: Bologna da una parte, Valencia dall'altra,",
-          "duration": 4.6875,
           "art": "remote",
-          "start": 38.8375,
-          "end": 43.525
+          "start": 56.9375,
+          "end": 61.5625,
+          "duration": 4.625
         },
         {
           "en": "Skype in between, and a cheap flight every now and then.",
           "it": "Skype in mezzo, e ogni tanto un volo low cost.",
-          "duration": 3.121,
           "art": "remote",
-          "start": 43.775,
-          "end": 46.896
+          "start": 61.75,
+          "end": 65.088,
+          "duration": 3.338
         }
       ],
       "audio": "audio/remote-en.mp3",
@@ -275,7 +299,7 @@
         "kind": "original",
         "disclosure": "Original screenshot: the newly designed website, open in Firefox"
       },
-      "notes": " Donatello, \"non c'era l'AI, sennò non l'avremmo chiamato\". Lele, il garage tecnologico di Valencia con gli amici volontari, e la donazione all'open source mai fatta \"per non farci sgamare\" (a braccio, senza nominare il progetto).",
+      "notes": " Donatello, \"non c'era l'AI, sennò non l'avremmo chiamato\". Lele, il garage tecnologico di Valencia con gli amici volontari, e la donazione all'open source mai fatta \"per non farci sgamare\" (a braccio, senza nominare il progetto). Feedback di Don 29/11 (approvato da Lele): non «Ask Mabel» prodotto ma l'«effetto Mabel» (scetticismo: la receptionist sembrava insostituibile; un paio di sperimentazioni negli USA; comunque più rassicurante dello sport). Scritta del disegno: «The Mabel effect · USA».",
       "incomplete": false
     },
     {
@@ -324,15 +348,14 @@
       ],
       "audio": "audio/name-en.mp3",
       "photo": null,
-      "notes": "Fonte: master raw/handover_storia-tuotempo_2026-11-07.md, Lavagna 3 \"Il nome TuoTempo\" (Slack Don/Lele/Gef, girato da Lele il 18/11; WhatsApp di Gef 18/11). Si partiva da MioTempo; TuoTempo proposto da Gianfranco (confermato da Don); poi le varianti: TuTempo (Don, dominio più caro, più ammiccante al mercato ispanico), TuTiempo (Lele, alla spagnola), InTempo, \"qualcosa con Ora\" (nome non preciso, quindi non scritto), Bookino (Lele, risata generale). Tutto nasce dalla caccia a un dominio libero o a buon mercato (il primo sito, giugno 2006, è su tuotempo.net). Quando e dove: tutti e tre a Bologna, Donatello già fuori da Cezanne da mesi, prototipo di agenda di Lele già pronto. Sul foglio i nomi nell'ordine del master; la voce non li elenca. Fuori dalla narrazione: le tracce dell'open source tolte in due diligence.",
+      "notes": "Fonte: master raw/handover_storia-tuotempo_2026-11-07.md, Lavagna 3 \"Il nome TuoTempo\" (Slack Don/Lele/Gef, girato da Lele il 18/11; WhatsApp di Gef 18/11). Si partiva da MioTempo; TuoTempo proposto da Gianfranco (confermato da Don); poi le varianti: TuTempo (Don, dominio più caro, più ammiccante al mercato ispanico), TuTiempo (Lele, alla spagnola), InTempo, \"qualcosa con Ora\" (nome non preciso, quindi non scritto). Tutto nasce dalla caccia a un dominio libero o a buon mercato (il primo sito, giugno 2006, è su tuotempo.net). Quando e dove: tutti e tre a Bologna, Donatello già fuori da Cezanne da mesi, prototipo di agenda di Lele già pronto. Sul foglio i nomi nell'ordine del master; la voce non li elenca. Fuori dalla narrazione: le tracce dell'open source tolte in due diligence. Bookino tolto dal foglio (Don 29/11: una battuta mai presa sul serio).",
       "incomplete": false,
       "audioDuration": 15.312,
       "candidateNames": [
         "MioTempo",
         "TuTempo",
         "TuTiempo",
-        "InTempo",
-        "Bookino"
+        "InTempo"
       ],
       "nameSequence": {
         "interval": 0.18,
@@ -352,65 +375,97 @@
         "dentist"
       ],
       "narration": {
-        "en": "The idea was not a marketplace, but an online diary each doctor could put on his own website. Except most doctors had no website, and no diary a computer could read. So they went knocking on dentists' doors, starting with the nearest one: Donatello's own dentist, in Bologna. He said yes, and became client number one. One of them, on the viali of Bologna, threw them out so thoroughly that they looked at each other and said: it cannot be this hard. But by then, client number one was already booking online.",
-        "it": "L'idea non era un portale, ma un'agenda online che ogni medico potesse mettere sul proprio sito. Solo che i medici il sito non ce l'avevano, né un'agenda leggibile da un computer. Allora andarono a bussare dai dentisti, cominciando dal più vicino: il dentista di Donatello, a Bologna. Disse sì, e diventò il cliente numero uno. Uno, sui viali di Bologna, li cacciò così bene che si guardarono e dissero: non può essere così difficile. Ma intanto il cliente numero uno prenotava già online."
+        "en": "The idea was not a marketplace, but an online diary each doctor could put on his own website. Except most doctors had no website, and no diary a computer could read. So they went knocking on dentists' doors, starting with the nearest one: Donatello's own dentist, in Bologna. He said yes, and became client number one. Not for online booking: he wasn't ready for that. He typed his appointments into Tuotempo, and Tuotempo sent the reminders, the confirmations, the cancellations. Then came a dentist on the viali of Bologna. To spare him typing everything twice, they tried to connect Tuotempo to his own computer. It took hours at his keyboard, while the other one kept the staff talking. Two strangers, on a computer full of patient data: nobody liked it. That day the two of them walked back along the viali, and they were not smiling.",
+        "it": "L'idea non era un portale, ma un'agenda online che ogni medico potesse mettere sul proprio sito. Solo che i medici il sito non ce l'avevano, né un'agenda leggibile da un computer. Allora andarono a bussare dai dentisti, cominciando dal più vicino: il dentista di Donatello, a Bologna. Disse sì, e diventò il cliente numero uno. Non per la prenotazione online: non era pronto. Inseriva i suoi appuntamenti in Tuotempo, e Tuotempo mandava promemoria, conferme, disdette. Poi venne un dentista sui viali di Bologna. Per non fargli scrivere tutto due volte, provarono a collegare Tuotempo al suo computer. Ci vollero ore alla sua tastiera, mentre l'altro intratteneva lo studio. Due sconosciuti su un computer pieno di dati dei pazienti: non piaceva a nessuno. Quel giorno i due tornarono indietro lungo i viali, e non sorridevano."
       },
       "cues": [
         {
           "en": "The idea was not a marketplace, but an online diary each doctor could put on his own website.",
           "it": "L'idea non era un portale, ma un'agenda online che ogni medico potesse mettere sul proprio sito.",
-          "duration": 5.4125,
           "art": "dentist",
-          "start": 0.0875,
-          "end": 5.5
+          "start": 0.1,
+          "end": 5.3125,
+          "duration": 5.2125
         },
         {
           "en": "Except most doctors had no website, and no diary a computer could read.",
-          "it": "Solo che i medici il sito non ce l'avevano, né un'agenda leggibile",
-          "duration": 4.3375,
+          "it": "Solo che i medici il sito non ce l'avevano, né un'agenda leggibile da un computer.",
           "art": "dentist",
-          "start": 5.9,
-          "end": 10.2375
+          "start": 5.7125,
+          "end": 10.1125,
+          "duration": 4.4
         },
         {
           "en": "So they went knocking on dentists' doors, starting with the nearest one: Donatello's own dentist, in Bologna.",
-          "it": "da un computer. Allora andarono a bussare dai dentisti, cominciando dal più vicino: il dentista",
-          "duration": 6.425,
+          "it": "Allora andarono a bussare dai dentisti, cominciando dal più vicino: il dentista di Donatello, a Bologna.",
           "art": "dentist",
-          "start": 10.6375,
-          "end": 17.0625
+          "start": 10.5125,
+          "end": 16.875,
+          "duration": 6.3625
         },
         {
           "en": "He said yes, and became client number one.",
-          "it": "di Donatello, a Bologna. Disse sì, e diventò",
-          "duration": 2.3875,
+          "it": "Disse sì, e diventò il cliente numero uno.",
           "art": "dentist",
-          "start": 17.475,
-          "end": 19.8625
+          "start": 17.3,
+          "end": 19.7375,
+          "duration": 2.4375
         },
         {
-          "en": "One of them, on the viali of Bologna, threw them out so thoroughly that they looked at each other",
-          "it": "il cliente numero uno. Uno, sui viali di Bologna, li cacciò così bene che si guardarono e",
-          "duration": 5.05,
+          "en": "Not for online booking: he wasn't ready for that.",
+          "it": "Non per la prenotazione online: non era pronto.",
           "art": "dentist",
-          "start": 20.2625,
-          "end": 25.3125
+          "start": 20.15,
+          "end": 23.1875,
+          "duration": 3.0375
         },
         {
-          "en": "and said: it cannot be this hard.",
-          "it": "dissero: non può essere così difficile.",
-          "duration": 2.0875,
+          "en": "He typed his appointments into Tuotempo, and Tuotempo sent the reminders, the confirmations, the cancellations.",
+          "it": "Inseriva i suoi appuntamenti in Tuotempo, e Tuotempo mandava promemoria, conferme, disdette.",
           "art": "dentist",
-          "start": 25.325,
-          "end": 27.4125
+          "start": 23.625,
+          "end": 30.5,
+          "duration": 6.875
         },
         {
-          "en": "But by then, client number one was already booking online.",
-          "it": "Ma intanto il cliente numero uno prenotava già online.",
-          "duration": 3.543,
+          "en": "Then came a dentist on the viali of Bologna.",
+          "it": "Poi venne un dentista sui viali di Bologna.",
           "art": "dentist",
-          "start": 27.825,
-          "end": 31.368
+          "start": 30.9125,
+          "end": 33.45,
+          "duration": 2.5375
+        },
+        {
+          "en": "To spare him typing everything twice, they tried to connect Tuotempo to his own computer.",
+          "it": "Per non fargli scrivere tutto due volte, provarono a collegare Tuotempo al suo computer.",
+          "art": "dentist",
+          "start": 33.85,
+          "end": 39.1125,
+          "duration": 5.2625
+        },
+        {
+          "en": "It took hours at his keyboard, while the other one kept the staff talking.",
+          "it": "Ci vollero ore alla sua tastiera, mentre l'altro intratteneva lo studio.",
+          "art": "dentist",
+          "start": 39.525,
+          "end": 43.525,
+          "duration": 4.0
+        },
+        {
+          "en": "Two strangers, on a computer full of patient data: nobody liked it.",
+          "it": "Due sconosciuti su un computer pieno di dati dei pazienti: non piaceva a nessuno.",
+          "art": "dentist",
+          "start": 43.925,
+          "end": 48.4625,
+          "duration": 4.5375
+        },
+        {
+          "en": "That day the two of them walked back along the viali, and they were not smiling.",
+          "it": "Quel giorno i due tornarono indietro lungo i viali, e non sorridevano.",
+          "art": "dentist",
+          "start": 48.875,
+          "end": 53.52,
+          "duration": 4.645
         }
       ],
       "audio": "audio/dentist-en.mp3",
@@ -420,7 +475,7 @@
         "kind": "reconstruction",
         "disclosure": "AI reconstruction · waiting for a photo from the time"
       },
-      "notes": " Lele, il Mac del dentista con FileMaker e il tentativo di collegarsi al suo database mentre Don lo distraeva con le domande. Donatello, il suo dentista Fabio Rossi che diventa il primo cliente (l'intervista, la poltrona), e i dentisti come target sbagliato. Chiusura della lavagna sul \"client number one\".",
+      "notes": " Lele, il Mac del dentista con FileMaker e il tentativo di collegarsi al suo database mentre Don lo distraeva con le domande. Donatello, il suo dentista Fabio Rossi che diventa il primo cliente (l'intervista, la poltrona), e i dentisti come target sbagliato. Chiusura della lavagna sul \"client number one\". Feedback di Don 29/11 (approvato da Lele): il primo cliente non ha mai attivato la prenotazione online (solo promemoria, conferme, disdette); ai viali tentativi di integrazione sul loro computer, diffidenza per i dati dei pazienti; Gef non c'era; erano tristi. Disegno: tolto il ragazzo alla porta, Lele al computer. Foto dello stop rigenerata (AI) con due soli, delusi.",
       "incomplete": false
     }
   ],

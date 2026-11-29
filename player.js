@@ -156,7 +156,7 @@ function carouselBuild(c){const ov=$('carousel');ov.replaceChildren();ov.classLi
  els.title.textContent=c.title||'Twenty years of modules';els.note.textContent=c.note||'';els.grid.src=c.grid.src;els.grid.alt='The full grid of modules';
  const line=mk('i','cline',els.tl);els.ticks=c.items.map(()=>mk('b','',els.tl));const ys=c.items.map(it=>parseInt(it.year,10));const y0=Math.min(...ys),y1=Math.max(...ys);
  els.tickAt=ys.map(y=>(y-y0)/Math.max(1,y1-y0));const a=mk('span','cend',els.tl);a.textContent=y0;a.style.left='0%';const b=mk('span','cend',els.tl);b.textContent=y1;b.style.left='100%';line.style.width='100%';
- for(const it of c.items){const im=mk('img','ccard');im.src=it.src;im.alt=it.name+' · '+it.year;els.cards.push(im);const y=mk('div','cyear');y.textContent=it.year;els.years.push(y);}
+ for(const it of c.items){const im=mk('img','ccard');im.src=it.src;im.alt=it.name+' · '+it.year;els.cards.push(im);const nm=mk('div','cname');nm.textContent=it.name;(els.names=els.names||[]).push(nm);const y=mk('div','cyear');y.textContent=it.year;els.years.push(y);}
  return els;}
 function carFrame(c,els,ms){const ov=$('carousel'),FW=ov.clientWidth||1920,FH=ov.clientHeight||1080,n=c.items.length,col=c.color||'#cc1f63';
  const cl=v=>Math.min(1,Math.max(0,v)),eo=t=>1-Math.pow(1-t,3),ei=t=>t*t*t;
@@ -178,7 +178,14 @@ function carFrame(c,els,ms){const ov=$('carousel'),FW=ov.clientWidth||1920,FH=ov
   // works on the element box, so without it the last digit was cut on the right (fixed 27/11/2026).
   const yx=B.yx-fs*.12;ye.style.left=yx+'px';ye.style.top=(B.cy-fs*.62-fs*.12)+'px';
   const wt=ms>=s?cl((ms-s-CAR.enter*.45)/CAR.write):0;let yop=ms>=s?1:0;const yout=i<n-1?cl((ms-s-CAR.period)/(CAR.exit*.7)):cl(zt*3);yop*=1-yout;
-  ye.style.opacity=yop;ye.style.clipPath=`inset(0 ${100-wt*100}% 0 0)`;ye.style.transform=`translateX(${-yout*FW*.12}px)`;}
+  ye.style.opacity=yop;ye.style.clipPath=`inset(0 ${100-wt*100}% 0 0)`;ye.style.transform=`translateX(${-yout*FW*.12}px)`;
+  // Donatello 29/11/2026: the product name is written big next to the card, the year smaller under it
+  const nm=els.names[i],colW=FW-FW*.05-B.yx;let nfs=Math.min(FH*.13,FW*.075);nm.style.width=colW+'px';nm.style.fontSize=nfs+'px';
+  for(let k=0;k<12&&(nm.scrollWidth>colW+1||nm.scrollHeight>nfs*2.5);k++){nfs*=.9;nm.style.fontSize=nfs+'px';}
+  const lines=Math.round(nm.scrollHeight/(nfs*1.05))||1,yfs=Math.min(fs*.55,FH*.085),blockH=lines*nfs*1.05+yfs*1.2,top=B.cy-blockH/2;
+  nm.style.left=(B.yx-nfs*.08)+'px';nm.style.top=top+'px';nm.style.color='#2b2b2b';nm.style.opacity=yop;nm.style.clipPath=`inset(0 ${100-wt*100}% 0 0)`;nm.style.transform=ye.style.transform;
+  ye.style.fontSize=yfs+'px';ye.style.top=(top+lines*nfs*1.05+yfs*.05)+'px';ye.style.left=(B.yx-yfs*.12)+'px';
+  const wt2=ms>=s?cl((ms-s-CAR.enter*.45-CAR.write*.6)/CAR.write):0;ye.style.clipPath=`inset(0 ${100-wt2*100}% 0 0)`;}
  // timeline strip: a dot per module, filled when its card arrives; the current one is larger
  els.tl.style.opacity=1-cl(zt*2.5);els.ticks.forEach((t,i)=>{t.style.left=(els.tickAt[i]*100)+'%';const on=ms>=i*CAR.period;t.style.background=on?col:'#ddd';t.style.transform=`translate(-50%,-50%) scale(${i===cur&&zt<=0?1.9:1})`;});
  // last card → its cell in the full grid → zoom out
