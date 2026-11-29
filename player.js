@@ -113,7 +113,7 @@ function revealTo(o,progress){o.shown=true;const m=o.mask.getContext('2d');m.str
  while(o.si<o.segments.length){const s=o.segments[o.si];if(s.start>target)break;const f=Math.min(1,(target-s.start)/s.len);const p=[s.a[0]+(s.b[0]-s.a[0])*f,s.a[1]+(s.b[1]-s.a[1])*f];m.beginPath();m.moveTo(...s.a);m.lineTo(...p);m.stroke();point=p;if(f>=1)o.si++;else break;}
  if(progress>=1){m.fillStyle='#000';m.fillRect(0,0,o.w,o.h);}o.progress=progress;o.dirty=true;if(point)hand={x:o.x+point[0]*o.scale,y:o.y+point[1]*o.scale};
 }
-function clearAudio(){if(audio){audio.pause();audio.currentTime=0;audio=null;}stopPhotoVideo();}
+function clearAudio(){if(audio){try{audio.pause();}catch(e){}audio=null;}voiceHint(false);stopPhotoVideo();}
 // Photo stops with photo.video: the still is shown for photo.videoDelay seconds, then the clip plays in the same frame,
 // with its own sound; at the end it stays on its last frame. R, ←, →, Space (leaving the stop) stop it.
 let photoVideo=null,photoSeq=0;const clipEls={};
@@ -193,7 +193,27 @@ async function playCarousel(c,token){check(token);const ov=$('carousel');const e
   if(car.skip){car.skip=false;car.ms=Math.max(car.ms,total-CAR.tail);}
   if(paused){last=now;requestAnimationFrame(tick);return;}if(last!==null)car.ms+=Math.min(100,Math.max(0,now-last))*speed;last=now;
   carFrame(c,els,Math.min(car.ms,total));if(car.ms>=total)res();else requestAnimationFrame(tick);};requestAnimationFrame(tick);});}
-async function startAudio(section,token,at=0){if(!section.audio)return null;const a=new Audio(section.audio);a.playbackRate=speed;audio=a;try{if(at>0){if(a.readyState<1)await new Promise(r=>a.addEventListener('loadedmetadata',r,{once:true}));check(token);a.currentTime=at;}await a.play();check(token);if(paused)a.pause();return a;}catch(e){if(e instanceof Cancelled)throw e;clearAudio();noVoice=true;updateStatus();return null;}}
+// Narration: ONE <audio> element for every section (and the photo intros), unlocked on the first click/key like
+// the photo clips and then reused by swapping its src. Before 29/11/2026 each section created a new Audio(): every
+// later play() had to be allowed again by the browser's autoplay rules (no click right before it in continuous mode)
+// and the old players piled up; if a play() was refused the scene went on silently («no voice»). Now a refused
+// play() shows «Click for sound» instead of failing silently.
+let voiceEl=null;
+function voice(){if(!voiceEl){voiceEl=document.createElement('audio');voiceEl.preload='auto';voiceEl.setAttribute('playsinline','');voiceEl.id='voice';}return voiceEl;}
+function unlockVoice(){const v=voice();if(v._unlocked)return;v._unlocked=true;if(v.getAttribute('src')&&!v.paused)return;
+ if(!v.getAttribute('src')){const first=(DATA.sections.find(x=>x.audio)||{}).audio;if(first)v.src=first;}
+ v.muted=true;let pr;try{pr=v.play();}catch(e){}try{v.pause();}catch(e){}v.muted=false;if(pr&&pr.catch)pr.catch(()=>{});}
+['pointerdown','keydown','touchend'].forEach(ev=>document.addEventListener(ev,unlockVoice,{capture:true}));
+function voiceHint(on){const h=$('voiceHint');if(!h)return;h.classList.toggle('on',!!on);}
+async function playVoice(src,token,at=0){const a=voice();try{a.pause();}catch(e){}
+ if(a.getAttribute('src')!==src){a.src=src;a.load();}a.muted=false;a.volume=1;a.playbackRate=speed;a.defaultPlaybackRate=speed;audio=a;
+ if(a.readyState<1)await new Promise((r,j)=>{const ok=()=>{a.removeEventListener('error',ko);r();},ko=()=>{a.removeEventListener('loadedmetadata',ok);j(a.error||new Error('voice load error'));};a.addEventListener('loadedmetadata',ok,{once:true});a.addEventListener('error',ko,{once:true});});
+ check(token);try{a.currentTime=at>0?at:0;}catch(e){}a.playbackRate=speed;
+ try{await a.play();}catch(e){if(e instanceof Cancelled)throw e;check(token);
+  if(e&&e.name==='AbortError')return a;  // a pause (Space) or a new src interrupted the start: not a missing voice
+  if(e&&e.name==='NotAllowedError'){voiceHint(true);const h=$('voiceHint');h.onclick=ev=>{ev.stopPropagation();voiceHint(false);if(audio===a&&!paused)a.play().catch(()=>{});};return a;}throw e;}
+ check(token);voiceHint(false);if(paused)a.pause();return a;}
+async function startAudio(section,token,at=0){if(!section.audio)return null;try{return await playVoice(section.audio,token,at);}catch(e){if(e instanceof Cancelled)throw e;clearAudio();noVoice=true;updateStatus();return null;}}
 function waitForNext(token){check(token);return new Promise((resolve,reject)=>{const w={token,resolve,reject};waiter=w;armAutoWait(w);});}
 function armAutoWait(w){if(!w)w=waiter;if(!continuous||!w)return;
  const go=()=>{if(!continuous||waiter!==w)return;holdFrames(AUTO_HOLD,w.token).then(()=>{if(continuous&&waiter===w)next();}).catch(()=>{});};
@@ -211,7 +231,7 @@ async function showPhoto(section,token){check(token);stage='stop';clearAudio();s
  $('pol').className='pol '+ph.kind;$('photoContent').replaceChildren();
  if(ph.src){const img=document.createElement('img');img.src=ph.src;img.alt=ph.caption;$('photoContent').append(img);}else{const box=document.createElement('div');box.className='missing';const strong=document.createElement('strong');strong.textContent=ph.display;const span=document.createElement('span');span.textContent=ph.disclosure;box.append(strong,span);$('photoContent').append(box);}
  $('caption').textContent=ph.caption;$('disclosure').textContent=ph.disclosure||'';$('photo').classList.add('on');setPhase('photo');if(ph.carousel)carouselOff(true);if(ph.video)playPhotoVideo(ph,token);
- if(ph.intro){const introCue={en:ph.intro.en,it:ph.intro.it};showSubtitleAt(introCue,0);if(ph.introAudio){const a=new Audio(ph.introAudio);a.playbackRate=speed;audio=a;try{await a.play();check(token);if(paused)a.pause();}catch(e){if(e instanceof Cancelled)throw e;clearAudio();}if(audio&&Number.isFinite(audio.duration)){const left=Math.max(0,(audio.duration-audio.currentTime)*1000);if(left>80)await tween(left,t=>{const p=audio&&Number.isFinite(audio.duration)&&audio.duration>0?audio.currentTime/audio.duration:t;showSubtitleAt(introCue,p);},token);}clearAudio();}}
+ if(ph.intro){const introCue={en:ph.intro.en,it:ph.intro.it};showSubtitleAt(introCue,0);if(ph.introAudio){try{await playVoice(ph.introAudio,token);}catch(e){if(e instanceof Cancelled)throw e;clearAudio();}if(audio&&Number.isFinite(audio.duration)){const left=Math.max(0,(audio.duration-audio.currentTime)*1000);if(left>80)await tween(left,t=>{const p=audio&&Number.isFinite(audio.duration)&&audio.duration>0?audio.currentTime/audio.duration:t;showSubtitleAt(introCue,p);},token);}clearAudio();}}
  await waitForNext(token);check(token);stopPhotoVideo();$('photo').classList.remove('on');subtitle(null);
 }
 // Pure time-based filter: remembered alternatives, not a claimed historical order.
