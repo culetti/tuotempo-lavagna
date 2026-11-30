@@ -2,272 +2,282 @@
  "voice": "en-US-EmmaMultilingualNeural",
  "rate": "+0%",
  "boundary": "WordBoundary",
- "text": "The pace was so fast that, one evening, Donatello and Gef changed planes in Vienna. They were so deep in strategy that they didn't notice their flight leaving\u2026 right in front of them. It was the last flight of the night. The strategy, at last, was crystal clear. The departures board was empty.",
- "spoken": "The pace was so fast that, one evening, Donatello and Jeff changed planes in Vienna. They were so deep in strategy that they didn't notice their flight leaving\u2026 right in front of them. It was the last flight of the night. The strategy, at last, was crystal clear. The departures board was empty.",
+ "text": "The pace was so fast that, one evening, Donatello and the new manager changed planes in Vienna. They were so deep in strategy that they didn't notice their flight leaving\u2026 right in front of them. It was the last flight of the night. The strategy, at last, was crystal clear. The departures board was empty.",
+ "spoken": "The pace was so fast that, one evening, Donatello and the new manager changed planes in Vienna. They were so deep in strategy that they didn't notice their flight leaving\u2026 right in front of them. It was the last flight of the night. The strategy, at last, was crystal clear. The departures board was empty.",
  "words": [
   {
    "offset": 1000000,
-   "duration": 750000,
+   "duration": 875000,
    "text": "The"
   },
   {
-   "offset": 1875000,
+   "offset": 2000000,
    "duration": 2875000,
    "text": "pace"
   },
   {
-   "offset": 4875000,
+   "offset": 5000000,
    "duration": 1500000,
    "text": "was"
   },
   {
-   "offset": 6500000,
-   "duration": 1750000,
+   "offset": 6625000,
+   "duration": 2000000,
    "text": "so"
   },
   {
-   "offset": 8375000,
-   "duration": 3750000,
+   "offset": 8750000,
+   "duration": 4125000,
    "text": "fast"
   },
   {
-   "offset": 12250000,
-   "duration": 2250000,
+   "offset": 13000000,
+   "duration": 2875000,
    "text": "that"
   },
   {
-   "offset": 14750000,
+   "offset": 18000000,
    "duration": 2375000,
    "text": "one"
   },
   {
-   "offset": 17250000,
-   "duration": 4625000,
+   "offset": 20500000,
+   "duration": 5000000,
    "text": "evening"
   },
   {
-   "offset": 24000000,
-   "duration": 6250000,
+   "offset": 28125000,
+   "duration": 6750000,
    "text": "Donatello"
   },
   {
-   "offset": 30375000,
+   "offset": 35000000,
    "duration": 1125000,
    "text": "and"
   },
   {
-   "offset": 31625000,
-   "duration": 2375000,
-   "text": "Gef"
+   "offset": 36250000,
+   "duration": 750000,
+   "text": "the"
   },
   {
-   "offset": 34125000,
-   "duration": 3875000,
+   "offset": 37125000,
+   "duration": 2000000,
+   "text": "new"
+  },
+  {
+   "offset": 39250000,
+   "duration": 4875000,
+   "text": "manager"
+  },
+  {
+   "offset": 44250000,
+   "duration": 4000000,
    "text": "changed"
   },
   {
-   "offset": 38125000,
-   "duration": 3375000,
+   "offset": 48375000,
+   "duration": 3500000,
    "text": "planes"
   },
   {
-   "offset": 41625000,
+   "offset": 52000000,
    "duration": 1000000,
    "text": "in"
   },
   {
-   "offset": 42750000,
-   "duration": 5125000,
+   "offset": 53125000,
+   "duration": 5375000,
    "text": "Vienna"
   },
   {
-   "offset": 52000000,
-   "duration": 1125000,
+   "offset": 62750000,
+   "duration": 1000000,
    "text": "They"
   },
   {
-   "offset": 53250000,
+   "offset": 63875000,
    "duration": 1250000,
    "text": "were"
   },
   {
-   "offset": 54625000,
-   "duration": 2625000,
+   "offset": 65250000,
+   "duration": 2875000,
    "text": "so"
   },
   {
-   "offset": 57375000,
-   "duration": 3000000,
+   "offset": 68250000,
+   "duration": 2875000,
    "text": "deep"
   },
   {
-   "offset": 60500000,
+   "offset": 71250000,
    "duration": 1250000,
    "text": "in"
   },
   {
-   "offset": 61875000,
-   "duration": 6125000,
+   "offset": 72625000,
+   "duration": 6000000,
    "text": "strategy"
   },
   {
-   "offset": 68125000,
+   "offset": 78750000,
    "duration": 1625000,
    "text": "that"
   },
   {
-   "offset": 69875000,
-   "duration": 1125000,
+   "offset": 80500000,
+   "duration": 1000000,
    "text": "they"
   },
   {
-   "offset": 71125000,
+   "offset": 81625000,
    "duration": 2750000,
    "text": "didn't"
   },
   {
-   "offset": 74000000,
-   "duration": 3375000,
+   "offset": 84500000,
+   "duration": 3250000,
    "text": "notice"
   },
   {
-   "offset": 77500000,
-   "duration": 1500000,
+   "offset": 87875000,
+   "duration": 1625000,
    "text": "their"
   },
   {
-   "offset": 79125000,
+   "offset": 89625000,
    "duration": 3375000,
    "text": "flight"
   },
   {
-   "offset": 82625000,
+   "offset": 93125000,
    "duration": 4375000,
    "text": "leaving"
   },
   {
-   "offset": 91625000,
-   "duration": 2000000,
+   "offset": 101000000,
+   "duration": 1750000,
    "text": "right"
   },
   {
-   "offset": 93750000,
+   "offset": 102875000,
    "duration": 1000000,
    "text": "in"
   },
   {
-   "offset": 94875000,
+   "offset": 104000000,
    "duration": 2750000,
    "text": "front"
   },
   {
-   "offset": 97750000,
-   "duration": 875000,
+   "offset": 106875000,
+   "duration": 1000000,
    "text": "of"
   },
   {
-   "offset": 98750000,
-   "duration": 3125000,
+   "offset": 108000000,
+   "duration": 3000000,
    "text": "them"
   },
   {
-   "offset": 105875000,
+   "offset": 115125000,
    "duration": 875000,
    "text": "It"
   },
   {
-   "offset": 106875000,
+   "offset": 116125000,
    "duration": 1375000,
    "text": "was"
   },
   {
-   "offset": 108375000,
+   "offset": 117625000,
    "duration": 1125000,
    "text": "the"
   },
   {
-   "offset": 109625000,
-   "duration": 3625000,
+   "offset": 118875000,
+   "duration": 3500000,
    "text": "last"
   },
   {
-   "offset": 113375000,
-   "duration": 2375000,
+   "offset": 122500000,
+   "duration": 2625000,
    "text": "flight"
   },
   {
-   "offset": 115875000,
+   "offset": 125250000,
    "duration": 875000,
    "text": "of"
   },
   {
-   "offset": 116875000,
+   "offset": 126250000,
    "duration": 1000000,
    "text": "the"
   },
   {
-   "offset": 118000000,
+   "offset": 127375000,
    "duration": 4625000,
    "text": "night"
   },
   {
-   "offset": 126625000,
+   "offset": 136125000,
    "duration": 875000,
    "text": "The"
   },
   {
-   "offset": 127625000,
-   "duration": 7125000,
+   "offset": 137125000,
+   "duration": 6500000,
    "text": "strategy"
   },
   {
-   "offset": 135250000,
+   "offset": 143875000,
    "duration": 1375000,
    "text": "at"
   },
   {
-   "offset": 136750000,
-   "duration": 3750000,
+   "offset": 145375000,
+   "duration": 4000000,
    "text": "last"
   },
   {
-   "offset": 140875000,
-   "duration": 1750000,
+   "offset": 149625000,
+   "duration": 1625000,
    "text": "was"
   },
   {
-   "offset": 142750000,
-   "duration": 4250000,
+   "offset": 151375000,
+   "duration": 4625000,
    "text": "crystal"
   },
   {
-   "offset": 147125000,
+   "offset": 156125000,
    "duration": 4875000,
    "text": "clear"
   },
   {
-   "offset": 156125000,
+   "offset": 165125000,
    "duration": 625000,
    "text": "The"
   },
   {
-   "offset": 156875000,
-   "duration": 6375000,
+   "offset": 165875000,
+   "duration": 6500000,
    "text": "departures"
   },
   {
-   "offset": 163375000,
+   "offset": 172500000,
    "duration": 3000000,
    "text": "board"
   },
   {
-   "offset": 166500000,
+   "offset": 175625000,
    "duration": 1875000,
    "text": "was"
   },
   {
-   "offset": 168500000,
-   "duration": 4875000,
+   "offset": 177625000,
+   "duration": 5000000,
    "text": "empty"
   }
  ]
