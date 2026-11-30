@@ -95,7 +95,7 @@ function render(){ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle='#fff';ctx.fillRec
  if(nameGag)drawNameSheets(nameGag);
  for(const o of Object.values(objects)){if(!o.shown)continue;if(o.dirty){const c=o.comp.getContext('2d');c.globalCompositeOperation='copy';c.drawImage(o.mask,0,0);c.globalCompositeOperation='source-in';c.drawImage(o.image,0,0);o.dirty=false;}if(!o.paper)ctx.globalCompositeOperation='multiply';ctx.drawImage(o.comp,o.x,o.y,o.width,o.h*o.scale);ctx.globalCompositeOperation='source-over';}
  ctx.font='54px Hand';
- for(const l of (DATA.labels||[])){const sec=DATA.sections.find(s=>s.id===l.section);if(sec&&(l.small||sec.art.some(a=>objects[a]&&objects[a].shown))){ctx.fillStyle=boardOf(l.section).color;if(l.small){const w=l.write||0;if(w<=0)continue;ctx.font='italic 64px Hand';const tw=ctx.measureText(l.text).width;ctx.save();ctx.beginPath();ctx.rect(l.x-10,l.y-110,(tw+20)*w,180);ctx.clip();ctx.fillText(l.text,l.x,l.y);ctx.restore();}else{ctx.font='54px Hand';ctx.fillText(l.text,l.x,l.y);}}}
+ for(const l of (DATA.labels||[])){const sec=DATA.sections.find(s=>s.id===l.section);if(sec&&(l.small||sec.art.some(a=>objects[a]&&objects[a].shown))){ctx.fillStyle=boardOf(l.section).color;if(l.small){drawSign(l);}else{ctx.font='54px Hand';ctx.fillText(l.text,l.x,l.y);}}}
  ctx.font='54px Hand';
  for(const b of BOARDS){const fp=finals[b.id]||0;if(fp<=0)continue;const p=b.final.circle,col=b.color;ctx.strokeStyle=col;ctx.lineWidth=8;ctx.lineCap='round';ctx.beginPath();ctx.ellipse(p.x,p.y,p.rx,p.ry,-.13,-Math.PI/2,-Math.PI/2+Math.PI*2*Math.min(1,fp*1.6));ctx.stroke();if(fp>.65){ctx.font='72px Hand';ctx.fillStyle=col;const text=boardLabel(b);ctx.fillText(text.slice(0,Math.ceil((fp-.65)/.35*text.length)),b.final.yearsAt[0],b.final.yearsAt[1]);}}
  drawClosing();
@@ -295,7 +295,7 @@ async function playSection(section,token,at=0){currentSection=section;stage='sec
  const played={};
  // 'drawing' only once the voice is really running: while the voice starts (load + voiceRolling) the phase is 'hold',
  // not the 'drawing' left by the sign or by the previous scene (test_voice_all saw 3.1 «drawing» with the voice still paused).
- if(section.cues.length){if(phase==='drawing')setPhase('hold');sectionAudio=await startAudio(section,token,at);if(sectionAudio&&Number.isFinite(sectionAudio.duration)&&sectionAudio.duration>0)durationFactor=sectionAudio.duration/totalTime;}
+ if(section.cues.length){setPhase('hold');sectionAudio=await startAudio(section,token,at);if(sectionAudio&&Number.isFinite(sectionAudio.duration)&&sectionAudio.duration>0)durationFactor=sectionAudio.duration/totalTime;}
  for(let i=0;i<section.cues.length;i++){check(token);const cue=section.cues[i],o=objects[cue.art];
   if(at>0&&cue.end!=null&&cue.end<=at){played[cue.art]=(played[cue.art]||0)+cue.duration;revealTo(o,snapT(o,played[cue.art]/totals[cue.art],o.progress||0));hand=null;continue;}  // seek: cues already past
   if(activeArt!==cue.art){subtitle(null);await moveCamera(cameraFor(o),token);activeArt=cue.art;}
@@ -348,15 +348,158 @@ const TOTAL=FLAT.reduce((a,f)=>a+f.dur,0);
 // Cue targets end on a finished object (art.breaks from tools/stroke_order.py), never halfway through one.
 function snapT(o,t,min=0){if(t>=.999||!o.breaks||!o.breaks.length)return Math.min(1,t);let best=t,d=SNAP;for(const b of o.breaks){if(b<min-1e-6)continue;const e=Math.abs(b-t);if(e<d){d=e;best=b;}}return Math.max(min,Math.min(1,best));}
 const SNAP=0.08;  // a cue may draw up to 8% more or less of its drawing so it ends on a finished object
+// Handwritten signs (label.small): the hand follows the letter strokes, not a left-to-right wipe.
+// The font is rendered, skeletonized (Zhang–Suen) and traced; ink is revealed along that path
+// with short lifts between letters. Used by writeSign; render() composites the masked text.
+const SIGN_FONT='italic 64px Hand',SIGN_PAD=10,SIGN_TOP=110,SIGN_BOX_H=180,SIGN_SCALE=2,SIGN_BRUSH=14,SIGN_LIFT=28;
+function signLocalX(l){return -SIGN_PAD;}
+function signLocalY(l){return -SIGN_TOP;}
+function zhangSuen(grid,w,h){
+ const idx=(x,y)=>y*w+x,A=grid,B=new Uint8Array(grid);
+ const nbr=(x,y)=>[A[idx(x,y-1)],A[idx(x+1,y-1)],A[idx(x+1,y)],A[idx(x+1,y+1)],A[idx(x,y+1)],A[idx(x-1,y+1)],A[idx(x-1,y)],A[idx(x-1,y-1)]];
+ const trans=n=>{let t=0;for(let i=0;i<8;i++)if(n[i]===0&&n[(i+1)%8]===1)t++;return t;};
+ let changed=true,guard=0;
+ while(changed&&guard++<64){
+  changed=false;
+  for(const pass of [0,1]){
+   const kill=[];
+   for(let y=1;y<h-1;y++)for(let x=1;x<w-1;x++){
+    if(!A[idx(x,y)])continue;
+    const n=nbr(x,y),s=n.reduce((a,b)=>a+b,0),t=trans(n);
+    if(s<2||s>6||t!==1)continue;
+    if(pass===0){if(n[0]*n[2]*n[4]!==0||n[2]*n[4]*n[6]!==0)continue;}
+    else{if(n[0]*n[2]*n[6]!==0||n[0]*n[4]*n[6]!==0)continue;}
+    kill.push(idx(x,y));
+   }
+   for(const i of kill){A[i]=0;changed=true;}
+  }
+ }
+ return A;
+}
+function traceSkeleton(grid,w,h){
+ const idx=(x,y)=>y*w+x,seen=new Uint8Array(grid.length);
+ const nbs=[[0,-1],[1,-1],[1,0],[1,1],[0,1],[-1,1],[-1,0],[-1,-1]];
+ const neigh=(x,y)=>{const o=[];for(const [dx,dy] of nbs){const xx=x+dx,yy=y+dy;if(xx>=0&&yy>=0&&xx<w&&yy<h&&grid[idx(xx,yy)])o.push([xx,yy]);}return o;};
+ const pts=[];
+ for(let y=0;y<h;y++)for(let x=0;x<w;x++)if(grid[idx(x,y)])pts.push([x,y]);
+ const degree=p=>neigh(p[0],p[1]).length;
+ const strokes=[];
+ const walk=(sx,sy)=>{
+  const st=[];let x=sx,y=sy;
+  while(true){
+   seen[idx(x,y)]=1;st.push([x,y]);
+   const nxt=neigh(x,y).filter(p=>!seen[idx(p[0],p[1])]);
+   if(!nxt.length)break;
+   // prefer continuing in the same direction
+   if(st.length>=2&&nxt.length>1){
+    const dx=x-st[st.length-2][0],dy=y-st[st.length-2][1];
+    nxt.sort((a,b)=>(Math.abs((b[0]-x)-dx)+Math.abs((b[1]-y)-dy))-(Math.abs((a[0]-x)-dx)+Math.abs((a[1]-y)-dy)));
+    nxt.reverse();
+   }
+   x=nxt[0][0];y=nxt[0][1];
+  }
+  return st;
+ };
+ // endpoints first, then leftover loops
+ const ends=pts.filter(p=>degree(p)===1);
+ for(const [x,y] of ends)if(!seen[idx(x,y)]){const st=walk(x,y);if(st.length>=2)strokes.push(st);}
+ for(const [x,y] of pts)if(!seen[idx(x,y)]){const st=walk(x,y);if(st.length>=2)strokes.push(st);}
+ return strokes;
+}
+function orderSignStrokes(strokes){
+ // write left to right; start each stroke at its leftmost (then top) end
+ const norm=strokes.map(st=>{
+  const a=st[0],b=st[st.length-1];
+  if(b[0]<a[0]-1||(Math.abs(b[0]-a[0])<=1&&b[1]<a[1]))st=st.slice().reverse();
+  return st;
+ });
+ norm.sort((s,t)=>s[0][0]-t[0][0]||s[0][1]-t[0][1]);
+ return norm;
+}
+function downsampleStroke(st,step=1.2){
+ if(st.length<=2)return st;
+ const out=[st[0]];let acc=0,prev=st[0];
+ for(let i=1;i<st.length;i++){
+  const d=Math.hypot(st[i][0]-prev[0],st[i][1]-prev[1]);acc+=d;prev=st[i];
+  if(acc>=step){out.push(st[i]);acc=0;}
+ }
+ if(out[out.length-1]!==st[st.length-1])out.push(st[st.length-1]);
+ return out;
+}
+function buildSign(l){
+ if(l._sign)return l._sign;
+ const g0=ctx;g0.font=SIGN_FONT;const tw=g0.measureText(l.text).width;
+ const sc=SIGN_SCALE,boxW=Math.ceil(tw+SIGN_PAD*2),boxH=SIGN_BOX_H;
+ const c=document.createElement('canvas');c.width=Math.max(2,Math.ceil(boxW*sc));c.height=Math.max(2,Math.ceil(boxH*sc));
+ const g=c.getContext('2d');g.scale(sc,sc);g.font=SIGN_FONT;g.fillStyle='#000';g.textBaseline='alphabetic';g.fillText(l.text,SIGN_PAD,SIGN_TOP);
+ const img=g.getImageData(0,0,c.width,c.height).data,w=c.width,h=c.height;
+ const grid=new Uint8Array(w*h);
+ for(let i=0;i<w*h;i++)grid[i]=img[i*4+3]>80?1:0;
+ zhangSuen(grid,w,h);
+ let strokes=orderSignStrokes(traceSkeleton(grid,w,h)).map(st=>downsampleStroke(st,1.6).map(([x,y])=>[x/sc,y/sc]));
+ strokes=strokes.filter(st=>{
+  let len=0;for(let i=1;i<st.length;i++)len+=Math.hypot(st[i][0]-st[i-1][0],st[i][1]-st[i-1][1]);
+  return len>=1.2;
+ });
+ // segments: ink strokes + short lifts between them
+ const segs=[];let total=0,prevEnd=null;
+ const add=(a,b,lift)=>{const len=Math.hypot(b[0]-a[0],b[1]-a[1]);if(!len)return;segs.push({a,b,len,start:total,lift:!!lift});total+=len;};
+ for(const st of strokes){
+  if(prevEnd){
+   const dist=Math.hypot(st[0][0]-prevEnd[0],st[0][1]-prevEnd[1]);
+   if(dist>1.5){const lift=Math.min(SIGN_LIFT,Math.max(10,dist*0.4));add(prevEnd,st[0],true);segs[segs.length-1].len=lift;/* fix start/total */}
+  }
+  for(let i=1;i<st.length;i++)add(st[i-1],st[i],false);
+  prevEnd=st[st.length-1];
+ }
+ // rebuild start offsets after lift-length override
+ total=0;for(const s of segs){s.start=total;total+=s.len;}
+ const paper=document.createElement('canvas');paper.width=boxW;paper.height=boxH;
+ const pg=paper.getContext('2d');pg.font=SIGN_FONT;pg.fillStyle=boardOf(l.section).color;pg.textBaseline='alphabetic';pg.fillText(l.text,SIGN_PAD,SIGN_TOP);
+ const mask=document.createElement('canvas');mask.width=boxW;mask.height=boxH;
+ const comp=document.createElement('canvas');comp.width=boxW;comp.height=boxH;
+ l._sign={tw,boxW,boxH,ox:-SIGN_PAD,oy:-SIGN_TOP,segs,total:total||1,paper,mask,comp,si:0};
+ return l._sign;
+}
+function revealSign(l,t){
+ const s=buildSign(l);const target=s.total*Math.max(0,Math.min(1,t));
+ const m=s.mask.getContext('2d');
+ if(t<=0){m.clearRect(0,0,s.boxW,s.boxH);s.si=0;}
+ m.strokeStyle='#000';m.lineWidth=SIGN_BRUSH;m.lineCap='round';m.lineJoin='round';
+ let point=null,lifting=false;
+ while(s.si<s.segs.length){
+  const seg=s.segs[s.si];
+  if(seg.start>target)break;
+  const f=Math.min(1,(target-seg.start)/Math.max(1e-6,seg.len));
+  const p=[seg.a[0]+(seg.b[0]-seg.a[0])*f,seg.a[1]+(seg.b[1]-seg.a[1])*f];
+  if(!seg.lift){m.beginPath();m.moveTo(seg.a[0],seg.a[1]);m.lineTo(p[0],p[1]);m.stroke();}
+  point=p;lifting=!!seg.lift;
+  if(f>=1)s.si++;else break;
+ }
+ if(t>=1){m.fillStyle='#000';m.fillRect(0,0,s.boxW,s.boxH);point=s.segs.length?s.segs[s.segs.length-1].b:point;}
+ const c=s.comp.getContext('2d');c.globalCompositeOperation='copy';c.drawImage(s.mask,0,0);c.globalCompositeOperation='source-in';c.drawImage(s.paper,0,0);
+ return point?{x:l.x+s.ox+point[0],y:l.y+s.oy+point[1],lift:lifting}:null;
+}
+function drawSign(l){
+ const w=l.write||0;if(w<=0)return;
+ ctx.font=SIGN_FONT;ctx.fillStyle=boardOf(l.section).color;
+ if(w>=1&&!(l._sign)){ctx.fillText(l.text,l.x,l.y);return;}
+ const s=l._sign||buildSign(l);
+ if(w>=1){ctx.fillText(l.text,l.x,l.y);return;}
+ ctx.drawImage(s.comp,l.x+s.ox,l.y+s.oy);
+}
+
 // A small hand-written sign (label.small) is written at the start of its section, before the voice: e.g. «intanto, all’estero…» on Lavagna 3.
 const signOf=sec=>(DATA.labels||[]).find(l=>l.small&&l.section===sec.id);
-async function writeSign(section,token,at){const l=signOf(section);if(!l)return;if(at>0||l.write>=1){l.write=1;return;}ctx.font='italic 64px Hand';const tw=ctx.measureText(l.text).width;
- await moveCamera({cx:l.x+tw/2,cy:l.y-20,w:1500},token,700);setPhase('drawing');await tween(1500,t=>{l.write=t;hand={x:l.x+tw*t,y:l.y-14};},token);hand=null;l.write=1;render();setPhase('hold');await tween(600,()=>{},token);}
+async function writeSign(section,token,at){const l=signOf(section);if(!l)return;if(at>0||l.write>=1){l.write=1;return;}
+ const s=buildSign(l);s.si=0;s.mask.getContext('2d').clearRect(0,0,s.boxW,s.boxH);await moveCamera({cx:l.x+s.tw/2,cy:l.y-20,w:1500},token,700);setPhase('drawing');
+ const ms=Math.max(1800,Math.min(3200,s.total*2.4));
+ await tween(ms,t=>{l.write=t;const h=revealSign(l,t);if(h)hand={x:h.x,y:h.y};},token);hand=null;l.write=1;render();setPhase('hold');await tween(600,()=>{},token);}
 function instantDone(sec){const l=signOf(sec);if(l)l.write=1;for(const c of sec.cues||[])if(objects[c.art])revealTo(objects[c.art],1);for(const k of sec.art||[])if(objects[k])revealTo(objects[k],1);hand=null;}
 // opts.from = index in FLAT, opts.at = seconds into that section's voice, opts.stop = go straight to its photo/pause stop.
-async function run(opts={}){cancel();noVoice=false;pendingStart=null;$('startHint').classList.remove('on');setPaused(false);const token=runToken;startAt=performance.now();currentCue=null;currentSection=null;finalProgress=0;finals={};closing=0;for(const o of Object.values(objects)){o.mask.getContext('2d').clearRect(0,0,o.w,o.h);o.shown=false;o.dirty=true;o.progress=0;o.si=0;}for(const l of DATA.labels||[])if(l.small)l.write=0;
+async function run(opts={}){cancel();noVoice=false;pendingStart=null;$('startHint').classList.remove('on');setPaused(false);const token=runToken;startAt=performance.now();currentCue=null;currentSection=null;finalProgress=0;finals={};closing=0;for(const o of Object.values(objects)){o.mask.getContext('2d').clearRect(0,0,o.w,o.h);o.shown=false;o.dirty=true;o.progress=0;o.si=0;}for(const l of DATA.labels||[])if(l.small){l.write=0;if(l._sign){l._sign.si=0;l._sign.mask.getContext('2d').clearRect(0,0,l._sign.boxW,l._sign.boxH);}}
  const k=Math.max(0,Math.min(FLAT.length-1,opts.from||0)),kb=FLAT.length?FLAT[k].bi:0,at=opts.at>0.3?opts.at:0;curIdx=k;stage='section';
- $('photo').classList.remove('on');carouselOff(false);nameGag=null;subtitle(null);$('start').style.display='none';uiPoke(false);$('progress').style.width=(k/PLAY_SECTIONS*95)+'%';cam={cx:BOARDS[0].region.x+900,cy:480,w:2000};
+ $('photo').classList.remove('on');carouselOff(false);nameGag=null;subtitle(null);$('start').style.display='none';if(phase==='ready')setPhase('hold');uiPoke(false);$('progress').style.width=(k/PLAY_SECTIONS*95)+'%';cam={cx:BOARDS[0].region.x+900,cy:480,w:2000};
  for(let i=0;i<k+(opts.stop?1:0);i++)instantDone(FLAT[i].sec);for(let bi=0;bi<kb;bi++)finals[BOARDS[bi].id]=1;
  if(k>0||at||opts.stop){const a0=objects[(FLAT[k].sec.cues[0]||{}).art||FLAT[k].sec.art[0]];if(a0)cam={...cameraFor(a0)};}
  render();
@@ -458,6 +601,27 @@ $('nextBtn').onclick=next;$('playBtn').onclick=()=>{if(phase==='ready')startFrom
 function fullscreen(){if(document.fullscreenElement){if(document.exitFullscreen)document.exitFullscreen().catch(()=>{});}else if($('frame').requestFullscreen)$('frame').requestFullscreen().catch(()=>{});}
 $('fullBtn').onclick=fullscreen;$('backBtn').onclick=skipBack;$('fwdBtn').onclick=skipForward;$('speedBtn').onclick=()=>setSpeed(SPEEDS[(SPEEDS.indexOf(speed)+1)%SPEEDS.length]||1);$('autoBtn').onclick=e=>{e.stopPropagation();setContinuous(!continuous);};buildSeek();setSpeed(speed);$('hideBtn').onclick=()=>uiSetMode(uiMode==='hidden'?'auto':'hidden');uiInit();
 document.addEventListener('keydown',e=>{if(e.repeat||e.altKey||e.ctrlKey||e.metaKey||['INPUT','TEXTAREA','SELECT'].includes(e.target.tagName))return;const k=e.key.toLowerCase();if(e.code==='Space'){e.preventDefault();press();}else if(e.key==='ArrowRight'){e.preventDefault();skipForward();}else if(e.key==='ArrowLeft'){e.preventDefault();skipBack();}else if(e.key==='+'||e.key==='='){e.preventDefault();speedStep(1);}else if(e.key==='-'||e.key==='_'){e.preventDefault();speedStep(-1);}else if(k==='r'){e.preventDefault();if(phase!=='loading')run();}else if(k==='c'){e.preventDefault();setContinuous(!continuous);}else if(k==='i')toggleLanguage();else if(k==='f')fullscreen();else if(k==='h')uiCycle();});
+
+function previewMano(opts){
+ $('start').style.display='none';if(typeof uiSetMode==='function')uiSetMode('hidden');
+ for(const o of Object.values(objects)){o.mask.getContext('2d').clearRect(0,0,o.w,o.h);o.shown=false;o.dirty=true;o.progress=0;o.si=0;}
+ for(const l of DATA.labels||[])if(l.small){l.write=0;if(l._sign){l._sign.si=0;l._sign.mask.getContext('2d').clearRect(0,0,l._sign.boxW,l._sign.boxH);}}
+ hand=null;
+ if(opts.kind==='sign'){
+  const l=(DATA.labels||[]).find(x=>x.small&&(!opts.section||x.section===opts.section));
+  if(!l)return {error:'no sign'};
+  const s=buildSign(l);s.si=0;s.mask.getContext('2d').clearRect(0,0,s.boxW,s.boxH);
+  const t=Math.max(0,Math.min(1,opts.t||0));l.write=t<=0?0:Math.max(0.001,t);
+  const h=t<=0?null:revealSign(l,t);if(h)hand={x:h.x,y:h.y};
+  cam={cx:l.x+s.tw/2,cy:l.y-36,w:opts.w||920};render();
+  return {ok:true,total:s.total,nseg:s.segs.length,nstrokes:s.segs.filter(x=>!x.lift).length,nlift:s.segs.filter(x=>x.lift).length,hand,tw:s.tw,text:l.text};
+ }
+ const o=objects[opts.id];if(!o)return {error:'no art '+opts.id};
+ revealTo(o,Math.max(0,Math.min(1,opts.t||0)));
+ cam={...cameraFor(o)};if(opts.w)cam.w=opts.w;if(opts.cx)cam.cx=opts.cx;if(opts.cy)cam.cy=opts.cy;
+ render();
+ return {ok:true,progress:o.progress,hand,breaks:(o.breaks||[]).length,total:o.total};
+}
 // Read-only diagnostics for local verification; no network, telemetry or external API.
-window.Whiteboard={getState:()=>({status:$('status').textContent,hint:$('startHint').classList.contains('on')?$('startHint').textContent:null,pending:pendingStart&&pendingStart.t,waiting:!!waiter,phase,lang,section:currentSection?.id,cue:currentCue?.en,token:runToken,shown:Object.keys(objects).filter(k=>objects[k].shown),cam:{...cam},nameFilter:nameGag?{...nameGag.frame}:null,finalProgress,finals:{...finals},board:currentSection?boardOf(currentSection.id).id:null,speed,stage,curIdx,pos:position(),total:TOTAL,audioTime:audio?audio.currentTime:null,audioRate:audio?audio.playbackRate:null,paused,continuous,clipTime:photoVideo?photoVideo.currentTime:null,clipPaused:photoVideo?photoVideo.paused:null,carousel:car?{ms:Math.round(car.ms),total:car.total}:null,progress:Object.fromEntries(Object.entries(objects).filter(([k,o])=>o.shown).map(([k,o])=>[k,o.progress]))}),next,press,pause,resume,shareLink,share,restart:run,toggleLanguage,seekTo,skipForward,skipBack,setSpeed,setContinuous};
+window.Whiteboard={getState:()=>({status:$('status').textContent,hint:$('startHint').classList.contains('on')?$('startHint').textContent:null,pending:pendingStart&&pendingStart.t,waiting:!!waiter,phase,lang,section:currentSection?.id,cue:currentCue?.en,token:runToken,shown:Object.keys(objects).filter(k=>objects[k].shown),cam:{...cam},nameFilter:nameGag?{...nameGag.frame}:null,finalProgress,finals:{...finals},board:currentSection?boardOf(currentSection.id).id:null,speed,stage,curIdx,pos:position(),total:TOTAL,audioTime:audio?audio.currentTime:null,audioRate:audio?audio.playbackRate:null,paused,continuous,clipTime:photoVideo?photoVideo.currentTime:null,clipPaused:photoVideo?photoVideo.paused:null,carousel:car?{ms:Math.round(car.ms),total:car.total}:null,progress:Object.fromEntries(Object.entries(objects).filter(([k,o])=>o.shown).map(([k,o])=>[k,o.progress]))}),next,press,pause,resume,shareLink,share,restart:run,toggleLanguage,seekTo,skipForward,skipBack ,setSpeed,setContinuous,previewMano};
 init();
