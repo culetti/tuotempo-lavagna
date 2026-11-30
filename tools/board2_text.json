@@ -21,6 +21,12 @@
   ["It took two years, and a master's thesis, to keep it.","Ci vollero due anni, e una tesi di laurea, per mantenerla."],
   ["In 2009, a robot voice started calling patients to remind them of their appointments.","Nel 2009 una voce robotica cominciò a chiamare i pazienti per ricordare gli appuntamenti."],
   ["Tuotempo was among the first to do it.","Tuotempo fu tra i primi a farlo."]]},
+ {"id":"l2-nave","cues":[
+  ["That thesis was Giorgio's, and he has never left since.","Quella tesi era di Giorgio, che da allora non se n'è mai andato."],
+  ["And it wasn't the only one: in those years the University of Bologna sent us interns and students writing their theses, and almost every one of them stayed.","E non fu l'unica: in quegli anni l'Università di Bologna ci mandava tirocinanti e tesisti, e quasi tutti restavano."],
+  ["Then, quite rightly, the university asked for a contribution, and we had no money to give.","Poi, giustamente, l'università ci chiese un contributo, e noi soldi non ne avevamo."],
+  ["So we started hiring graduates instead.","Così cominciammo a cercare chi era già laureato."],
+  ["But for many young engineers, Tuotempo had been their first ship.","Ma per tanti giovani ingegneri Tuotempo era stata la prima nave."]]},
  {"id":"l2-cloud","cues":[
   ["Meanwhile, the servers.","Intanto, i server."],
   ["One night in 2009, the production server, in a data centre in Rome, switched itself off,","Una notte del 2009 il server di produzione, in un data center a Roma, si spense,"],

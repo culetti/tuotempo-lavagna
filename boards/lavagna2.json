@@ -10,6 +10,7 @@
       "l2-troiano",
       "l2-salotto",
       "l2-voce",
+      "l2-nave",
       "l2-cloud",
       "l2-serverino",
       "l2-machu",
@@ -23,10 +24,10 @@
     },
     "final": {
       "circle": {
-        "x": 7791,
-        "y": 1471,
-        "rx": 95,
-        "ry": 95
+        "x": 7561,
+        "y": 1449,
+        "rx": 80,
+        "ry": 80
       },
       "yearsAt": [
         6160,
@@ -274,6 +275,64 @@
       "incomplete": false
     },
     {
+      "id": "l2-nave",
+      "board": "lavagna2",
+      "title": "The first ship",
+      "art": [
+        "l2-nave"
+      ],
+      "narration": {
+        "en": "That thesis was Giorgio's, and he has never left since. And it wasn't the only one: in those years the University of Bologna sent us interns and students writing their theses, and almost every one of them stayed. Then, quite rightly, the university asked for a contribution, and we had no money to give. So we started hiring graduates instead. But for many young engineers, Tuotempo had been their first ship.",
+        "it": "Quella tesi era di Giorgio, che da allora non se n'è mai andato. E non fu l'unica: in quegli anni l'Università di Bologna ci mandava tirocinanti e tesisti, e quasi tutti restavano. Poi, giustamente, l'università ci chiese un contributo, e noi soldi non ne avevamo. Così cominciammo a cercare chi era già laureato. Ma per tanti giovani ingegneri Tuotempo era stata la prima nave."
+      },
+      "cues": [
+        {
+          "en": "That thesis was Giorgio's, and he has never left since.",
+          "it": "Quella tesi era di Giorgio, che da allora non se n'è mai andato.",
+          "art": "l2-nave",
+          "start": 0.1,
+          "end": 3.4375,
+          "duration": 3.3375
+        },
+        {
+          "en": "And it wasn't the only one: in those years the University of Bologna sent us interns and students writing their theses, and almost every one of them stayed.",
+          "it": "E non fu l'unica: in quegli anni l'Università di Bologna ci mandava tirocinanti e tesisti, e quasi tutti restavano.",
+          "art": "l2-nave",
+          "start": 3.85,
+          "end": 12.8125,
+          "duration": 8.9625
+        },
+        {
+          "en": "Then, quite rightly, the university asked for a contribution, and we had no money to give.",
+          "it": "Poi, giustamente, l'università ci chiese un contributo, e noi soldi non ne avevamo.",
+          "art": "l2-nave",
+          "start": 13.2125,
+          "end": 18.5,
+          "duration": 5.2875
+        },
+        {
+          "en": "So we started hiring graduates instead.",
+          "it": "Così cominciammo a cercare chi era già laureato.",
+          "art": "l2-nave",
+          "start": 18.9,
+          "end": 21.3375,
+          "duration": 2.4375
+        },
+        {
+          "en": "But for many young engineers, Tuotempo had been their first ship.",
+          "it": "Ma per tanti giovani ingegneri Tuotempo era stata la prima nave.",
+          "art": "l2-nave",
+          "start": 21.75,
+          "end": 25.776,
+          "duration": 4.026
+        }
+      ],
+      "audio": "audio/l2-nave-en.mp3",
+      "photo": null,
+      "notes": "Master §9 (nave scuola dell’Università di Bologna, DEIS: tirocinanti e tesisti 2009–2012 circa, quasi tutti restavano; poi il dipartimento chiese contributi e si passò ai laureati) e Sync 30/11 [COWORK]: vignetta nuova proposta alle 12:30, voce approvata da Lele alle 13:13. Giorgio nominato (decisione di Lele 30/11 13:13, terza eccezione dopo Ercole e Cem: il primo tesista, quello del Voice, rimasto dal 2009); pronuncia «Jorjo» solo per la voce. Nessuna cifra e nessuna gag sui soldi (niente salvadanaio, regola di Lele); nessuno stop su materiale reale (niente mail a Bellavista): solo disegno. Nella 2.4 resta «and a master’s thesis» come ponte.",
+      "incomplete": false
+    },
+    {
       "id": "l2-cloud",
       "board": "lavagna2",
       "title": "From server to cloud",
@@ -488,49 +547,55 @@
     {
       "section": "l2-clients",
       "text": "1 · The first clients",
-      "x": 4510,
+      "x": 4500,
       "y": 310
     },
     {
       "section": "l2-troiano",
       "text": "2 · The sincro",
-      "x": 5480,
+      "x": 5285,
       "y": 310
     },
     {
       "section": "l2-salotto",
       "text": "3 · The living room in via Ugo Bassi",
-      "x": 6450,
+      "x": 6070,
       "y": 310
     },
     {
       "section": "l2-voce",
       "text": "4 · The voice",
-      "x": 7420,
+      "x": 6855,
+      "y": 310
+    },
+    {
+      "section": "l2-nave",
+      "text": "5 · The first ship",
+      "x": 7640,
       "y": 310
     },
     {
       "section": "l2-cloud",
-      "text": "5 · From server to cloud",
-      "x": 4510,
+      "text": "6 · From server to cloud",
+      "x": 4892,
       "y": 1260
     },
     {
       "section": "l2-serverino",
-      "text": "6 · The little SMS server",
-      "x": 5480,
+      "text": "7 · The little SMS server",
+      "x": 5677,
       "y": 1260
     },
     {
       "section": "l2-machu",
-      "text": "7 · Machu Picchu",
-      "x": 6450,
+      "text": "8 · Machu Picchu",
+      "x": 6462,
       "y": 1260
     },
     {
       "section": "l2-indip",
-      "text": "8 · Independent",
-      "x": 7420,
+      "text": "9 · Independent",
+      "x": 7247,
       "y": 1260
     }
   ],

@@ -1,0 +1,364 @@
+{
+ "voice": "en-US-EmmaMultilingualNeural",
+ "rate": "+0%",
+ "boundary": "WordBoundary",
+ "text": "That thesis was Giorgio's, and he has never left since. And it wasn't the only one: in those years the University of Bologna sent us interns and students writing their theses, and almost every one of them stayed. Then, quite rightly, the university asked for a contribution, and we had no money to give. So we started hiring graduates instead. But for many young engineers, Tuotempo had been their first ship.",
+ "spoken": "That thesis was Jorjo's, and he has never left since. And it wasn't the only one: in those years the University of Bologna sent us interns and students writing their theses, and almost every one of them stayed. Then, quite rightly, the university asked for a contribution, and we had no money to give. So we started hiring graduates instead. But for many young engineers, Tuotempo had been their first ship.",
+ "words": [
+  {
+   "offset": 1000000,
+   "duration": 1875000,
+   "text": "That"
+  },
+  {
+   "offset": 3000000,
+   "duration": 4375000,
+   "text": "thesis"
+  },
+  {
+   "offset": 7500000,
+   "duration": 1875000,
+   "text": "was"
+  },
+  {
+   "offset": 9500000,
+   "duration": 6875000,
+   "text": "Giorgio's"
+  },
+  {
+   "offset": 19000000,
+   "duration": 1375000,
+   "text": "and"
+  },
+  {
+   "offset": 20500000,
+   "duration": 1250000,
+   "text": "he"
+  },
+  {
+   "offset": 21875000,
+   "duration": 1625000,
+   "text": "has"
+  },
+  {
+   "offset": 23625000,
+   "duration": 2875000,
+   "text": "never"
+  },
+  {
+   "offset": 26625000,
+   "duration": 2500000,
+   "text": "left"
+  },
+  {
+   "offset": 29250000,
+   "duration": 5125000,
+   "text": "since"
+  },
+  {
+   "offset": 38500000,
+   "duration": 1125000,
+   "text": "And"
+  },
+  {
+   "offset": 39750000,
+   "duration": 1000000,
+   "text": "it"
+  },
+  {
+   "offset": 40875000,
+   "duration": 3250000,
+   "text": "wasn't"
+  },
+  {
+   "offset": 44250000,
+   "duration": 1000000,
+   "text": "the"
+  },
+  {
+   "offset": 45375000,
+   "duration": 2750000,
+   "text": "only"
+  },
+  {
+   "offset": 48250000,
+   "duration": 3375000,
+   "text": "one"
+  },
+  {
+   "offset": 59000000,
+   "duration": 1125000,
+   "text": "in"
+  },
+  {
+   "offset": 60250000,
+   "duration": 2750000,
+   "text": "those"
+  },
+  {
+   "offset": 63125000,
+   "duration": 2750000,
+   "text": "years"
+  },
+  {
+   "offset": 66000000,
+   "duration": 750000,
+   "text": "the"
+  },
+  {
+   "offset": 66875000,
+   "duration": 7125000,
+   "text": "University"
+  },
+  {
+   "offset": 74125000,
+   "duration": 875000,
+   "text": "of"
+  },
+  {
+   "offset": 75125000,
+   "duration": 4875000,
+   "text": "Bologna"
+  },
+  {
+   "offset": 80125000,
+   "duration": 2500000,
+   "text": "sent"
+  },
+  {
+   "offset": 82750000,
+   "duration": 1250000,
+   "text": "us"
+  },
+  {
+   "offset": 84125000,
+   "duration": 5000000,
+   "text": "interns"
+  },
+  {
+   "offset": 89250000,
+   "duration": 1125000,
+   "text": "and"
+  },
+  {
+   "offset": 90500000,
+   "duration": 5125000,
+   "text": "students"
+  },
+  {
+   "offset": 95750000,
+   "duration": 3000000,
+   "text": "writing"
+  },
+  {
+   "offset": 98875000,
+   "duration": 1625000,
+   "text": "their"
+  },
+  {
+   "offset": 100625000,
+   "duration": 6375000,
+   "text": "theses"
+  },
+  {
+   "offset": 110125000,
+   "duration": 1500000,
+   "text": "and"
+  },
+  {
+   "offset": 111750000,
+   "duration": 3625000,
+   "text": "almost"
+  },
+  {
+   "offset": 115625000,
+   "duration": 2625000,
+   "text": "every"
+  },
+  {
+   "offset": 118375000,
+   "duration": 1750000,
+   "text": "one"
+  },
+  {
+   "offset": 120250000,
+   "duration": 875000,
+   "text": "of"
+  },
+  {
+   "offset": 121250000,
+   "duration": 1750000,
+   "text": "them"
+  },
+  {
+   "offset": 123125000,
+   "duration": 5000000,
+   "text": "stayed"
+  },
+  {
+   "offset": 132125000,
+   "duration": 2500000,
+   "text": "Then"
+  },
+  {
+   "offset": 135000000,
+   "duration": 2875000,
+   "text": "quite"
+  },
+  {
+   "offset": 138000000,
+   "duration": 4375000,
+   "text": "rightly"
+  },
+  {
+   "offset": 143000000,
+   "duration": 750000,
+   "text": "the"
+  },
+  {
+   "offset": 143875000,
+   "duration": 7875000,
+   "text": "university"
+  },
+  {
+   "offset": 151875000,
+   "duration": 2500000,
+   "text": "asked"
+  },
+  {
+   "offset": 154500000,
+   "duration": 1375000,
+   "text": "for"
+  },
+  {
+   "offset": 156000000,
+   "duration": 625000,
+   "text": "a"
+  },
+  {
+   "offset": 156750000,
+   "duration": 9000000,
+   "text": "contribution"
+  },
+  {
+   "offset": 170000000,
+   "duration": 1250000,
+   "text": "and"
+  },
+  {
+   "offset": 171375000,
+   "duration": 1125000,
+   "text": "we"
+  },
+  {
+   "offset": 172625000,
+   "duration": 1625000,
+   "text": "had"
+  },
+  {
+   "offset": 174375000,
+   "duration": 1625000,
+   "text": "no"
+  },
+  {
+   "offset": 176125000,
+   "duration": 2875000,
+   "text": "money"
+  },
+  {
+   "offset": 179125000,
+   "duration": 1500000,
+   "text": "to"
+  },
+  {
+   "offset": 180750000,
+   "duration": 4250000,
+   "text": "give"
+  },
+  {
+   "offset": 189000000,
+   "duration": 1375000,
+   "text": "So"
+  },
+  {
+   "offset": 190500000,
+   "duration": 1125000,
+   "text": "we"
+  },
+  {
+   "offset": 191750000,
+   "duration": 3875000,
+   "text": "started"
+  },
+  {
+   "offset": 195750000,
+   "duration": 4250000,
+   "text": "hiring"
+  },
+  {
+   "offset": 200125000,
+   "duration": 6750000,
+   "text": "graduates"
+  },
+  {
+   "offset": 207000000,
+   "duration": 6375000,
+   "text": "instead"
+  },
+  {
+   "offset": 217500000,
+   "duration": 1000000,
+   "text": "But"
+  },
+  {
+   "offset": 218625000,
+   "duration": 1500000,
+   "text": "for"
+  },
+  {
+   "offset": 220250000,
+   "duration": 3000000,
+   "text": "many"
+  },
+  {
+   "offset": 223375000,
+   "duration": 2250000,
+   "text": "young"
+  },
+  {
+   "offset": 225750000,
+   "duration": 7125000,
+   "text": "engineers"
+  },
+  {
+   "offset": 234750000,
+   "duration": 6375000,
+   "text": "Tuotempo"
+  },
+  {
+   "offset": 241250000,
+   "duration": 2000000,
+   "text": "had"
+  },
+  {
+   "offset": 243375000,
+   "duration": 1500000,
+   "text": "been"
+  },
+  {
+   "offset": 245000000,
+   "duration": 1500000,
+   "text": "their"
+  },
+  {
+   "offset": 246625000,
+   "duration": 3250000,
+   "text": "first"
+  },
+  {
+   "offset": 250000000,
+   "duration": 4000000,
+   "text": "ship"
+  }
+ ]
+}

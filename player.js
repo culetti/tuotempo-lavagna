@@ -225,11 +225,14 @@ async function playVoice(src,token,at=0){const a=voice();try{a.pause();}catch(e)
 // output stream for the element, and on a cold one that took 0.8–1.5 s (measured: currentTime frozen at 0 or
 // 0.15 with paused=false and readyState 4). Meanwhile the drawing and subtitles had already started — at 4× that
 // is 3–6 s of story ahead of the voice, and the 1.1 check of test_voice_all saw a voice «stuck at the start».
-// So the scene waits until the voice clock actually moves (up to ~3 s, re-kicking play() once at 1.5 s), then draws.
-async function voiceRolling(a,token,at){const t0=performance.now();let kicked=false;
- while(true){check(token);if(audio!==a||paused||a.paused||a.ended||a.currentTime>at+0.02)return;
-  const dt=performance.now()-t0;if(dt>3000)return;
-  if(!kicked&&dt>1500){kicked=true;try{a.pause();a.currentTime=at>0?at:0;a.playbackRate=speed;await a.play();}catch(e){if(e instanceof Cancelled)throw e;return;}}
+// So the scene waits until the voice clock actually moves (up to ~3.5 s, re-kicking play() once at 2 s), then draws.
+// «Moving» means two readings that differ: a cold start can jump to 0.15 s (the first decoded buffer) and freeze
+// there until the output stream is open, so a single reading past the start point is not enough.
+async function voiceRolling(a,token,at){const t0=performance.now();let kicked=false,seen=null;
+ while(true){check(token);if(audio!==a||paused||a.paused||a.ended)return;
+  const ct=a.currentTime;if(ct>at+0.02){if(seen!=null&&ct>seen+0.01)return;if(seen==null)seen=ct;}
+  const dt=performance.now()-t0;if(dt>3500)return;
+  if(!kicked&&dt>2000){kicked=true;seen=null;try{a.pause();a.currentTime=at>0?at:0;a.playbackRate=speed;await a.play();}catch(e){if(e instanceof Cancelled)throw e;return;}}
   await new Promise(r=>setTimeout(r,30));}}
 async function startAudio(section,token,at=0){if(!section.audio)return null;try{return await playVoice(section.audio,token,at);}catch(e){if(e instanceof Cancelled)throw e;clearAudio();noVoice=true;updateStatus();return null;}}
 function waitForNext(token){check(token);return new Promise((resolve,reject)=>{const w={token,resolve,reject};waiter=w;armAutoWait(w);});}
@@ -275,7 +278,7 @@ async function nameStop(section,token){subtitle(null);const o=objects.name;
  await moveCamera({cx,cy,w:900},token);
  const bw=(Math.max(...xs)-Math.min(...xs))*o.scale,bh=(Math.max(...ys)-Math.min(...ys))*o.scale;
  nameGag={cx,cy,sw:Math.max(520,bw+120),sh:Math.max(470,bh+140),frame:nameFilterFrame(section,0)};
- subtitle(section.cues[0]);setPhase('drawing');const a=await startAudio(section,token);
+ subtitle(section.cues[0]);setPhase('hold');const a=await startAudio(section,token);check(token);setPhase('drawing');
  const total=(a&&Number.isFinite(a.duration)&&a.duration>0?a.duration:section.audioDuration)*1000;
  await tween(total,t=>{const seconds=a&&Number.isFinite(a.duration)?a.currentTime:t*total/1000;
   nameGag.frame=nameFilterFrame(section,seconds);
@@ -290,7 +293,9 @@ async function playSection(section,token,at=0){currentSection=section;stage='sec
  let activeArt=null,sectionAudio=null;const totalTime=section.cues.reduce((s,c)=>s+c.duration,0);let durationFactor=1;
  const totals={};for(const c of section.cues)totals[c.art]=(totals[c.art]||0)+c.duration;
  const played={};
- if(section.cues.length){sectionAudio=await startAudio(section,token,at);if(sectionAudio&&Number.isFinite(sectionAudio.duration)&&sectionAudio.duration>0)durationFactor=sectionAudio.duration/totalTime;}
+ // 'drawing' only once the voice is really running: while the voice starts (load + voiceRolling) the phase is 'hold',
+ // not the 'drawing' left by the sign or by the previous scene (test_voice_all saw 3.1 «drawing» with the voice still paused).
+ if(section.cues.length){if(phase==='drawing')setPhase('hold');sectionAudio=await startAudio(section,token,at);if(sectionAudio&&Number.isFinite(sectionAudio.duration)&&sectionAudio.duration>0)durationFactor=sectionAudio.duration/totalTime;}
  for(let i=0;i<section.cues.length;i++){check(token);const cue=section.cues[i],o=objects[cue.art];
   if(at>0&&cue.end!=null&&cue.end<=at){played[cue.art]=(played[cue.art]||0)+cue.duration;revealTo(o,snapT(o,played[cue.art]/totals[cue.art],o.progress||0));hand=null;continue;}  // seek: cues already past
   if(activeArt!==cue.art){subtitle(null);await moveCamera(cameraFor(o),token);activeArt=cue.art;}
@@ -346,7 +351,7 @@ const SNAP=0.08;  // a cue may draw up to 8% more or less of its drawing so it e
 // A small hand-written sign (label.small) is written at the start of its section, before the voice: e.g. «intanto, all’estero…» on Lavagna 3.
 const signOf=sec=>(DATA.labels||[]).find(l=>l.small&&l.section===sec.id);
 async function writeSign(section,token,at){const l=signOf(section);if(!l)return;if(at>0||l.write>=1){l.write=1;return;}ctx.font='italic 64px Hand';const tw=ctx.measureText(l.text).width;
- await moveCamera({cx:l.x+tw/2,cy:l.y-20,w:1500},token,700);setPhase('drawing');await tween(1500,t=>{l.write=t;hand={x:l.x+tw*t,y:l.y-14};},token);hand=null;l.write=1;render();await tween(600,()=>{},token);}
+ await moveCamera({cx:l.x+tw/2,cy:l.y-20,w:1500},token,700);setPhase('drawing');await tween(1500,t=>{l.write=t;hand={x:l.x+tw*t,y:l.y-14};},token);hand=null;l.write=1;render();setPhase('hold');await tween(600,()=>{},token);}
 function instantDone(sec){const l=signOf(sec);if(l)l.write=1;for(const c of sec.cues||[])if(objects[c.art])revealTo(objects[c.art],1);for(const k of sec.art||[])if(objects[k])revealTo(objects[k],1);hand=null;}
 // opts.from = index in FLAT, opts.at = seconds into that section's voice, opts.stop = go straight to its photo/pause stop.
 async function run(opts={}){cancel();noVoice=false;pendingStart=null;$('startHint').classList.remove('on');setPaused(false);const token=runToken;startAt=performance.now();currentCue=null;currentSection=null;finalProgress=0;finals={};closing=0;for(const o of Object.values(objects)){o.mask.getContext('2d').clearRect(0,0,o.w,o.h);o.shown=false;o.dirty=true;o.progress=0;o.si=0;}for(const l of DATA.labels||[])if(l.small)l.write=0;

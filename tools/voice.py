@@ -5,7 +5,7 @@ import re
 VOICE="en-US-EmmaMultilingualNeural"
 RATE="+0%"
 # written -> spoken (only what the voice is given). Gef is pronounced like 'Jeff'.
-SPOKEN={'Gef':'Jeff','Ugo':'Oogo','Farini':'Fareeni','Ercole':'Airkolay','GIPO':'Jeepo','Ianiro':'Yaneero','Cem':'Jem'}  # checked with a speech-to-text pass: Emma says 'Yugo' and 'Fa-RAI-ni' otherwise
+SPOKEN={'Gef':'Jeff','Ugo':'Oogo','Farini':'Fareeni','Ercole':'Airkolay','GIPO':'Jeepo','Ianiro':'Yaneero','Cem':'Jem','Giorgio':'Jorjo'}  # checked with a speech-to-text pass: Emma says 'Yugo' and 'Fa-RAI-ni' otherwise
 def SAY(t):
     for w,s in SPOKEN.items():t=re.sub(r'\b'+re.escape(w)+r'\b',s,t)
     return t
