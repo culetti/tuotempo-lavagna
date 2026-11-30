@@ -219,7 +219,18 @@ async function playVoice(src,token,at=0){const a=voice();try{a.pause();}catch(e)
  try{await a.play();}catch(e){if(e instanceof Cancelled)throw e;check(token);
   if(e&&e.name==='AbortError')return a;  // a pause (Space) or a new src interrupted the start: not a missing voice
   if(e&&e.name==='NotAllowedError'){voiceHint(true);const h=$('voiceHint');h.onclick=ev=>{ev.stopPropagation();voiceHint(false);if(audio===a&&!paused)a.play().catch(()=>{});};return a;}throw e;}
- check(token);voiceHint(false);if(paused)a.pause();return a;}
+ check(token);voiceHint(false);if(paused){a.pause();return a;}
+ await voiceRolling(a,token,at);return a;}
+// play() resolving (and even 'playing') does not mean the voice is audible: Chrome first has to open an audio
+// output stream for the element, and on a cold one that took 0.8–1.5 s (measured: currentTime frozen at 0 or
+// 0.15 with paused=false and readyState 4). Meanwhile the drawing and subtitles had already started — at 4× that
+// is 3–6 s of story ahead of the voice, and the 1.1 check of test_voice_all saw a voice «stuck at the start».
+// So the scene waits until the voice clock actually moves (up to ~3 s, re-kicking play() once at 1.5 s), then draws.
+async function voiceRolling(a,token,at){const t0=performance.now();let kicked=false;
+ while(true){check(token);if(audio!==a||paused||a.paused||a.ended||a.currentTime>at+0.02)return;
+  const dt=performance.now()-t0;if(dt>3000)return;
+  if(!kicked&&dt>1500){kicked=true;try{a.pause();a.currentTime=at>0?at:0;a.playbackRate=speed;await a.play();}catch(e){if(e instanceof Cancelled)throw e;return;}}
+  await new Promise(r=>setTimeout(r,30));}}
 async function startAudio(section,token,at=0){if(!section.audio)return null;try{return await playVoice(section.audio,token,at);}catch(e){if(e instanceof Cancelled)throw e;clearAudio();noVoice=true;updateStatus();return null;}}
 function waitForNext(token){check(token);return new Promise((resolve,reject)=>{const w={token,resolve,reject};waiter=w;armAutoWait(w);});}
 function armAutoWait(w){if(!w)w=waiter;if(!continuous||!w)return;

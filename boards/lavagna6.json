@@ -40,8 +40,8 @@
         "l6-rotta"
       ],
       "narration": {
-        "en": "Late 2022, Barcelona. Around a table, a new course for Tuotempo, with a new CEO and a clear choice: the large accounts. A few weeks later the world changed again: money became expensive, and everyone was asked to tighten their belts. Over Christmas, a third plan was written: spend less, and sell better.",
-        "it": "Fine 2022, Barcellona. Attorno a un tavolo, una nuova rotta per Tuotempo, con un nuovo CEO e una scelta chiara: i grandi clienti. Poche settimane dopo il mondo cambia ancora: il denaro diventa caro, e a tutti si chiede di stringere la cinghia. Sotto Natale nasce un terzo piano: spendere meno, e vendere meglio."
+        "en": "Late 2022, Barcelona. Around a table, a new course for Tuotempo, with Miguel, the new CEO, and a clear choice: the large accounts. A few weeks later the world changed again: money became expensive, and everyone was asked to tighten their belts. Over Christmas, a third plan was written: spend less, and sell better.",
+        "it": "Fine 2022, Barcellona. Attorno a un tavolo, una nuova rotta per Tuotempo, con Miguel, il nuovo CEO, e una scelta chiara: i grandi clienti. Poche settimane dopo il mondo cambia ancora: il denaro diventa caro, e a tutti si chiede di stringere la cinghia. Sotto Natale nasce un terzo piano: spendere meno, e vendere meglio."
       },
       "cues": [
         {
@@ -49,37 +49,37 @@
           "it": "Fine 2022, Barcellona.",
           "art": "l6-rotta",
           "start": 0.0875,
-          "end": 2.15,
-          "duration": 2.0625
+          "end": 2.125,
+          "duration": 2.0375
         },
         {
-          "en": "Around a table, a new course for Tuotempo, with a new CEO and a clear choice: the large accounts.",
-          "it": "Attorno a un tavolo, una nuova rotta per Tuotempo, con un nuovo CEO e una scelta chiara: i grandi clienti.",
+          "en": "Around a table, a new course for Tuotempo, with Miguel, the new CEO, and a clear choice: the large accounts.",
+          "it": "Attorno a un tavolo, una nuova rotta per Tuotempo, con Miguel, il nuovo CEO, e una scelta chiara: i grandi clienti.",
           "art": "l6-rotta",
-          "start": 2.55,
-          "end": 9.1625,
-          "duration": 6.6125
+          "start": 2.525,
+          "end": 10.025,
+          "duration": 7.5
         },
         {
           "en": "A few weeks later the world changed again: money became expensive, and everyone was asked to tighten their belts.",
           "it": "Poche settimane dopo il mondo cambia ancora: il denaro diventa caro, e a tutti si chiede di stringere la cinghia.",
           "art": "l6-rotta",
-          "start": 9.5625,
-          "end": 16.25,
-          "duration": 6.6875
+          "start": 10.425,
+          "end": 17.2625,
+          "duration": 6.8375
         },
         {
           "en": "Over Christmas, a third plan was written: spend less, and sell better.",
           "it": "Sotto Natale nasce un terzo piano: spendere meno, e vendere meglio.",
           "art": "l6-rotta",
-          "start": 16.6625,
-          "end": 21.456,
-          "duration": 4.7935
+          "start": 17.6625,
+          "end": 22.104,
+          "duration": 4.4415
         }
       ],
       "audio": "audio/l6-rotta-en.mp3",
       "photo": null,
-      "notes": "«new guide» → «new CEO» (Don 29/11: chi è la nuova guida? Nessun nome di collaboratori). M. (vocale 26/11): riunione a Barcellona fra settembre e novembre 2022, scelta dei large accounts; poi richiesta di tagliare i costi (denaro più caro); a Natale 2022 il terzo piano con un collega (non nominato). Formulazione prudente: «Late 2022». Nessun nome (M. = «a new guide»), nessuna cifra (cifre fuori).",
+      "notes": "Lele 30/11: «Miguel, the new CEO» (prima menzione; Miguel è un’eccezione nominata come Ercole e Cem). Prima: «new guide» → «new CEO» (Don 29/11). M. (vocale 26/11): riunione a Barcellona fra settembre e novembre 2022, scelta dei large accounts; poi richiesta di tagliare i costi (denaro più caro); a Natale 2022 il terzo piano con un collega (non nominato). Formulazione prudente: «Late 2022». M. = Miguel (nominato da Lele 30/11), nessuna cifra (cifre fuori).",
       "incomplete": false
     },
     {
@@ -140,57 +140,57 @@
         "l6-voce"
       ],
       "narration": {
-        "en": "In 2023, long meetings, three people around a table: Donatello, Gef and the new CEO. Donatello: “Voice has had its day: the future is chat.” Gef: “We don't have the resources for something that big.” And the CEO: “We need new products to sell.” Make or buy? In the end, they built it at home. In 2025, years after that first robot call in the night, the voice was back.",
-        "it": "Nel 2023, riunioni lunghe, tre persone attorno a un tavolo: Donatello, Gef e il nuovo CEO. Donatello: «La voce ha i giorni contati: il futuro è la chat». Gef: «Non abbiamo le risorse per una cosa così grande». E il CEO: «Servono prodotti nuovi da vendere». Comprare o costruire? Alla fine si fa in casa. Nel 2025, anni dopo quella prima chiamata robotica nella notte, la voce è tornata."
+        "en": "In 2023, long meetings, three people around a table: Donatello, Gef and Miguel. Donatello: “Voice has had its day: the future is chat.” Gef: “We don't have the resources for something that big.” And Miguel: “We need new products to sell.” Make or buy? In the end, they built it at home. In 2025, years after that first robot call in the night, the voice was back.",
+        "it": "Nel 2023, riunioni lunghe, tre persone attorno a un tavolo: Donatello, Gef e Miguel. Donatello: «La voce ha i giorni contati: il futuro è la chat». Gef: «Non abbiamo le risorse per una cosa così grande». E Miguel: «Servono prodotti nuovi da vendere». Comprare o costruire? Alla fine si fa in casa. Nel 2025, anni dopo quella prima chiamata robotica nella notte, la voce è tornata."
       },
       "cues": [
         {
-          "en": "In 2023, long meetings, three people around a table: Donatello, Gef and the new CEO.",
-          "it": "Nel 2023, riunioni lunghe, tre persone attorno a un tavolo: Donatello, Gef e il nuovo CEO.",
+          "en": "In 2023, long meetings, three people around a table: Donatello, Gef and Miguel.",
+          "it": "Nel 2023, riunioni lunghe, tre persone attorno a un tavolo: Donatello, Gef e Miguel.",
           "art": "l6-voce",
           "start": 0.0875,
-          "end": 5.975,
-          "duration": 5.8875
+          "end": 6.0,
+          "duration": 5.9125
         },
         {
           "en": "Donatello: “Voice has had its day: the future is chat.”",
           "it": "Donatello: «La voce ha i giorni contati: il futuro è la chat».",
           "art": "l6-voce",
-          "start": 6.3875,
-          "end": 10.575,
-          "duration": 4.1875
+          "start": 6.4125,
+          "end": 10.425,
+          "duration": 4.0125
         },
         {
           "en": "Gef: “We don't have the resources for something that big.”",
           "it": "Gef: «Non abbiamo le risorse per una cosa così grande».",
           "art": "l6-voce",
-          "start": 11.2375,
-          "end": 14.6625,
-          "duration": 3.425
+          "start": 11.1,
+          "end": 14.425,
+          "duration": 3.325
         },
         {
-          "en": "And the CEO: “We need new products to sell.”",
-          "it": "E il CEO: «Servono prodotti nuovi da vendere».",
+          "en": "And Miguel: “We need new products to sell.”",
+          "it": "E Miguel: «Servono prodotti nuovi da vendere».",
           "art": "l6-voce",
-          "start": 15.4625,
-          "end": 18.325,
-          "duration": 2.8625
+          "start": 15.2,
+          "end": 18.025,
+          "duration": 2.825
         },
         {
           "en": "Make or buy? In the end, they built it at home.",
           "it": "Comprare o costruire? Alla fine si fa in casa.",
           "art": "l6-voce",
-          "start": 19.0375,
-          "end": 22.1125,
-          "duration": 3.075
+          "start": 18.7375,
+          "end": 21.6,
+          "duration": 2.8625
         },
         {
           "en": "In 2025, years after that first robot call in the night, the voice was back.",
           "it": "Nel 2025, anni dopo quella prima chiamata robotica nella notte, la voce è tornata.",
           "art": "l6-voce",
-          "start": 22.5125,
-          "end": 28.44,
-          "duration": 5.9275
+          "start": 22.0125,
+          "end": 27.864,
+          "duration": 5.8515
         }
       ],
       "audio": "audio/l6-voce-en.mp3",
@@ -200,7 +200,7 @@
         "kind": "doc",
         "disclosure": "Module cards from the Tuotempo 20 graphics (marketing, 2026); the data inside the cards is invented"
       },
-      "notes": "Don 29/11: i tre al tavolo sono Don, Gef e il nuovo CEO; in voce «the new CEO», nessun nome. M.: nel 2023 riunioni lunghe fra Gianfranco, Donatello e M.; Donatello «il Voice ha i giorni contati, il futuro è la chat», Gianfranco «non ci sono risorse», M. «servono prodotti nuovi»; make or buy → in house. Claude: decisione 2023, uscita 2025 (schede di Nicolò); nessun legame noto con Leadflow 2023. Voce: «In 2023, long meetings…» e «In 2025, years after that first robot call…» (niente «fourteen years»). Stop: schede 14 e 15 della grafica Tuotempo 20.",
+      "notes": "Lele 30/11: i tre al tavolo sono «Donatello, Gef and Miguel», e «And Miguel: …» (dopo la prima menzione in 6.1, solo «Miguel»). Prima: Don 29/11 «the new CEO». M.: nel 2023 riunioni lunghe fra Gianfranco, Donatello e M.; Donatello «il Voice ha i giorni contati, il futuro è la chat», Gianfranco «non ci sono risorse», M. «servono prodotti nuovi»; make or buy → in house. Claude: decisione 2023, uscita 2025 (schede di Nicolò); nessun legame noto con Leadflow 2023. Voce: «In 2023, long meetings…» e «In 2025, years after that first robot call…» (niente «fourteen years»). Stop: schede 14 e 15 della grafica Tuotempo 20.",
       "incomplete": false
     },
     {

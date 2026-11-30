@@ -2,272 +2,277 @@
  "voice": "en-US-EmmaMultilingualNeural",
  "rate": "+0%",
  "boundary": "WordBoundary",
- "text": "Late 2022, Barcelona. Around a table, a new course for Tuotempo, with a new CEO and a clear choice: the large accounts. A few weeks later the world changed again: money became expensive, and everyone was asked to tighten their belts. Over Christmas, a third plan was written: spend less, and sell better.",
- "spoken": "Late 2022, Barcelona. Around a table, a new course for Tuotempo, with a new CEO and a clear choice: the large accounts. A few weeks later the world changed again: money became expensive, and everyone was asked to tighten their belts. Over Christmas, a third plan was written: spend less, and sell better.",
+ "text": "Late 2022, Barcelona. Around a table, a new course for Tuotempo, with Miguel, the new CEO, and a clear choice: the large accounts. A few weeks later the world changed again: money became expensive, and everyone was asked to tighten their belts. Over Christmas, a third plan was written: spend less, and sell better.",
+ "spoken": "Late 2022, Barcelona. Around a table, a new course for Tuotempo, with Miguel, the new CEO, and a clear choice: the large accounts. A few weeks later the world changed again: money became expensive, and everyone was asked to tighten their belts. Over Christmas, a third plan was written: spend less, and sell better.",
  "words": [
   {
    "offset": 875000,
-   "duration": 2500000,
+   "duration": 2125000,
    "text": "Late"
   },
   {
-   "offset": 3500000,
+   "offset": 3125000,
    "duration": 9625000,
    "text": "2022"
   },
   {
-   "offset": 13500000,
-   "duration": 8000000,
+   "offset": 13000000,
+   "duration": 8250000,
    "text": "Barcelona"
   },
   {
-   "offset": 25500000,
-   "duration": 3500000,
+   "offset": 25250000,
+   "duration": 3375000,
    "text": "Around"
   },
   {
-   "offset": 29125000,
-   "duration": 500000,
+   "offset": 28750000,
+   "duration": 625000,
    "text": "a"
   },
   {
-   "offset": 29750000,
-   "duration": 4750000,
+   "offset": 29500000,
+   "duration": 4875000,
    "text": "table"
   },
   {
-   "offset": 36125000,
+   "offset": 36750000,
    "duration": 250000,
    "text": "a"
   },
   {
-   "offset": 36500000,
+   "offset": 37125000,
    "duration": 2250000,
    "text": "new"
   },
   {
-   "offset": 38875000,
-   "duration": 3375000,
+   "offset": 39500000,
+   "duration": 3500000,
    "text": "course"
   },
   {
-   "offset": 42375000,
-   "duration": 1375000,
+   "offset": 43125000,
+   "duration": 1500000,
    "text": "for"
   },
   {
-   "offset": 43875000,
-   "duration": 7375000,
+   "offset": 44750000,
+   "duration": 7750000,
    "text": "Tuotempo"
   },
   {
-   "offset": 54375000,
-   "duration": 1500000,
+   "offset": 55500000,
+   "duration": 1625000,
    "text": "with"
   },
   {
-   "offset": 56000000,
-   "duration": 375000,
-   "text": "a"
+   "offset": 57250000,
+   "duration": 4875000,
+   "text": "Miguel"
   },
   {
-   "offset": 56500000,
-   "duration": 2375000,
+   "offset": 64500000,
+   "duration": 875000,
+   "text": "the"
+  },
+  {
+   "offset": 65500000,
+   "duration": 2000000,
    "text": "new"
   },
   {
-   "offset": 59000000,
-   "duration": 6125000,
+   "offset": 67625000,
+   "duration": 6250000,
    "text": "CEO"
   },
   {
-   "offset": 65250000,
-   "duration": 1500000,
+   "offset": 76500000,
+   "duration": 1125000,
    "text": "and"
   },
   {
-   "offset": 66875000,
+   "offset": 77750000,
    "duration": 625000,
    "text": "a"
   },
   {
-   "offset": 67625000,
+   "offset": 78500000,
    "duration": 2875000,
    "text": "clear"
   },
   {
-   "offset": 70625000,
-   "duration": 4625000,
+   "offset": 81500000,
+   "duration": 4750000,
    "text": "choice"
   },
   {
-   "offset": 80625000,
+   "offset": 89625000,
    "duration": 1250000,
    "text": "the"
   },
   {
-   "offset": 82000000,
-   "duration": 3000000,
+   "offset": 91000000,
+   "duration": 2875000,
    "text": "large"
   },
   {
-   "offset": 85125000,
-   "duration": 6500000,
+   "offset": 94000000,
+   "duration": 6250000,
    "text": "accounts"
   },
   {
-   "offset": 95625000,
+   "offset": 104250000,
    "duration": 625000,
    "text": "A"
   },
   {
-   "offset": 96375000,
-   "duration": 2250000,
+   "offset": 105000000,
+   "duration": 2625000,
    "text": "few"
   },
   {
-   "offset": 98750000,
-   "duration": 3125000,
+   "offset": 107750000,
+   "duration": 3500000,
    "text": "weeks"
   },
   {
-   "offset": 102000000,
+   "offset": 111375000,
    "duration": 2750000,
    "text": "later"
   },
   {
-   "offset": 104875000,
-   "duration": 1125000,
+   "offset": 114250000,
+   "duration": 1000000,
    "text": "the"
   },
   {
-   "offset": 106125000,
-   "duration": 3250000,
+   "offset": 115375000,
+   "duration": 2875000,
    "text": "world"
   },
   {
-   "offset": 109500000,
-   "duration": 4000000,
+   "offset": 118375000,
+   "duration": 4125000,
    "text": "changed"
   },
   {
-   "offset": 113625000,
-   "duration": 3750000,
+   "offset": 122625000,
+   "duration": 4000000,
    "text": "again"
   },
   {
-   "offset": 123375000,
-   "duration": 2375000,
+   "offset": 132625000,
+   "duration": 2250000,
    "text": "money"
   },
   {
-   "offset": 125875000,
+   "offset": 135000000,
    "duration": 3500000,
    "text": "became"
   },
   {
-   "offset": 129500000,
-   "duration": 7500000,
+   "offset": 138625000,
+   "duration": 6875000,
    "text": "expensive"
   },
   {
-   "offset": 139875000,
-   "duration": 1250000,
+   "offset": 149875000,
+   "duration": 1125000,
    "text": "and"
   },
   {
-   "offset": 141250000,
+   "offset": 151125000,
    "duration": 4375000,
    "text": "everyone"
   },
   {
-   "offset": 145750000,
-   "duration": 1875000,
+   "offset": 155625000,
+   "duration": 1750000,
    "text": "was"
   },
   {
-   "offset": 147750000,
-   "duration": 2875000,
+   "offset": 157500000,
+   "duration": 2750000,
    "text": "asked"
   },
   {
-   "offset": 150750000,
+   "offset": 160375000,
    "duration": 750000,
    "text": "to"
   },
   {
-   "offset": 151625000,
-   "duration": 3500000,
+   "offset": 161250000,
+   "duration": 3875000,
    "text": "tighten"
   },
   {
-   "offset": 155250000,
-   "duration": 1625000,
+   "offset": 165250000,
+   "duration": 1500000,
    "text": "their"
   },
   {
-   "offset": 157000000,
-   "duration": 5500000,
+   "offset": 166875000,
+   "duration": 5750000,
    "text": "belts"
   },
   {
-   "offset": 166625000,
-   "duration": 2750000,
+   "offset": 176625000,
+   "duration": 2500000,
    "text": "Over"
   },
   {
-   "offset": 169500000,
-   "duration": 6250000,
+   "offset": 179250000,
+   "duration": 5625000,
    "text": "Christmas"
   },
   {
-   "offset": 178250000,
-   "duration": 500000,
+   "offset": 185125000,
+   "duration": 625000,
    "text": "a"
   },
   {
-   "offset": 178875000,
+   "offset": 185875000,
    "duration": 3125000,
    "text": "third"
   },
   {
-   "offset": 182125000,
-   "duration": 2750000,
+   "offset": 189125000,
+   "duration": 2625000,
    "text": "plan"
   },
   {
-   "offset": 185000000,
+   "offset": 191875000,
    "duration": 1875000,
    "text": "was"
   },
   {
-   "offset": 187000000,
-   "duration": 3875000,
+   "offset": 193875000,
+   "duration": 4000000,
    "text": "written"
   },
   {
-   "offset": 195250000,
+   "offset": 202000000,
    "duration": 3500000,
    "text": "spend"
   },
   {
-   "offset": 198875000,
-   "duration": 3250000,
+   "offset": 205625000,
+   "duration": 2875000,
    "text": "less"
   },
   {
-   "offset": 202375000,
-   "duration": 1500000,
+   "offset": 208750000,
+   "duration": 1375000,
    "text": "and"
   },
   {
-   "offset": 204000000,
+   "offset": 210250000,
    "duration": 2375000,
    "text": "sell"
   },
   {
-   "offset": 206500000,
-   "duration": 4375000,
+   "offset": 212750000,
+   "duration": 4500000,
    "text": "better"
   }
  ]
