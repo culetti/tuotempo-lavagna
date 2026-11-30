@@ -187,46 +187,46 @@
         "l5-vienna"
       ],
       "narration": {
-        "en": "The pace was so fast that, one evening, Donatello and the new manager changed planes in Vienna. They were so deep in strategy that they didn't notice their flight leaving… right in front of them. It was the last flight of the night. The strategy, at last, was crystal clear. The departures board was empty.",
-        "it": "Il ritmo era tale che una sera Donatello e il nuovo manager fanno scalo a Vienna. Sono così presi dalla strategia che non si accorgono del loro volo che parte… proprio davanti a loro. Era l’ultimo volo della notte. La strategia, finalmente, era chiarissima. Il tabellone delle partenze, vuoto."
+        "en": "The pace was so fast that, one evening, Donatello and Cem changed planes in Vienna. They were so deep in strategy that they didn't notice their flight leaving… right in front of them. It was the last flight of the night. The strategy, at last, was crystal clear. The departures board was empty.",
+        "it": "Il ritmo era tale che una sera Donatello e Cem fanno scalo a Vienna. Sono così presi dalla strategia che non si accorgono del loro volo che parte… proprio davanti a loro. Era l’ultimo volo della notte. La strategia, finalmente, era chiarissima. Il tabellone delle partenze, vuoto."
       },
       "cues": [
         {
-          "en": "The pace was so fast that, one evening, Donatello and the new manager changed planes in Vienna.",
-          "it": "Il ritmo era tale che una sera Donatello e il nuovo manager fanno scalo a Vienna.",
+          "en": "The pace was so fast that, one evening, Donatello and Cem changed planes in Vienna.",
+          "it": "Il ritmo era tale che una sera Donatello e Cem fanno scalo a Vienna.",
           "art": "l5-vienna",
           "start": 0.1,
-          "end": 5.85,
-          "duration": 5.75
+          "end": 5.0125,
+          "duration": 4.9125
         },
         {
           "en": "They were so deep in strategy that they didn't notice their flight leaving… right in front of them.",
           "it": "Sono così presi dalla strategia che non si accorgono del loro volo che parte… proprio davanti a loro.",
           "art": "l5-vienna",
-          "start": 6.275,
-          "end": 11.1,
-          "duration": 4.825
+          "start": 5.425,
+          "end": 10.3375,
+          "duration": 4.9125
         },
         {
           "en": "It was the last flight of the night.",
           "it": "Era l’ultimo volo della notte.",
           "art": "l5-vienna",
-          "start": 11.5125,
-          "end": 13.2,
+          "start": 10.75,
+          "end": 12.4375,
           "duration": 1.6875
         },
         {
           "en": "The strategy, at last, was crystal clear. The departures board was empty.",
           "it": "La strategia, finalmente, era chiarissima. Il tabellone delle partenze, vuoto.",
           "art": "l5-vienna",
-          "start": 13.6125,
-          "end": 18.624,
-          "duration": 5.0115
+          "start": 12.8625,
+          "end": 18.168,
+          "duration": 5.3055
         }
       ],
       "audio": "audio/l5-vienna-en.mp3",
       "photo": null,
-      "notes": "Feedback di Don 29/11 (approvato da Lele): erano Donatello e Gef secondo il primo vocale; corretto da Don su WhatsApp 29/11 20:48 («eravamo io e Cem»): in voce «Donatello and the new manager» (C., mai nominato; decisione Lele). Perso l’ultimo volo della notte; non hanno dormito in aeroporto (in voce non si dice dove; disegno senza i due che dormono). Polonia tolta dalla voce in attesa della conferma di Don. Don (00:09:50): di ritorno dalla Polonia, scalo a Vienna, presi dalla strategia perdono l’ultimo volo e dormono in aeroporto. In voce «two of them», nessun nome e nessun anno (Claude: da chiedere a Don; nella Gmail personale di Lele 2019–2022 non c’è traccia). Dubbio 4 ancora aperto.",
+      "notes": "Feedback di Don 29/11 (approvato da Lele): erano Donatello e Gef secondo il primo vocale; corretto da Don su WhatsApp 29/11 20:48 («eravamo io e Cem»): in voce prima «Donatello and the new manager», poi (Lele 30/11 08:05) «Donatello and Cem»: Cem nominato come eccezione, come Ercole. Perso l’ultimo volo della notte; non hanno dormito in aeroporto (in voce non si dice dove; disegno senza i due che dormono). Polonia tolta dalla voce in attesa della conferma di Don. Don (00:09:50): di ritorno dalla Polonia, scalo a Vienna, presi dalla strategia perdono l’ultimo volo e dormono in aeroporto. In voce «two of them», nessun nome e nessun anno (Claude: da chiedere a Don; nella Gmail personale di Lele 2019–2022 non c’è traccia). Dubbio 4 ancora aperto.",
       "incomplete": false
     },
     {

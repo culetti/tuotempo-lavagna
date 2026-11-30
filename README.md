@@ -87,10 +87,10 @@ Vocale di Donatello del 29/11 (gruppo «Tuotempo origins»; trascrizione in `tuo
 - 3.1: la Spagna nasce da una richiesta di informazioni di Tarragona quasi persa, recuperata da Donatello a fine giornata; niente «2009» e niente «buio» in voce; tolta la luna dal disegno.
 - 3.2: Abu Dhabi ha finanziato la crescita per anni (niente venture capital né banca); eccezione di Lele: Ercole si trasferisce là e trova l'amore. Disegno rigenerato con un cuoricino rosso; stop sulla copertina della proposta «ANH Integration / Centralization» del 9/9/2014 (dal Gmail di Lele; la data in italiano è stata tolta dall'immagine), al posto della mail «Last Notice».
 - 5.3: Messico colorato sulla mappa e «tried its luck in Mexico too» in voce.
-- 5.4: «Donatello and the new manager» (Don 29/11 sera: era con C., il manager arrivato dalla Turchia, mai nominato; prima «Donatello and Gef»), niente Polonia né anno (in attesa di Don) e niente notte in aeroporto; tolti i due che dormono dal disegno.
+- 5.4: «Donatello and Cem» (Don 29/11 sera: era con Cem, il manager arrivato dalla Turchia; prima «Donatello and Gef», poi «the new manager»; Lele 30/11: Cem nominato come eccezione, come Ercole), niente Polonia né anno (in attesa di Don) e niente notte in aeroporto; tolti i due che dormono dal disegno.
 - 6.1 / 6.3: «the new guide» → «the new CEO»; nella 6.3 i tre al tavolo sono detti esplicitamente.
 - Carosello: accanto alla scheda il nome del modulo è scritto grande a pennarello, l'anno più piccolo sotto (prima l'anno era enorme e il nome si leggeva solo nella scheda).
-- Pronuncia (solo per la voce, `tools/voice.py`): Ercole → "Airkolay", GIPO → "Jeepo", Ianiro → "Yaneero".
+- Pronuncia (solo per la voce, `tools/voice.py`): Ercole → "Airkolay", GIPO → "Jeepo", Ianiro → "Yaneero", Cem → "Jem" (pronuncia turca).
 
 ## Correggere scene e aggiungere voce
 La fonte modificabile sono i file in **boards/** (vedi sopra), non l'HTML generato; qui sotto «scenes.json» indica quei file. `sections` contiene testi, sottotitoli EN/IT, durate, assegnazioni ai disegni, foto e audio. `art` contiene asset e percorsi del pennarello. Il player non legge JSON esterni all'apertura per evitare i blocchi `file://` dei browser.
