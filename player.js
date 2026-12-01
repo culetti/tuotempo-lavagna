@@ -113,7 +113,7 @@ function revealTo(o,progress){o.shown=true;const m=o.mask.getContext('2d');m.str
  while(o.si<o.segments.length){const s=o.segments[o.si];if(s.start>target)break;const f=Math.min(1,(target-s.start)/s.len);const p=[s.a[0]+(s.b[0]-s.a[0])*f,s.a[1]+(s.b[1]-s.a[1])*f];m.beginPath();m.moveTo(...s.a);m.lineTo(...p);m.stroke();point=p;if(f>=1)o.si++;else break;}
  if(progress>=1){m.fillStyle='#000';m.fillRect(0,0,o.w,o.h);}o.progress=progress;o.dirty=true;if(point)hand={x:o.x+point[0]*o.scale,y:o.y+point[1]*o.scale};
 }
-function clearAudio(){if(audio){try{audio.pause();}catch(e){}audio=null;}voiceHint(false);stopPhotoVideo();}
+function clearAudio(){if(audio){try{audio.pause();}catch(e){}audio=null;}voiceHint(false);stopPhotoVideo();if(!paused)musicApply(280);}
 // Photo stops with photo.video: the still is shown for photo.videoDelay seconds, then the clip plays in the same frame,
 // with its own sound; at the end it stays on its last frame. R, ←, →, Space (leaving the stop) stop it.
 let photoVideo=null,photoSeq=0;const clipEls={};
@@ -149,15 +149,19 @@ async function playPhotoVideo(ph,token){const seq=++photoSeq;clipPending=true;tr
 const CAR={period:1600,enter:380,exit:330,write:520,lastHold:2400,zoom:2600,tail:500};
 let car=null;
 const carTotal=c=>(c.items.length-1)*CAR.period+CAR.enter+CAR.lastHold+CAR.zoom+CAR.tail;
-// Closing music (Lele 1/12/2026: «El Bimbo», Jean-Marc Dompierre): starts with the module carousel, which comes after
-// the 6.5 voice has ended, so nothing to duck under; low level (MUSIC_VOL), 2 s fade-in, follows pause/resume,
-// 2.5 s fade-out when the closing grid stop is left, stops at once on R/seek/scene change.
-const MUSIC_VOL=0.45;let musicEl=null,musicFadeT=null;
+// Closing music (Lele 1/12/2026: «El Bimbo», Jean-Marc Dompierre): starts with the module carousel (after the 6.5 voice).
+// Lele 1/12 later: raise the level so the music is clearly heard when there is no voice (MUSIC_VOL); a light duck
+// (MUSIC_DUCK) only while the narration is actually playing. 2 s fade-in, follows pause/resume, 2.5 s fade-out when
+// the closing grid stop is left, stops at once on R/seek/scene change.
+const MUSIC_VOL=0.9,MUSIC_DUCK=0.32;let musicEl=null,musicFadeT=null;
 function musicFade(to,ms,then){const m=musicEl;if(!m)return;clearInterval(musicFadeT);const from=m.volume,t0=performance.now();
  musicFadeT=setInterval(()=>{const k=Math.min(1,(performance.now()-t0)/ms);m.volume=Math.max(0,Math.min(1,from+(to-from)*k));if(k>=1){clearInterval(musicFadeT);musicFadeT=null;if(then)then();}},40);}
+function voiceIsOn(){return !!(audio&&!audio.paused&&!audio.ended&&!audio.muted);}
+function musicLevel(){return voiceIsOn()?MUSIC_DUCK:MUSIC_VOL;}
+function musicApply(ms){if(!musicEl||musicEl.paused)return;musicFade(musicLevel(),ms||280);}
 function musicStart(src){if(!src)return;const m=music();if(m.getAttribute('src')!==src){m.src=src;m.load();}
  try{m.currentTime=0;}catch(e){}m.volume=0;m.muted=false;m.playbackRate=speed;m.defaultPlaybackRate=speed;
- const p=m.play();if(p&&p.catch)p.catch(()=>{});musicFade(MUSIC_VOL,2000);}
+ const p=m.play();if(p&&p.catch)p.catch(()=>{});musicFade(musicLevel(),2000);}
 function musicStop(fadeMs){const m=musicEl;if(!m||m.paused)return;if(fadeMs)musicFade(0,fadeMs,()=>{try{m.pause();}catch(e){}});else{clearInterval(musicFadeT);try{m.pause();}catch(e){}m.volume=0;}}
 function carouselOff(fade){const ov=$('carousel');if(!ov)return;car=null;if(!ov.classList.contains('on'))return;
  if(fade){ov.classList.add('fade');setTimeout(()=>{if(!car)ov.classList.remove('on','fade');},520);}else ov.classList.remove('on','fade');}
@@ -216,7 +220,9 @@ async function playCarousel(c,token){check(token);const ov=$('carousel');const e
 // and the old players piled up; if a play() was refused the scene went on silently («no voice»). Now a refused
 // play() shows «Click for sound» instead of failing silently.
 let voiceEl=null;
-function voice(){if(!voiceEl){voiceEl=document.createElement('audio');voiceEl.preload='auto';voiceEl.setAttribute('playsinline','');voiceEl.id='voice';}return voiceEl;}
+function voice(){if(!voiceEl){voiceEl=document.createElement('audio');voiceEl.preload='auto';voiceEl.setAttribute('playsinline','');voiceEl.id='voice';
+ ['playing','play'].forEach(ev=>voiceEl.addEventListener(ev,()=>musicApply(250)));
+ ['ended','pause'].forEach(ev=>voiceEl.addEventListener(ev,()=>{if(!paused)musicApply(280);}));}return voiceEl;}
 function music(){if(!musicEl){musicEl=document.createElement('audio');musicEl.preload='auto';musicEl.setAttribute('playsinline','');musicEl.id='music';document.body.append(musicEl);}return musicEl;}
 function unlockOne(el,src){if(!el||el._unlocked)return;el._unlocked=true;if(el.getAttribute('src')&&!el.paused)return;
  if(!el.getAttribute('src')&&src)el.src=src;el.muted=true;let pr;try{pr=el.play();}catch(e){}try{el.pause();}catch(e){}el.muted=false;if(pr&&pr.catch)pr.catch(()=>{});}
@@ -601,7 +607,7 @@ function canPause(){if(['loading','ready','error','ended'].includes(phase))retur
 function setPaused(on){paused=on;document.body.dataset.paused=on?'1':'';$('frame').classList.toggle('paused',on);const b=$('playBtn');if(b){b.textContent=on?'▶ Resume':'❚❚ Pause';b.title=(on?'Resume':'Pause')+' · Space or click on the board';}
  if(on){if(audio)audio.pause();if(photoVideo)photoVideo.pause();if(musicEl&&!musicEl.paused){musicEl.pause();musicEl._held=true;}updateStatus();uiPoke(true);}else{updateStatus();uiPoke(true);}}
 function pause(){if(paused||!canPause())return false;setPaused(true);return true;}
-function resume(){if(!paused)return false;setPaused(false);if(musicEl&&musicEl._held){musicEl._held=false;musicEl.play().catch(()=>{});}if(audio&&!audio.ended)audio.play().catch(()=>{});if(photoVideo&&!photoVideo.ended)photoVideo.play().catch(()=>{});return true;}
+function resume(){if(!paused)return false;setPaused(false);if(musicEl&&musicEl._held){musicEl._held=false;musicEl.play().catch(()=>{});musicApply(200);}if(audio&&!audio.ended)audio.play().catch(()=>{});if(photoVideo&&!photoVideo.ended)photoVideo.play().catch(()=>{});return true;}
 function togglePause(){if(paused)return resume();return pause();}
 // Space / click on the board: start, resume, pause, or continue from a stop.
 function press(){if(phase==='loading')return;if(paused){resume();return;}if(phase==='ready'){startFromReady();return;}if(continuous){pause();return;}if(waiter&&!clipBusy()){next();return;}if(!pause()&&waiter)next();}
