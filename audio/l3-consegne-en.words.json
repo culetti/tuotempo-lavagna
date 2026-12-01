@@ -2,168 +2,148 @@
  "voice": "en-US-EmmaMultilingualNeural",
  "rate": "+0%",
  "boundary": "WordBoundary",
- "text": "In 2015, one of the two lunch-break friends from Cezanne took the customers in hand. Gef took the baton, and the customers had a new point of reference. A handover between old friends.",
- "spoken": "In 2015, one of the two lunch-break friends from Cezanne took the customers in hand. Jeff took the baton, and the customers had a new point of reference. A handover between old friends.",
+ "text": "In 2015, Gef, one of the founders, took on a central role in the company. He took the customers in hand, and they had a new point of reference.",
+ "spoken": "In 2015, Jeff, one of the founders, took on a central role in the company. He took the customers in hand, and they had a new point of reference.",
  "words": [
   {
    "offset": 1000000,
-   "duration": 13875000,
+   "duration": 13125000,
    "text": "In 2015"
   },
   {
-   "offset": 17750000,
-   "duration": 1500000,
+   "offset": 15875000,
+   "duration": 4125000,
+   "text": "Gef"
+  },
+  {
+   "offset": 21750000,
+   "duration": 1875000,
    "text": "one"
   },
   {
-   "offset": 19375000,
+   "offset": 23750000,
    "duration": 750000,
    "text": "of"
   },
   {
-   "offset": 20250000,
-   "duration": 875000,
-   "text": "the"
-  },
-  {
-   "offset": 21250000,
-   "duration": 2375000,
-   "text": "two"
-  },
-  {
-   "offset": 23750000,
-   "duration": 5375000,
-   "text": "lunch-break"
-  },
-  {
-   "offset": 29250000,
-   "duration": 3625000,
-   "text": "friends"
-  },
-  {
-   "offset": 33000000,
-   "duration": 2125000,
-   "text": "from"
-  },
-  {
-   "offset": 35250000,
-   "duration": 5375000,
-   "text": "Cezanne"
-  },
-  {
-   "offset": 40750000,
-   "duration": 2000000,
-   "text": "took"
-  },
-  {
-   "offset": 42875000,
+   "offset": 24625000,
    "duration": 1000000,
    "text": "the"
   },
   {
-   "offset": 44000000,
-   "duration": 5875000,
+   "offset": 25750000,
+   "duration": 6000000,
+   "text": "founders"
+  },
+  {
+   "offset": 34125000,
+   "duration": 2125000,
+   "text": "took"
+  },
+  {
+   "offset": 36375000,
+   "duration": 1125000,
+   "text": "on"
+  },
+  {
+   "offset": 37625000,
+   "duration": 625000,
+   "text": "a"
+  },
+  {
+   "offset": 38375000,
+   "duration": 4500000,
+   "text": "central"
+  },
+  {
+   "offset": 43000000,
+   "duration": 2500000,
+   "text": "role"
+  },
+  {
+   "offset": 45625000,
+   "duration": 875000,
+   "text": "in"
+  },
+  {
+   "offset": 46625000,
+   "duration": 750000,
+   "text": "the"
+  },
+  {
+   "offset": 47500000,
+   "duration": 5625000,
+   "text": "company"
+  },
+  {
+   "offset": 57375000,
+   "duration": 1250000,
+   "text": "He"
+  },
+  {
+   "offset": 58750000,
+   "duration": 2125000,
+   "text": "took"
+  },
+  {
+   "offset": 61000000,
+   "duration": 1000000,
+   "text": "the"
+  },
+  {
+   "offset": 62125000,
+   "duration": 5750000,
    "text": "customers"
   },
   {
-   "offset": 50000000,
+   "offset": 68000000,
    "duration": 1000000,
    "text": "in"
   },
   {
-   "offset": 51125000,
-   "duration": 5000000,
+   "offset": 69125000,
+   "duration": 4125000,
    "text": "hand"
   },
   {
-   "offset": 60125000,
-   "duration": 2500000,
-   "text": "Gef"
-  },
-  {
-   "offset": 62750000,
-   "duration": 2125000,
-   "text": "took"
-  },
-  {
-   "offset": 65000000,
-   "duration": 1000000,
-   "text": "the"
-  },
-  {
-   "offset": 66125000,
-   "duration": 4750000,
-   "text": "baton"
-  },
-  {
-   "offset": 73250000,
-   "duration": 1125000,
+   "offset": 76375000,
+   "duration": 875000,
    "text": "and"
   },
   {
-   "offset": 74500000,
-   "duration": 1000000,
-   "text": "the"
+   "offset": 77375000,
+   "duration": 1125000,
+   "text": "they"
   },
   {
-   "offset": 75625000,
-   "duration": 6250000,
-   "text": "customers"
-  },
-  {
-   "offset": 82000000,
-   "duration": 1625000,
+   "offset": 78625000,
+   "duration": 1750000,
    "text": "had"
   },
   {
-   "offset": 83750000,
-   "duration": 375000,
+   "offset": 80500000,
+   "duration": 250000,
    "text": "a"
   },
   {
-   "offset": 84250000,
+   "offset": 80875000,
    "duration": 2000000,
    "text": "new"
   },
   {
-   "offset": 86375000,
-   "duration": 3000000,
+   "offset": 83000000,
+   "duration": 2875000,
    "text": "point"
   },
   {
-   "offset": 89500000,
+   "offset": 86000000,
    "duration": 1125000,
    "text": "of"
   },
   {
-   "offset": 90750000,
-   "duration": 6875000,
+   "offset": 87250000,
+   "duration": 7125000,
    "text": "reference"
-  },
-  {
-   "offset": 101625000,
-   "duration": 500000,
-   "text": "A"
-  },
-  {
-   "offset": 102250000,
-   "duration": 6125000,
-   "text": "handover"
-  },
-  {
-   "offset": 108500000,
-   "duration": 3750000,
-   "text": "between"
-  },
-  {
-   "offset": 112375000,
-   "duration": 2250000,
-   "text": "old"
-  },
-  {
-   "offset": 114750000,
-   "duration": 6250000,
-   "text": "friends"
   }
  ]
 }

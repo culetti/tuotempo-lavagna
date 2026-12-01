@@ -20,6 +20,7 @@ for s in d['sections']:
  if s['audio'] and not s['audio'].startswith(('data:','http')):s['audio']=uri(s['audio'])
  if s['photo'] and s['photo'].get('carousel'):
   c=s['photo']['carousel'];c['grid']['src']=uri(c['grid']['src'])
+  if c.get('music') and not str(c['music']).startswith(('data:','http')):c['music']=uri(c['music'])
   for it in c['items']:it['src']=uri(it['src'])
 text=(P/'player.template.html').read_text().replace('__DATA__',json.dumps(d,ensure_ascii=False).replace('</','<\\/')).replace('__PLAYER__',(P/'player.js').read_text()).replace('__HAND_FONT__',uri('assets/PatrickHand-Regular.ttf')).replace('__TITLE_FONT__',uri('assets/Caveat-VariableFont_wght.ttf'))
 (P/'index.html').write_text(text,encoding='utf8')

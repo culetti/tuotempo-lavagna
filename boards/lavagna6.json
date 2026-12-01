@@ -463,14 +463,15 @@
           },
           "title": "Twenty years of modules",
           "color": "#cc1f63",
-          "note": "Module cards from the Tuotempo 20 graphics (marketing, 2026) · the data inside the cards is invented"
+          "note": "Module cards from the Tuotempo 20 graphics (marketing, 2026) · the data inside the cards is invented",
+          "music": "assets/audio/el-bimbo.mp3"
         },
         "src": "assets/l6-griglia.jpg",
         "caption": "Twenty years of modules · from the Agenda to Claim Hub",
         "kind": "doc",
         "disclosure": "The full grid of the Tuotempo 20 graphics (marketing, 2026); the data inside the cards is invented"
       },
-      "notes": "Chiusura proposta da M.: successo di Voice e Chat AI e crescita dei profili Marketplace in Spagna e Italia nel 2026; Claim Hub (Lele 24/11) nella griglia. «twenty years ago» invece di un anno (regola: nascita «tra il 2005 e il 2006»; dubbio Agenda 2006 ancora aperto). Stop: carosello dei moduli, poi la griglia_bento. Anni del carosello (Claude/Lele): Voice e Chat 2025 (uscita; decisione 2023), Noa Notes 2024 (prodotto; spinta 2025 in voce), Marketplace 2018–19 (nascita; scommessa 2025 in voce). Restano aperti: Online payment 2013 vs fine 2012 per Don; Agenda 2006 vs «tra il 2005 e il 2006».",
+      "notes": "Chiusura proposta da M.: successo di Voice e Chat AI e crescita dei profili Marketplace in Spagna e Italia nel 2026; Claim Hub (Lele 24/11) nella griglia. «twenty years ago» invece di un anno (regola: nascita «tra il 2005 e il 2006»; dubbio Agenda 2006 ancora aperto). Stop: carosello dei moduli, poi la griglia_bento. Anni del carosello (Claude/Lele): Voice e Chat 2025 (uscita; decisione 2023), Noa Notes 2024 (prodotto; spinta 2025 in voce), Marketplace 2018–19 (nascita; scommessa 2025 in voce). Restano aperti: Online payment 2013 vs fine 2012 per Don; Agenda 2006 vs «tra il 2005 e il 2006». Lele 1/12/2026: musica di chiusura «El Bimbo» (Jean-Marc Dompierre) dall’inizio del carosello, a volume basso con fade-in e fade-out (assets/audio/el-bimbo.mp3, 70 s mono 64 kbps).",
       "incomplete": false
     }
   ],

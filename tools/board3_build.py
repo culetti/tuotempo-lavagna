@@ -62,7 +62,7 @@ sectnotes={
  'l3-cravatte':'Master §3 (giacca e cravatta nel deserto: RICORDO; c’erano Lele e Don: CERTO, Lele 11/11; inizio ad Abu Dhabi a dicembre 2008) e §6 momento 11. In voce “one winter” invece di “one January”, per non stonare con la foto di dicembre. Stop: foto vera di Don nel deserto, EXIF 12/12/2008 (album Google Foto), confermata Abu Dhabi da Lele (Sync 18/11); didascalia prudente senza luogo.',
  'l3-sanitas':'Master §3 “Sanitas” e §6 momento 12. Il trucco del terminale col timer è RICORDO; la ppt del 20/07/2011 (allegato “tuOtempO_Sanita_Perfromance.ppt”, mail di Don) mostra 70 secondi senza cache e 5 con cache. Stop: due slide originali.',
  'l3-firma':'Master §3 (firme “BOLOGNA | BARCELONA | LYON | ABU DHABI” 2014–2018; a Lione e a Barcellona di fatto una persona; Bologna = la sala di via Ugo Bassi) e §6 momento 13. Stop: mail del 09/09/2014 con la firma, nome e recapiti coperti.',
- 'l3-consegne':'Master §3 “Verso il 2016” e §6 momento 15: casella attivata il 22–23/09/2015, firma “Customer Services Director”. Mostrato solo come passaggio di consegne, senza dire che era uscito e rientrato (deciso da Lele 18/11). Le tre demo di Milano (momento 14) vanno nella Lavagna 4.',
+ 'l3-consegne':'Master §3 “Verso il 2016” e §6 momento 15: casella attivata il 22–23/09/2015, firma “Customer Services Director”. Lele 1/12/2026: togliere il gancio «pausa pranzo in Cezanne»; il messaggio è che Gef, uno dei fondatori, in quel momento assume un ruolo centrale. Mostrato solo come passaggio di consegne, senza dire che era uscito e rientrato (deciso da Lele 18/11). Le tre demo di Milano (momento 14) vanno nella Lavagna 4.',
 }
 sections=[]
 for sec in T:

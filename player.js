@@ -149,6 +149,16 @@ async function playPhotoVideo(ph,token){const seq=++photoSeq;clipPending=true;tr
 const CAR={period:1600,enter:380,exit:330,write:520,lastHold:2400,zoom:2600,tail:500};
 let car=null;
 const carTotal=c=>(c.items.length-1)*CAR.period+CAR.enter+CAR.lastHold+CAR.zoom+CAR.tail;
+// Closing music (Lele 1/12/2026: «El Bimbo», Jean-Marc Dompierre): starts with the module carousel, which comes after
+// the 6.5 voice has ended, so nothing to duck under; low level (MUSIC_VOL), 2 s fade-in, follows pause/resume,
+// 2.5 s fade-out when the closing grid stop is left, stops at once on R/seek/scene change.
+const MUSIC_VOL=0.45;let musicEl=null,musicFadeT=null;
+function musicFade(to,ms,then){const m=musicEl;if(!m)return;clearInterval(musicFadeT);const from=m.volume,t0=performance.now();
+ musicFadeT=setInterval(()=>{const k=Math.min(1,(performance.now()-t0)/ms);m.volume=Math.max(0,Math.min(1,from+(to-from)*k));if(k>=1){clearInterval(musicFadeT);musicFadeT=null;if(then)then();}},40);}
+function musicStart(src){if(!src)return;const m=music();if(m.getAttribute('src')!==src){m.src=src;m.load();}
+ try{m.currentTime=0;}catch(e){}m.volume=0;m.muted=false;m.playbackRate=speed;m.defaultPlaybackRate=speed;
+ const p=m.play();if(p&&p.catch)p.catch(()=>{});musicFade(MUSIC_VOL,2000);}
+function musicStop(fadeMs){const m=musicEl;if(!m||m.paused)return;if(fadeMs)musicFade(0,fadeMs,()=>{try{m.pause();}catch(e){}});else{clearInterval(musicFadeT);try{m.pause();}catch(e){}m.volume=0;}}
 function carouselOff(fade){const ov=$('carousel');if(!ov)return;car=null;if(!ov.classList.contains('on'))return;
  if(fade){ov.classList.add('fade');setTimeout(()=>{if(!car)ov.classList.remove('on','fade');},520);}else ov.classList.remove('on','fade');}
 function carouselBuild(c){const ov=$('carousel');ov.replaceChildren();ov.classList.remove('fade');const mk=(tag,cls,parent=ov)=>{const e=document.createElement(tag);if(cls)e.className=cls;parent.append(e);return e;};
@@ -195,7 +205,7 @@ function carFrame(c,els,ms){const ov=$('carousel'),FW=ov.clientWidth||1920,FH=ov
  else els.grid.style.display='none';}
 async function playCarousel(c,token){check(token);const ov=$('carousel');const els=carouselBuild(c);
  await Promise.all([els.grid,...els.cards].map(im=>im.decode?im.decode().catch(()=>{}):null));check(token);
- const total=carTotal(c);car={ms:0,skip:false,total};ov.classList.add('on');setPhase('carousel');carFrame(c,els,0);
+ const total=carTotal(c);car={ms:0,skip:false,total};ov.classList.add('on');setPhase('carousel');carFrame(c,els,0);musicStart(c.music);
  await new Promise((res,rej)=>{let last=null;const tick=now=>{if(token!==runToken||!car)return rej(new Cancelled());
   if(car.skip){car.skip=false;car.ms=Math.max(car.ms,total-CAR.tail);}
   if(paused){last=now;requestAnimationFrame(tick);return;}if(last!==null)car.ms+=Math.min(100,Math.max(0,now-last))*speed;last=now;
@@ -207,9 +217,11 @@ async function playCarousel(c,token){check(token);const ov=$('carousel');const e
 // play() shows «Click for sound» instead of failing silently.
 let voiceEl=null;
 function voice(){if(!voiceEl){voiceEl=document.createElement('audio');voiceEl.preload='auto';voiceEl.setAttribute('playsinline','');voiceEl.id='voice';}return voiceEl;}
-function unlockVoice(){const v=voice();if(v._unlocked)return;v._unlocked=true;if(v.getAttribute('src')&&!v.paused)return;
- if(!v.getAttribute('src')){const first=(DATA.sections.find(x=>x.audio)||{}).audio;if(first)v.src=first;}
- v.muted=true;let pr;try{pr=v.play();}catch(e){}try{v.pause();}catch(e){}v.muted=false;if(pr&&pr.catch)pr.catch(()=>{});}
+function music(){if(!musicEl){musicEl=document.createElement('audio');musicEl.preload='auto';musicEl.setAttribute('playsinline','');musicEl.id='music';document.body.append(musicEl);}return musicEl;}
+function unlockOne(el,src){if(!el||el._unlocked)return;el._unlocked=true;if(el.getAttribute('src')&&!el.paused)return;
+ if(!el.getAttribute('src')&&src)el.src=src;el.muted=true;let pr;try{pr=el.play();}catch(e){}try{el.pause();}catch(e){}el.muted=false;if(pr&&pr.catch)pr.catch(()=>{});}
+function unlockVoice(){const first=(DATA.sections.find(x=>x.audio)||{}).audio;unlockOne(voice(),first);
+ const mus=((DATA.sections.find(x=>x.photo&&x.photo.carousel)||{}).photo||{}).carousel||{};unlockOne(music(),mus.music);}
 ['pointerdown','keydown','touchend'].forEach(ev=>document.addEventListener(ev,unlockVoice,{capture:true}));
 function voiceHint(on){const h=$('voiceHint');if(!h)return;h.classList.toggle('on',!!on);}
 async function playVoice(src,token,at=0){const a=voice();try{a.pause();}catch(e){}
@@ -253,7 +265,7 @@ async function showPhoto(section,token){check(token);stage='stop';clearAudio();s
  if(ph.src){const img=document.createElement('img');img.src=ph.src;img.alt=ph.caption;$('photoContent').append(img);}else{const box=document.createElement('div');box.className='missing';const strong=document.createElement('strong');strong.textContent=ph.display;const span=document.createElement('span');span.textContent=ph.disclosure;box.append(strong,span);$('photoContent').append(box);}
  $('caption').textContent=ph.caption;$('disclosure').textContent=ph.disclosure||'';$('photo').classList.add('on');setPhase('photo');if(ph.carousel)carouselOff(true);if(ph.video)playPhotoVideo(ph,token);
  if(ph.intro){const introCue={en:ph.intro.en,it:ph.intro.it};showSubtitleAt(introCue,0);if(ph.introAudio){try{await playVoice(ph.introAudio,token);}catch(e){if(e instanceof Cancelled)throw e;clearAudio();}if(audio&&Number.isFinite(audio.duration)){const left=Math.max(0,(audio.duration-audio.currentTime)*1000);if(left>80)await tween(left,t=>{const p=audio&&Number.isFinite(audio.duration)&&audio.duration>0?audio.currentTime/audio.duration:t;showSubtitleAt(introCue,p);},token);}clearAudio();}}
- await waitForNext(token);check(token);stopPhotoVideo();$('photo').classList.remove('on');subtitle(null);
+ await waitForNext(token);check(token);stopPhotoVideo();if(ph.carousel)musicStop(2500);$('photo').classList.remove('on');subtitle(null);
 }
 // Pure time-based filter: remembered alternatives, not a claimed historical order.
 function nameFilterFrame(section,seconds){
@@ -339,7 +351,7 @@ function drawClosing(){if(closing<=0)return;const T=timeline(),x0=T[0].x0,x1=T[0
 async function closingShot(token){if(BOARDS.length<2)return;await tween(900,()=>{},token);const T=timeline(),x0=Math.min(...BOARDS.map(b=>b.region.x)),x1=Math.max(...BOARDS.map(b=>b.region.x+b.region.w)),y0=Math.min(...BOARDS.map(b=>b.region.y)),y1=Math.max(...T.map(t=>t.y))+420;await moveCamera({cx:(x0+x1)/2,cy:(y0+y1)/2,w:Math.max(x1-x0+360,(y1-y0+240)*16/9)},token,3200);setPhase('final');
  await tween(3600,t=>{closing=t;const tip=T[0].x0+(T[0].x1-T[0].x0)*t;let cur=T[0];for(const s of T)if(s.a<=tip)cur=s;hand={x:Math.min(tip,cur.e),y:cur.y};},token);hand=null;render();}
 async function finale(board,token,last){stage='finale';subtitle(null);$('chapter').textContent='';const r=board.region;await moveCamera({cx:r.x+r.w/2,cy:r.y+r.h/2,w:Math.max(r.w+220,(r.h+180)*16/9)},token,1100);setPhase('final');const [yx,yy]=board.final.yearsAt;await tween(1300,t=>{finals[board.id]=t;finalProgress=t;const p=board.final.circle;if(t<.65){const a=-Math.PI/2+t/.65*Math.PI*2;hand={x:p.x+Math.cos(a)*p.rx,y:p.y+Math.sin(a)*p.ry};}else hand={x:yx+(t-.65)/.35*340,y:yy-20};},token);hand=null;render();if(last){await closingShot(token);setPhase('ended');$('progress').style.width='100%';}else{setPhase('boardEnd');await waitForNext(token);check(token);}}
-function cancel(){runToken++;if(waiter){waiter.reject(new Cancelled());waiter=null;}clearAudio();hand=null;}
+function cancel(){runToken++;musicStop(0);if(waiter){waiter.reject(new Cancelled());waiter=null;}clearAudio();hand=null;}
 // Timeline of the talk (or of the single board): one segment per section, voice time only.
 let stage='idle',curIdx=0;
 const FLAT=[];BOARDS.forEach((b,bi)=>b.sections.forEach(id=>{const sec=DATA.sections.find(x=>x.id===id);if(sec)FLAT.push({sec,bi})}));
@@ -521,7 +533,7 @@ function skipForward(){if(phase==='loading')return;if(car){car.skip=true;if(paus
 function skipBack(){if(phase==='loading')return;if(phase==='ready'){startFromReady();return;}const f=FLAT[curIdx];if(!f)return;if(car&&car.ms>1500){run({from:curIdx,stop:true});return;}const into=position()-f.start;
  if(stage==='section'&&into>2)run({from:curIdx});else if(stage==='stop'||stage==='finale')run({from:curIdx});else run({from:Math.max(0,curIdx-1)});}
 const SPEEDS=[1,2,4];
-function setSpeed(v){speed=v;if(audio)audio.playbackRate=v;if(photoVideo)photoVideo.playbackRate=v;const b=$('speedBadge');if(b){b.textContent=v+'×';b.style.display=v===1?'none':'block';}const sb=$('speedBtn');if(sb)sb.textContent='Speed '+v+'×';}
+function setSpeed(v){speed=v;if(audio)audio.playbackRate=v;if(photoVideo)photoVideo.playbackRate=v;if(musicEl)musicEl.playbackRate=v;const b=$('speedBadge');if(b){b.textContent=v+'×';b.style.display=v===1?'none':'block';}const sb=$('speedBtn');if(sb)sb.textContent='Speed '+v+'×';}
 function speedStep(d){const i=SPEEDS.indexOf(speed);const n=i<0?(d>0?SPEEDS.find(x=>x>speed)||4:[...SPEEDS].reverse().find(x=>x<speed)||1):SPEEDS[Math.max(0,Math.min(SPEEDS.length-1,i+d))];setSpeed(n);}
 // Controls (seek bar, buttons) and cursor: in 'auto' mode they appear as soon as the pointer moves and fade out
 // after 2 s without movement (never while the pointer is over them or the bar is being dragged); the cursor hides with them.
@@ -587,9 +599,9 @@ let paused=false,clipPending=false,noVoice=false;
 const clipBusy=()=>clipPending||(photoVideo&&!photoVideo.ended);
 function canPause(){if(['loading','ready','error','ended'].includes(phase))return false;if(continuous)return true;if(['boardEnd','name','pause'].includes(phase))return false;if(waiter)return !!clipBusy();return true;}
 function setPaused(on){paused=on;document.body.dataset.paused=on?'1':'';$('frame').classList.toggle('paused',on);const b=$('playBtn');if(b){b.textContent=on?'▶ Resume':'❚❚ Pause';b.title=(on?'Resume':'Pause')+' · Space or click on the board';}
- if(on){if(audio)audio.pause();if(photoVideo)photoVideo.pause();updateStatus();uiPoke(true);}else{updateStatus();uiPoke(true);}}
+ if(on){if(audio)audio.pause();if(photoVideo)photoVideo.pause();if(musicEl&&!musicEl.paused){musicEl.pause();musicEl._held=true;}updateStatus();uiPoke(true);}else{updateStatus();uiPoke(true);}}
 function pause(){if(paused||!canPause())return false;setPaused(true);return true;}
-function resume(){if(!paused)return false;setPaused(false);if(audio&&!audio.ended)audio.play().catch(()=>{});if(photoVideo&&!photoVideo.ended)photoVideo.play().catch(()=>{});return true;}
+function resume(){if(!paused)return false;setPaused(false);if(musicEl&&musicEl._held){musicEl._held=false;musicEl.play().catch(()=>{});}if(audio&&!audio.ended)audio.play().catch(()=>{});if(photoVideo&&!photoVideo.ended)photoVideo.play().catch(()=>{});return true;}
 function togglePause(){if(paused)return resume();return pause();}
 // Space / click on the board: start, resume, pause, or continue from a stop.
 function press(){if(phase==='loading')return;if(paused){resume();return;}if(phase==='ready'){startFromReady();return;}if(continuous){pause();return;}if(waiter&&!clipBusy()){next();return;}if(!pause()&&waiter)next();}
@@ -623,5 +635,5 @@ function previewMano(opts){
  return {ok:true,progress:o.progress,hand,breaks:(o.breaks||[]).length,total:o.total};
 }
 // Read-only diagnostics for local verification; no network, telemetry or external API.
-window.Whiteboard={getState:()=>({status:$('status').textContent,hint:$('startHint').classList.contains('on')?$('startHint').textContent:null,pending:pendingStart&&pendingStart.t,waiting:!!waiter,phase,lang,section:currentSection?.id,cue:currentCue?.en,token:runToken,shown:Object.keys(objects).filter(k=>objects[k].shown),cam:{...cam},nameFilter:nameGag?{...nameGag.frame}:null,finalProgress,finals:{...finals},board:currentSection?boardOf(currentSection.id).id:null,speed,stage,curIdx,pos:position(),total:TOTAL,audioTime:audio?audio.currentTime:null,audioRate:audio?audio.playbackRate:null,paused,continuous,clipTime:photoVideo?photoVideo.currentTime:null,clipPaused:photoVideo?photoVideo.paused:null,carousel:car?{ms:Math.round(car.ms),total:car.total}:null,progress:Object.fromEntries(Object.entries(objects).filter(([k,o])=>o.shown).map(([k,o])=>[k,o.progress]))}),next,press,pause,resume,shareLink,share,restart:run,toggleLanguage,seekTo,skipForward,skipBack ,setSpeed,setContinuous,previewMano};
+window.Whiteboard={getState:()=>({status:$('status').textContent,hint:$('startHint').classList.contains('on')?$('startHint').textContent:null,pending:pendingStart&&pendingStart.t,waiting:!!waiter,phase,lang,section:currentSection?.id,cue:currentCue?.en,token:runToken,shown:Object.keys(objects).filter(k=>objects[k].shown),cam:{...cam},nameFilter:nameGag?{...nameGag.frame}:null,finalProgress,finals:{...finals},board:currentSection?boardOf(currentSection.id).id:null,speed,stage,curIdx,pos:position(),total:TOTAL,audioTime:audio?audio.currentTime:null,audioRate:audio?audio.playbackRate:null,paused,continuous,clipTime:photoVideo?photoVideo.currentTime:null,clipPaused:photoVideo?photoVideo.paused:null,carousel:car?{ms:Math.round(car.ms),total:car.total}:null,musicTime:musicEl&&!musicEl.paused?musicEl.currentTime:null,musicVol:musicEl?+musicEl.volume.toFixed(3):null,musicPaused:musicEl?musicEl.paused:null,progress:Object.fromEntries(Object.entries(objects).filter(([k,o])=>o.shown).map(([k,o])=>[k,o.progress]))}),next,press,pause,resume,shareLink,share,restart:run,toggleLanguage,seekTo,skipForward,skipBack ,setSpeed,setContinuous,previewMano};
 init();
