@@ -108,7 +108,9 @@ function cueProgress(cue, t, sectionAudio){
 }
 function check(token){if(token!==runToken)throw new Cancelled();}
 function tween(ms,fn,token){return new Promise((resolve,reject)=>{let last=performance.now(),el=0;function tick(now){if(token!==runToken)return reject(new Cancelled());if(paused){last=now;requestAnimationFrame(tick);return;}el+=Math.max(0,now-last)*speed;last=now;const t=Math.min(1,el/ms);fn(t);render();if(t<1)requestAnimationFrame(tick);else resolve();}requestAnimationFrame(tick);});}
-async function moveCamera(target,token,ms=560){setPhase('camera');const from={...cam};await tween(ms,t=>{const e=ease(t);for(const k of ['cx','cy','w'])cam[k]=from[k]+(target[k]-from[k])*e;},token);}
+// penFrom/penTo (world coords, optional): while the camera pans the hand travels from where it stopped to where it will
+// draw next, so it is never hidden or parked while the voice goes on.
+async function moveCamera(target,token,ms=560,penFrom=null,penTo=null){setPhase('camera');const from={...cam};await tween(ms,t=>{const e=ease(t);for(const k of ['cx','cy','w'])cam[k]=from[k]+(target[k]-from[k])*e;if(penFrom&&penTo)hand={x:penFrom.x+(penTo.x-penFrom.x)*e,y:penFrom.y+(penTo.y-penFrom.y)*e};},token);}
 function cameraFor(o){const height=o.h*o.scale;const width=Math.max(o.width*1.14,height*1.7778*1.28);return {cx:o.x+o.width/2,cy:o.y+height/2+height*.055,w:width};}
 function drawSheet(g,s){if(s.alpha<=0)return;ctx.save();ctx.globalAlpha=s.alpha;ctx.translate(g.cx+s.dx,g.cy);ctx.rotate(s.rot);ctx.fillStyle='#fffdf6';ctx.strokeStyle='#555';ctx.lineWidth=3;ctx.lineJoin='round';ctx.beginPath();ctx.moveTo(-g.sw/2,-g.sh/2);ctx.lineTo(g.sw/2+3,-g.sh/2+2);ctx.lineTo(g.sw/2,g.sh/2);ctx.lineTo(-g.sw/2-2,g.sh/2-2);ctx.closePath();ctx.fill();ctx.stroke();ctx.restore();}
 function drawNameSheets(g){drawSheet(g,g.frame.oldSheet);drawSheet(g,g.frame.newSheet);}
@@ -307,11 +309,11 @@ function nameFilterFrame(section,seconds){
  const cues=section.cues,stop=cues[cues.length-1].start,cutStart=cues.length>1?cues[1].start:stop*.6;
  const index=cues.findIndex(c=>seconds<c.end),cueIndex=index<0?cues.length-1:index;
  const names=section.candidateNames,n=names.length,clamp=v=>Math.min(1,Math.max(0,v));
- const writeStart=Math.min(.35,cutStart*.1),writeEach=Math.min(.5,(cutStart-writeStart-.15)/n);
- const swapDur=Math.min(.5,(stop-cutStart)*.25),cutEnd=stop-swapDur,cutEach=Math.min(.4,(cutEnd-cutStart-.1)/n);
+ const writeStart=Math.min(.12,cutStart*.1),writeEach=Math.max(.2,(cutStart-writeStart-.05)/n);  // writing, striking and the final reveal are stretched over the voice (no idle hand)
+ const swapDur=Math.min(.5,(stop-cutStart)*.25),cutEnd=stop-swapDur,cutEach=Math.max(.2,(cutEnd-cutStart-.03)/n);
  const list=names.map((label,i)=>({label,write:clamp((seconds-writeStart-i*writeEach)/(writeEach*.9)),cut:clamp((seconds-cutStart-i*cutEach)/(cutEach*.85))}));
  const swap=clamp((seconds-cutEnd)/swapDur),e=swap*swap*(3-2*swap);
- const final=seconds>=stop?Math.min(1,(seconds-stop)/section.nameSequence.finalReveal):0;
+ const revealDur=Math.max(section.nameSequence.finalReveal,Math.min(4,(section.audioDuration||0)-stop-.3));const final=seconds>=stop?Math.min(1,(seconds-stop)/revealDur):0;
  let handAt=null;
  if(seconds<cutStart){const i=Math.min(n-1,Math.max(0,Math.floor((seconds-writeStart)/writeEach)));if(seconds>=writeStart&&list[i].write<1)handAt={kind:'write',i,p:list[i].write};}
  else if(seconds<cutEnd){const i=Math.min(n-1,Math.floor((seconds-cutStart)/cutEach));if(list[i].cut<1)handAt={kind:'cut',i,p:list[i].cut};}
@@ -337,15 +339,17 @@ async function playSection(section,token,at=0){currentSection=section;stage='sec
  await writeSign(section,token,at);
  // All subtitle timings are editable. Optional cue.start/end override proportional local audio timing.
  let activeArt=null,sectionAudio=null;const totalTime=section.cues.reduce((s,c)=>s+c.duration,0);let durationFactor=1;
- const totals={};for(const c of section.cues)totals[c.art]=(totals[c.art]||0)+c.duration;
- const played={};
+  const plan=planTargets(section);let lastPen=null;
  // 'drawing' only once the voice is really running: while the voice starts (load + voiceRolling) the phase is 'hold',
  // not the 'drawing' left by the sign or by the previous scene (test_voice_all saw 3.1 «drawing» with the voice still paused).
- if(section.cues.length){setPhase('hold');sectionAudio=await startAudio(section,token,at);if(sectionAudio&&Number.isFinite(sectionAudio.duration)&&sectionAudio.duration>0)durationFactor=sectionAudio.duration/totalTime;}
+ if(section.cues.length){
+  // The camera goes to the first drawing while the voice is starting, so the hand can draw from the first word.
+  let pan=null;const o0=objects[section.cues[0].art];if(at<=0&&o0){pan=moveCamera(cameraFor(o0),token);pan.catch(()=>{});activeArt=section.cues[0].art;}
+  setPhase('hold');sectionAudio=await startAudio(section,token,at);if(pan)await pan;if(sectionAudio&&Number.isFinite(sectionAudio.duration)&&sectionAudio.duration>0)durationFactor=sectionAudio.duration/totalTime;}
  for(let i=0;i<section.cues.length;i++){check(token);const cue=section.cues[i],o=objects[cue.art];
-  if(at>0&&cue.end!=null&&cue.end<=at){played[cue.art]=(played[cue.art]||0)+cue.duration;revealTo(o,snapT(o,played[cue.art]/totals[cue.art],o.progress||0));hand=null;continue;}  // seek: cues already past
-  if(activeArt!==cue.art){subtitle(null);await moveCamera(cameraFor(o),token);activeArt=cue.art;}
-  check(token);showSubtitleAt(cue,0);setPhase('drawing');played[cue.art]=(played[cue.art]||0)+cue.duration;const target=snapT(o,played[cue.art]/totals[cue.art],o.progress||0);
+  if(at>0&&cue.end!=null&&cue.end<=at){revealTo(o,Math.max(o.progress||0,plan[i]));hand=null;continue;}  // seek: cues already past
+  if(activeArt!==cue.art){subtitle(null);const pt=penPoint(o,o.progress||0);await moveCamera(cameraFor(o),token,560,lastPen&&pt?lastPen:null,lastPen&&pt?pt:null);activeArt=cue.art;lastPen=null;}
+  check(token);showSubtitleAt(cue,0);setPhase('drawing');const target=Math.max(o.progress||0,plan[i]);
   if(at>0&&cue.start!=null&&cue.end!=null&&cue.start<at){const f0=o.progress||0;revealTo(o,f0+(target-f0)*Math.min(1,(at-cue.start)/Math.max(.05,cue.end-cue.start)));hand=null;}  // seek: inside this cue
   const from=o.progress||0;
   let duration=(cue.start!=null&&cue.end!=null)?(cue.end-cue.start)*1000:cue.duration*durationFactor*1000;
@@ -356,7 +360,7 @@ async function playSection(section,token,at=0){currentSection=section;stage='sec
   if(drawMs)await tween(drawMs,t=>{revealTo(o,from+revealSpan*t);followSub(t);},token);
   else {revealTo(o,target);render();if(sectionAudio&&duration>30)await tween(duration,followSub,token);}
   const nextSame=i+1<section.cues.length&&section.cues[i+1].art===cue.art;
-  if(!nextSame){hand=null;render();}
+  if(!nextSame){lastPen=hand;hand=null;render();}
  }
  // Keep images not referenced by a subtitle visible only if explicitly in section.art.
  for(const key of section.art){if(!objects[key].shown){await moveCamera(cameraFor(objects[key]),token);await tween(850,t=>revealTo(objects[key],t),token);}}
@@ -392,6 +396,23 @@ const FLAT=[];BOARDS.forEach((b,bi)=>b.sections.forEach(id=>{const sec=DATA.sect
 {let t=0;for(const f of FLAT){const c=f.sec.cues||[];const ends=c.map(x=>x.end).filter(x=>x!=null);f.dur=Math.max(1,ends.length?Math.max(...ends):(c.reduce((a,x)=>a+(x.duration||0),0)||f.sec.audioDuration||2));f.start=t;t+=f.dur;}}
 const TOTAL=FLAT.reduce((a,f)=>a+f.dur,0);
 // Cue targets end on a finished object (art.breaks from tools/stroke_order.py), never halfway through one.
+// Per-cue drawing targets of a section. A cue ends on a finished object (snapT), but never so that its own span collapses:
+// every cue draws at least MIN_SPAN of its nominal share, so the hand keeps moving for the whole cue and its speed stays
+// close to constant (the drawing is stretched over the narration, it is never finished early and parked until the voice
+// catches up). Targets are monotonic per art and reach 1 on the art's last cue.
+const MIN_SPAN=0.5;
+function planTargets(section){const cues=section.cues,totals={},rest={},cum={},prev={},plan=[];
+ for(const c of cues)totals[c.art]=(totals[c.art]||0)+c.duration;
+ for(const c of cues)rest[c.art]=(rest[c.art]||0)+c.duration;
+ for(const c of cues){const o=objects[c.art],share=c.duration/totals[c.art];cum[c.art]=(cum[c.art]||0)+c.duration;rest[c.art]-=c.duration;
+  const n=cum[c.art]/totals[c.art],from=prev[c.art]||0;let t;
+  if(!o||n>=.999)t=Math.min(1,n);
+  else{const lo=from+MIN_SPAN*share,cap=1-MIN_SPAN*(rest[c.art]/totals[c.art]);let best=null,d=SNAP;
+   for(const b of o.breaks||[]){if(b<lo-1e-6||b>cap+1e-6)continue;const e=Math.abs(b-n);if(e<d){d=e;best=b;}}
+   t=best!=null?best:Math.min(cap,Math.max(n,lo));}
+  prev[c.art]=t;plan.push(t);}
+ return plan;}
+function penPoint(o,progress){const sg=o.segments;if(!sg||!sg.length)return null;const L=o.total*progress;let k=o.si||0;while(k<sg.length-1&&sg[k].start+sg[k].len<L)k++;const s=sg[k],f=Math.max(0,Math.min(1,(L-s.start)/s.len));return {x:o.x+(s.a[0]+(s.b[0]-s.a[0])*f)*o.scale,y:o.y+(s.a[1]+(s.b[1]-s.a[1])*f)*o.scale};}
 function snapT(o,t,min=0){if(t>=.999||!o.breaks||!o.breaks.length)return Math.min(1,t);let best=t,d=SNAP;for(const b of o.breaks){if(b<min-1e-6)continue;const e=Math.abs(b-t);if(e<d){d=e;best=b;}}return Math.max(min,Math.min(1,best));}
 const SNAP=0.08;  // a cue may draw up to 8% more or less of its drawing so it ends on a finished object
 // Handwritten signs (label.small): the hand follows the letter strokes, not a left-to-right wipe.
